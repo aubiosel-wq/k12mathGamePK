@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-01T14:45:15.202Z",
+  "capturedAt": "2026-12-01T23:50:25.862Z",
   "versions": {
     "1": [
+      {
+        "sha": "d9ebf40f2102dd8ba3324fe4620c947ecf058096",
+        "date": "2026-12-01T21:44:43Z",
+        "title": "Accumulate reservoir change between two endpoints",
+        "parents": [
+          "1d8fea623d48d97a4433266c47e91accb6a39626"
+        ],
+        "deployments": [
+          "https://k12mathgame-ex3x9oooq-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "自动迭代 v2 · 水库实验双端点、迁移和键盘控制",
+        "report": "production-watch-2026-12-02-mathlands"
+      },
       {
         "sha": "1d8fea623d48d97a4433266c47e91accb6a39626",
         "date": "2026-12-01T14:38:08Z",
@@ -724,6 +738,21 @@
       }
     ],
     "3": [
+      {
+        "sha": "bfe329648efd6f5ca964fbef8bac43388f1ff317",
+        "date": "2026-12-01T21:44:53Z",
+        "title": "test: make two-tab lab reward synchronization and terminal checks deterministic",
+        "parents": [
+          "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/3i7x5v2sfC5autRggDgjvtmxezMw"
+        ],
+        "pending": true,
+        "stage": "回归脚本",
+        "note": "双标签页回归，本地与公开验收结果分列",
+        "report": "production-watch-2026-12-02-mathlands"
+      },
       {
         "sha": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
         "date": "2026-12-01T08:40:49Z",

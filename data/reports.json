@@ -1,6 +1,7 @@
 [
   { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
   { "id": "agent-automation-setup-v1", "title": "七个 Agent 的英文定时任务配置 · v1", "category": "定时任务", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份独立的定时任务配置，含固定订阅、版本校验、复测与发布规则。" },
+  { "id": "production-watch-2026-12-02-mathlands", "title": "Mathlands 自动迭代 v2 的独立生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-02", "summary": "核对 d9ebf40 的双端点模型、本地与生产回归、旧档和第 3 版英文提示词。" },
   { "id": "production-watch-2026-12-01", "title": "七版生产更新与首次定时复核基线", "category": "生产复验", "type": "production-review", "date": "2026-12-01", "summary": "七个 GitHub 新提交及 Vercel 产物、逐项复验、评分变化和第 2 版英文提示词。" },
   { "id": "iteration-prompts-2026-12-01-v1", "title": "七个 Agent 的第一批英文提示词", "category": "提示词档案", "type": "iteration-prompts", "date": "2026-12-01", "summary": "版本号 v1 对应的提示词快照与上一批验收要求。" },
   { "id": "antigravity-current", "title": "Antigravity 五版最新生产复核", "category": "逐项验收", "date": "2026-12-01", "summary": "生产入口与源码比对、五份验收清单、精确复现与当前评分变化。" },

@@ -13,6 +13,13 @@
       "publishedDate": "2026-12-02",
       "baselineSha": "1d8fea623d48d97a4433266c47e91accb6a39626",
       "sha256": "4eddd46219beeb3a057535eae3f5801158a851890d31ed79ba15cfd22dbe531b"
+    },
+    {
+      "versionNumber": 3,
+      "title": "Compare curved signed flow and converging estimates",
+      "publishedDate": "2026-12-02",
+      "baselineSha": "d9ebf40f2102dd8ba3324fe4620c947ecf058096",
+      "sha256": "65f8a423178660df8d3f9d1d78d5797dab37eb80af0adacec1192ed02e6d236a"
     }
   ],
   "2": [

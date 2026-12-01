@@ -1,19 +1,19 @@
 {
-  "observedAt": "2026-12-01T14:49:46.679Z",
+  "observedAt": "2026-12-01T23:52:50.252Z",
   "agents": [
     {
       "agentId": 1,
-      "headSha": "1d8fea623d48d97a4433266c47e91accb6a39626",
+      "headSha": "d9ebf40f2102dd8ba3324fe4620c947ecf058096",
       "pullRequests": [],
       "deploymentRecords": [],
       "production": {
-        "fingerprint": "5d7f0de6e86ac88d841354e87a66c8cc94e915e5abee37111c7a2e7138637e5a",
+        "fingerprint": "9f8d6143fc026f7887f9ac3d5e08c1ae0a37d0590cfd4f0c20deaac70f50ac94",
         "entryAssets": 73
       },
       "vercelAlias": {
-        "id": "dpl_EUmxpHCW42aigvZ332ft2jqdfG5B",
-        "sha": "1d8fea623d48d97a4433266c47e91accb6a39626",
-        "url": "https://k12mathgame-abmotcz4g-rock-jp.vercel.app"
+        "id": "dpl_7tevzqunV3t58QftXuVd2hGHpivP",
+        "sha": "d9ebf40f2102dd8ba3324fe4620c947ecf058096",
+        "url": "https://k12mathgame-ex3x9oooq-rock-jp.vercel.app"
       }
     },
     {
@@ -87,6 +87,14 @@
         "fingerprint": "33d1e15d02617bfc6775aa37e75de34ed3b0a7d0c17f9ba241a421e869ca8a68",
         "entryAssets": 4
       }
+    }
+  ],
+  "pending": [
+    {
+      "agentId": 3,
+      "headSha": "bfe329648efd6f5ca964fbef8bac43388f1ff317",
+      "reason": "Vercel Security Checkpoint interrupted production repeat tests and the external production alias SHA could not be established.",
+      "report": "/reports/production-watch-2026-12-02-mathlands"
     }
   ]
 }
