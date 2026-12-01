@@ -1,0 +1,29 @@
+You are maintaining Agent 5's NUMINA K–12 Mathematics Odyssey in the OrchCarbonHigh2 repository.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh2
+
+Production
+https://k12math-orchcarbonhigh2.vercel.app/
+
+Reviewed baseline
+1bfa2adfecee6a5116ee720c1b3bf81f9d60b1d5
+
+Goal
+Let a learner pursue a locked course as a Campaign goal, complete its prerequisites in Campaign, and return to the original chamber when it is available.
+
+Baseline check
+With a fresh 0/87 profile, enable Campaign and open /?view=matrix2d&concept=g12-integrals&tab=sim2d. The gate lists Grade 5 volume and coordinates, Grade 11 sequences and series, and Grade 12 derivatives. Start an available prerequisite and note what the learner must do to return to the original goal. The prior acceptance cleared the gate by earning prerequisites in Open K–12 and returning to Campaign. This iteration should verify the full learner-facing Campaign route.
+
+Implementation scope
+- Reuse the shared entry decision and strict dependency graph. Retain the selected target as the learner's current goal when they begin an available prerequisite. Show completed requirements and the next available action. Provide an explicit return or resume control after each quest that reevaluates the gate from current assessed progress.
+- Keep the target across reload and ordinary navigation. Restore the requested chamber tab once all requirements are met. Provide a clear way to exit or replace the goal. Keep every entry path enforcing the same requirements, including share and resume.
+
+Acceptance criteria
+1. At 0/87 in Campaign, open the exact URL and follow prerequisite actions through at least two successive successful quests on the same goal in the normal UI. Refresh after one success and continue with the same goal and mode. Earn the necessary progress through Campaign and show the final integral chamber opening from the goal. Record the full route and the three assessed prerequisite completions.
+2. With only two of the three declared prerequisites met, entering through Atlas, 2D Map, in-lesson link, resume, or the shared URL still shows the missing requirement. An exploration-only completion cannot satisfy the assessed gate. After all three become eligible, the same entry paths open the chamber. Verify graph reachability from zero progress with a deterministic test.
+3. At 390×844, complete the goal, prerequisite, and resume controls using Tab and Enter. Preserve Open K–12 access, share-mode behavior, two-tab progress and once-only awards, the Grade 3 transfer bonus, and all four integral methods. Confirm the exact 4.6500 at b = 3 and zero-width results.
+4. Run pnpm install --frozen-lockfile, pnpm run build, pnpm run verify:curriculum, pnpm run test:unit, and pnpm run test:e2e with PLAYWRIGHT_BASE_URL set to the public URL. A fixture may support focused negative tests. For the Campaign progression acceptance, record a real learner path with earned progress.
+
+Delivery
+Report the GitHub SHA, Vercel deployment and production URL, test counts, and the exact start, return, and unlock steps.

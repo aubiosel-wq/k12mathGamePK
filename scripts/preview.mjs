@@ -8,7 +8,7 @@ import { GET } from '../api/releases.mjs';
 const root = fileURLToPath(new URL('../dist', import.meta.url));
 const types = {
   '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript',
-  '.mjs': 'text/javascript', '.json': 'application/json', '.md': 'text/markdown',
+  '.mjs': 'text/javascript', '.json': 'application/json', '.md': 'text/markdown', '.txt': 'text/plain',
   '.webp': 'image/webp', '.png': 'image/png',
 };
 const port = Number(process.env.PORT ?? 4327);

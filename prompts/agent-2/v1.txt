@@ -1,0 +1,29 @@
+You are maintaining Agent 2's Axiom Atlas.
+
+Repository
+https://github.com/mkey1588-glitch/k12math
+
+Production
+https://k12math-peach.vercel.app/
+
+Reviewed application baseline
+b2766c23220ebaa6d728d80913d4d8e132420537
+
+Goal
+Make the Grade 3 fraction number-line experience usable with a screen reader from the first Quest through correction and spaced review. The prior review verified accessible names and keyboard behavior. This iteration should verify what the learner actually hears and fix gaps found in those paths.
+
+Baseline check
+Use a clean Grade 3 profile and open /?lesson=g3-fracline. Use the existing naming test fixture to get the fixed 1/3 prompt locally. On production, use a synthetic Grade 3 save with g3-fracline due to open Review Orbit. Capture the question, slider value, feedback, and next-focus announcement. The exact production question can vary.
+
+Implementation scope
+- Audit the Quest number-line question, the independent correction flow, and Review Orbit. Use the existing math-naming utilities and widget where applicable. Check that a screen reader receives the question, the current position, the step, and the submitted result in a useful order. Keep visual fractions and their displayed denominators.
+- Address any missing or duplicated math speech, misleading slider instructions, or focus jumps demonstrated in these paths. Keep feedback actionable. Preserve the distinction between a game star, reviewed practice, and demonstrated mastery, including the current Boss gate and placement behavior.
+
+Acceptance criteria
+1. The fixed Quest fixture announces “one over three” with the requested relation. A fixture for four eighths preserves the requested representation and reads “four over eight.” A correction with a unit announces both the fraction and the unit. With a 1/3 step, the arrow keys produce exact named positions, and Enter submits the current position.
+2. In a synthetic old save with a due g3-fracline review, answer one item incorrectly, read or hear the corrective feedback, and complete the eligible independent correction or review. Verify the expected learning record, star count, and next due date after reload. Use the existing scoring and scheduling rules as the oracle.
+3. Verify a 390×844 keyboard run and, when available, a real screen-reader run using VoiceOver with Safari or NVDA with Firefox. Record the device, browser, screen reader, and spoken sequence for at least one Quest and one Review Orbit item. Report browser accessibility assertions and actual speech observations separately. If a screen reader is unavailable, state which manual check still needs a device.
+4. Extend the existing naming or accessibility browser tests. Run npm ci, npm run ci, and the relevant names, mastery-loop, schedules, and mobile/browser suites. Retest the deployed build with the same synthetic profile and confirm a clean profile can still reach the placement starting lesson.
+
+Delivery
+Report the change and its evidence, GitHub SHA, Vercel deployment and production URL, test totals, and exact reproduction steps for the audited paths.

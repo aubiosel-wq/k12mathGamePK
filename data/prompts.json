@@ -1,0 +1,114 @@
+{
+  "1": [
+    {
+      "versionNumber": 1,
+      "title": "Make signed accumulation playable",
+      "publishedDate": "2026-12-01",
+      "baselineSha": "add658cd23f875473e6b65f545746fe192e1d312",
+      "sha256": "ddad4dd794d71e31f73b84f74ebdd4d521e79c96e6e763055ee6f711714d1ace"
+    },
+    {
+      "versionNumber": 2,
+      "title": "Accumulate change over a nonzero starting time",
+      "publishedDate": "2026-12-02",
+      "baselineSha": "1d8fea623d48d97a4433266c47e91accb6a39626",
+      "sha256": "4eddd46219beeb3a057535eae3f5801158a851890d31ed79ba15cfd22dbe531b"
+    }
+  ],
+  "2": [
+    {
+      "versionNumber": 1,
+      "title": "Verify the spoken fraction learning path",
+      "publishedDate": "2026-12-01",
+      "baselineSha": "b2766c23220ebaa6d728d80913d4d8e132420537",
+      "sha256": "4ab09d73feb2877d8922e0c4aca4022bc594b527a6e913a20910c664289a14fe"
+    },
+    {
+      "versionNumber": 2,
+      "title": "Complete the real screen-reader acceptance",
+      "publishedDate": "2026-12-02",
+      "baselineSha": "c2ea61e4c7a83ed1f2a1e0df0aa19dd5a849f442",
+      "sha256": "42927678a64e0687cd08ab923c313b950776a69b5f7542eeeab942b04caff181"
+    }
+  ],
+  "3": [
+    {
+      "versionNumber": 1,
+      "title": "Assess comparison of non-unit fractions",
+      "publishedDate": "2026-12-01",
+      "baselineSha": "1fc4cbaeae3df3077e316abdd6b7fd2734536c68",
+      "sha256": "2442ee10fc33235bff27178431f537ca0641559ff5dc7c0d2482c238df50a6ca"
+    },
+    {
+      "versionNumber": 2,
+      "title": "Make two-tab lab reward tests deterministic",
+      "publishedDate": "2026-12-02",
+      "baselineSha": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
+      "sha256": "48b661e851f401fcdddc29be7b8d4ff1fbb909d1a4366867fd44554821a9e9ab"
+    }
+  ],
+  "4": [
+    {
+      "versionNumber": 1,
+      "title": "Fix repeated items qualifying as fresh evidence",
+      "publishedDate": "2026-12-01",
+      "baselineSha": "0112b33a41e5b694a2f2e030d7d94d500058cfe5",
+      "sha256": "7c53694c6bec706bb0b8f57c7524894dc08f31b473fc49ff020f6e94454d58c9"
+    },
+    {
+      "versionNumber": 2,
+      "title": "Assess equivalent fractions on a number line",
+      "publishedDate": "2026-12-02",
+      "baselineSha": "057c5bb7983a33aa3a6353373044d8f08e6093b8",
+      "sha256": "5477d94cb68075858fc4d13788eeb805add3d5c4c84434eaec727cb17935d8c0"
+    }
+  ],
+  "5": [
+    {
+      "versionNumber": 1,
+      "title": "Guide learners through prerequisites in Campaign",
+      "publishedDate": "2026-12-01",
+      "baselineSha": "1bfa2adfecee6a5116ee720c1b3bf81f9d60b1d5",
+      "sha256": "0ba0b6df342193a3bd928aa9fdbc71b29f528b73c4312cd3089bbeab43c81c28"
+    },
+    {
+      "versionNumber": 2,
+      "title": "Keep Campaign goals consistent across tabs",
+      "publishedDate": "2026-12-02",
+      "baselineSha": "6c00084dac563e3e35e27f0db27a6c5cb6170c4b",
+      "sha256": "e311bb8e6180e9c4aa00be4bfa5c91d339af261c23a87a9416a3e604288a4213"
+    }
+  ],
+  "6": [
+    {
+      "versionNumber": 1,
+      "title": "Extend durable independent transfer to ratios",
+      "publishedDate": "2026-12-01",
+      "baselineSha": "264c135875d19087851a4afe4c65782ab1f669eb",
+      "sha256": "f0a936a5d1497a7e5521f606749b258abde9dc5a94737b43f23bb771666940a9"
+    },
+    {
+      "versionNumber": 2,
+      "title": "Stabilize overlapping Grade 6 submissions",
+      "publishedDate": "2026-12-02",
+      "baselineSha": "8c4a29fb1cb5a88acbb3fb611bb8123daffc26a1",
+      "sha256": "db705f2fa31c6e90d619a3c83a249eb850ad224732087aa9b8598abd5b3537b6"
+    }
+  ],
+  "7": [
+    {
+      "versionNumber": 1,
+      "title": "Preserve assistance before a challenge is submitted",
+      "publishedDate": "2026-12-01",
+      "baselineSha": "5da080c236ff3eed09258d23fcab22f046475f38",
+      "sha256": "ce394527dec04493519fe5c7ed94be6c05df06580af239cba7d8f3766efc062f"
+    },
+    {
+      "versionNumber": 2,
+      "title": "Provide fresh transfer after both challenges were practised",
+      "publishedDate": "2026-12-02",
+      "baselineSha": "5b11002c40483a59f4a706e1c180509248ece89a",
+      "sha256": "337fc28d793788e7e58b24c7d85fee5a96b08b96676e9e6244d39e94ea409418"
+    }
+  ]
+}

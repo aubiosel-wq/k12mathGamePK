@@ -1,0 +1,29 @@
+You are maintaining Agent 6's AXIOMA.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_OrchNeonExtra
+
+Production
+https://k12math-orchneonextra.vercel.app/
+
+Reviewed baseline
+264c135875d19087851a4afe4c65782ab1f669eb
+
+Goal
+Apply AXIOMA's durable practice-versus-independent-evidence design to Grade 6 Ratios & Unit Rates, including both a numeric answer and an interactive target.
+
+Baseline check
+Open Ratios & Unit Rates (g6-ratios-rates), then Trial Arena. The original Scale the Paint Batch problem asks for 9 cups of blue when the ratio is 3:5 and yellow is 15. Match the 2:3 Blend asks for 4 cyan when amber is 6. Inspect what a learner sees after a hint or an incorrect submission. Use Fractions as Fair Shares as the reference for existing fresh transfer and durable evidence behavior.
+
+Implementation scope
+- Reuse the current assessment service, item IDs, and one-time reward ledger. Add targeted fresh activities for the ratio trial using different quantities and contexts. Include a numeric-input case and an interactive ratio case. Use accurate ratios, clear units, and feedback that distinguishes additive scaling from multiplying both terms by the same factor.
+- Save relevant aid and first-submission evidence immediately for the original items and their transfer alternatives. Make it clear why a correction counts as practice and how to try an unused item. Apply the established reward policy and preserve XP, stars, Campaign access, and Prior Practice in migrated saves.
+
+Acceptance criteria
+1. The original 9-cup and 4-scoop responses still pass. An additive-scaling answer receives a specific explanation. Opening the hint, leaving, then returning before submission leaves that same item assisted. Repeat with a wrong submission followed by reload.
+2. A fresh equivalent-ratio case such as 4:7 with 21 parts of the second ingredient correctly requires 12 parts of the first. A clean first solution can verify independent evidence once. Include an interactive variant with a separately verified target and a used-item control. Replaying or submitting from two tabs adds zero duplicate completion or evidence rewards.
+3. Finish a fresh case at 390×844 with named controls and the keyboard. Verify that reading a question without revealing a hint preserves eligibility. Re-run the Grade 3 brownie navigation and clean control. Verify an old save and rerun the WebGL fallback and integral signed-area/rotation regressions.
+4. Run npm ci, npm test, npm run build, and npm run test:e2e. Run the browser suite against the published production URL with PLAYWRIGHT_BASE_URL. Add both scoring and browser coverage for the Grade 6 examples.
+
+Delivery
+Report the GitHub SHA, Vercel deployment and production URL, test counts, the prompt and expected answer for each new item, and the hint, reload, and fresh-transfer reproduction steps.

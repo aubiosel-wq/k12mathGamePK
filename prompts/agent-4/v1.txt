@@ -1,0 +1,31 @@
+You are maintaining Agent 4's PRISMIA.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_4carbonHigh
+
+Production
+https://k12math-4carbonhigh.vercel.app/
+
+Reviewed baseline
+0112b33a41e5b694a2f2e030d7d94d500058cfe5
+
+Priority
+Fix the calibration-bank boundary that can turn an attempted fraction item into independent evidence. Reproduce it using the existing game and add a regression that fails before the change.
+
+Reproduction
+1. In a clean profile, open Unit Fractions & Equivalence, Challenge Arena, and Trial 2: Harmonic Measure Calibration. Open the Builder hint, then submit 12/16. Expect Assisted Practice, 0 assessed stars, and 20 Practice Shards.
+2. Open Try Fresh Equivalent-Fraction Calibration. Submit a wrong answer in Stained-Glass Rose Window, choose Load Next Fresh Calibration, and submit a wrong answer in each of the other two original variants. Choose Next again, then return to the first variant, with a reload as a second case.
+3. The pinned scoring reducer reproduces the issue. Its cursor wraps from index 2 to index 0 and clears transferAttemptsOnCurrent. A correct 6/15 on that reused variant awards one assessed star and 40 shards as independent transfer. Capture the browser path and confirm the problem on your baseline.
+
+Implementation scope
+- Track first submissions by stable transfer-item ID for both supported fraction calibrations. Base eligibility on the item record. Resolve reload, repeated navigation, and simultaneous actions without treating a used item as new.
+- Offer an honest end-of-bank state, explicit practice access, and at least one new eligible calibration beyond the original three for each pool. Use different numbers and a new context. Preserve existing assessed stars, earned shards, legacy access and statuses, and distinguish older item histories that cannot be reconstructed.
+
+Acceptance criteria
+1. Deliberately answer all three original Trial 2 variants incorrectly. After advancing and reloading, attempt the original 6/15 again. It remains practice and gives zero independent stars. The UI never describes a previously attempted variant as fresh.
+2. An unseen replacement on either fraction calibration can earn the one-time independent star on its first unaided correct submission. In the Trial 2 assisted path it gives the remaining 40 shards once. Replay, reload, and concurrent submissions add zero duplicate reward. Old saves retain their earned stars and shards.
+3. At 390×844, reach the last-item outcome, continue or revisit practice, and return focus using only the keyboard. Preserve the exact low/high fraction diagnostics, the three prerequisite entry paths, and the integral readout of 7.9988 midpoint at N = 40 and exact 8 for 3x² on [0,2].
+4. Run pnpm install --frozen-lockfile, pnpm run build, pnpm run check:curriculum, and pnpm run test:unit. Run pnpm exec playwright test against production with PLAYWRIGHT_BASE_URL set to the public URL. Cover both calibration pools, the final-item regression, an unseen control, and a legacy save.
+
+Delivery
+Report the GitHub SHA, Vercel deployment and production URL, test counts, and the old and new outcomes at the bank boundary.

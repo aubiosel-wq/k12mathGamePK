@@ -1,7 +1,117 @@
 {
-  "capturedAt": "2026-12-01T04:41:25+00:00",
+  "capturedAt": "2026-12-01T14:45:15.202Z",
   "versions": {
     "1": [
+      {
+        "sha": "1d8fea623d48d97a4433266c47e91accb6a39626",
+        "date": "2026-12-01T14:38:08Z",
+        "title": "Make the Precision Workshop a keyboard decimal lab",
+        "parents": [
+          "6d7f1f6ccf5c82674fb5e7f6a0df7b2e77fe4bac"
+        ],
+        "deployments": [
+          "https://k12mathgame-abmotcz4g-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "水库及八个后续键盘工坊的最新部署",
+        "report": "production-watch-2026-12-01"
+      },
+      {
+        "sha": "6d7f1f6ccf5c82674fb5e7f6a0df7b2e77fe4bac",
+        "date": "2026-12-01T14:15:44Z",
+        "title": "Make Market Ledger a keyboard checkout",
+        "parents": [
+          "f12ce52c0dc64f4645cc746ce72cba2387e0c81b"
+        ],
+        "deployments": [
+          "https://k12mathgame-1gdcerjvr-rock-jp.vercel.app/"
+        ],
+        "pending": true
+      },
+      {
+        "sha": "f12ce52c0dc64f4645cc746ce72cba2387e0c81b",
+        "date": "2026-12-01T13:54:17Z",
+        "title": "Make Trading Post Discounts a keyboard checkout",
+        "parents": [
+          "469b3bad45214451a0300fcc62a651300ea84a01"
+        ],
+        "deployments": [
+          "https://k12mathgame-5nmdand4g-rock-jp.vercel.app/"
+        ],
+        "pending": true
+      },
+      {
+        "sha": "469b3bad45214451a0300fcc62a651300ea84a01",
+        "date": "2026-12-01T10:40:00Z",
+        "title": "Make the Doubling Vault a keyboard balance experiment",
+        "parents": [
+          "0e519c805ddda9d78203207aaccabbb2c12f0f3e"
+        ],
+        "deployments": [
+          "https://k12mathgame-intch27q8-rock-jp.vercel.app/"
+        ],
+        "pending": true
+      },
+      {
+        "sha": "0e519c805ddda9d78203207aaccabbb2c12f0f3e",
+        "date": "2026-12-01T10:23:33Z",
+        "title": "Make Beacon by Beacon a keyboard sequence experiment",
+        "parents": [
+          "fd2cfc257118ca67ef317427673378a9cc936f00"
+        ],
+        "deployments": [
+          "https://k12mathgame-ndgvbxp1e-rock-jp.vercel.app/"
+        ],
+        "pending": true
+      },
+      {
+        "sha": "fd2cfc257118ca67ef317427673378a9cc936f00",
+        "date": "2026-12-01T10:08:59Z",
+        "title": "Make the Repeating Span a keyboard series experiment",
+        "parents": [
+          "19c5d05dbc174999e242eb143a55f8623b254d7b"
+        ],
+        "deployments": [
+          "https://k12mathgame-jkanb5vib-rock-jp.vercel.app/"
+        ],
+        "pending": true
+      },
+      {
+        "sha": "19c5d05dbc174999e242eb143a55f8623b254d7b",
+        "date": "2026-12-01T09:46:55Z",
+        "title": "Make the Missing Point a keyboard limits experiment",
+        "parents": [
+          "17c0c018be2538786f67c34783370fd82c84c485"
+        ],
+        "deployments": [
+          "https://k12mathgame-lazkyiv26-rock-jp.vercel.app/"
+        ],
+        "pending": true
+      },
+      {
+        "sha": "17c0c018be2538786f67c34783370fd82c84c485",
+        "date": "2026-12-01T08:46:38Z",
+        "title": "Make Summit instantaneous speed a keyboard experiment",
+        "parents": [
+          "28d5270838500cdac6a2c15b89805f9aca607852"
+        ],
+        "deployments": [
+          "https://k12mathgame-a329v6y0z-rock-jp.vercel.app/"
+        ],
+        "pending": true
+      },
+      {
+        "sha": "28d5270838500cdac6a2c15b89805f9aca607852",
+        "date": "2026-12-01T08:29:29Z",
+        "title": "Make signed reservoir accumulation a keyboard experiment",
+        "parents": [
+          "add658cd23f875473e6b65f545746fe192e1d312"
+        ],
+        "deployments": [
+          "https://k12mathgame-86lkh91ub-rock-jp.vercel.app/"
+        ],
+        "pending": true
+      },
       {
         "sha": "add658cd23f875473e6b65f545746fe192e1d312",
         "date": "2026-11-30T23:26:05Z",
@@ -237,6 +347,33 @@
       }
     ],
     "2": [
+      {
+        "sha": "c2ea61e4c7a83ed1f2a1e0df0aa19dd5a849f442",
+        "date": "2026-12-01T08:21:48Z",
+        "title": "Merge the settled number-line tap in the e2e helper",
+        "parents": [
+          "4c8a5363d7c5e82e6d7dd17ec0435384738cd501",
+          "8500198ce4ccf6897eab515168ce465c0a32af04"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/EbZVbP43kTK4kBvM2pDtVdPkMQsB"
+        ],
+        "stage": "已复核",
+        "note": "数轴点击稳定性，“现实读屏”仍待证据",
+        "report": "production-watch-2026-12-01"
+      },
+      {
+        "sha": "8500198ce4ccf6897eab515168ce465c0a32af04",
+        "date": "2026-12-01T07:51:50Z",
+        "title": "Tap the number line only after a new question card settles",
+        "parents": [
+          "4c8a5363d7c5e82e6d7dd17ec0435384738cd501"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/H6a8E1GGMnBHhh32gBN2QUM67c87"
+        ],
+        "pending": true
+      },
       {
         "sha": "4c8a5363d7c5e82e6d7dd17ec0435384738cd501",
         "date": "2026-12-01T03:22:17Z",
@@ -588,6 +725,20 @@
     ],
     "3": [
       {
+        "sha": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
+        "date": "2026-12-01T08:40:49Z",
+        "title": "feat: extend fraction transfer to multi-part comparisons and equivalence",
+        "parents": [
+          "1fc4cbaeae3df3077e316abdd6b7fd2734536c68"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/7ph7uJHCVjRMsxEJ2m1bxo82JTEY"
+        ],
+        "stage": "已复核",
+        "note": "非单位分数比较及等值，持久迁移分技能",
+        "report": "production-watch-2026-12-01"
+      },
+      {
         "sha": "1fc4cbaeae3df3077e316abdd6b7fd2734536c68",
         "date": "2026-12-01T03:24:46Z",
         "title": "fix: track fraction transfer items durably with set exhaustion and cross-tab convergence",
@@ -686,6 +837,20 @@
     ],
     "4": [
       {
+        "sha": "057c5bb7983a33aa3a6353373044d8f08e6093b8",
+        "date": "2026-12-01T08:40:19Z",
+        "title": "fix: track fraction transfer items by stable ID, add end-of-bank practice state, and expand pools",
+        "parents": [
+          "0112b33a41e5b694a2f2e030d7d94d500058cfe5"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/CwTgasjaJP4nWqyK8JNaPFhqfaBu"
+        ],
+        "stage": "已复核",
+        "note": "稳定备用题身份、耗尽与可继续练习",
+        "report": "production-watch-2026-12-01"
+      },
+      {
         "sha": "0112b33a41e5b694a2f2e030d7d94d500058cfe5",
         "date": "2026-12-01T03:24:43Z",
         "title": "fix: distinguish assisted vs independent evidence, add fresh fraction calibrations, and preserve legacy saves",
@@ -727,6 +892,20 @@
       }
     ],
     "5": [
+      {
+        "sha": "6c00084dac563e3e35e27f0db27a6c5cb6170c4b",
+        "date": "2026-12-01T08:32:56Z",
+        "title": "Add persistent Campaign goal pursuit, post-quest resume/tab restoration, and full-route Campaign E2E verification",
+        "parents": [
+          "1bfa2adfecee6a5116ee720c1b3bf81f9d60b1d5"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh2/FaKmphXR9agqRt8NKMBpj2dLZsnF"
+        ],
+        "stage": "已复核",
+        "note": "学段目标跨页继续及完整 Campaign 验收",
+        "report": "production-watch-2026-12-01"
+      },
       {
         "sha": "1bfa2adfecee6a5116ee720c1b3bf81f9d60b1d5",
         "date": "2026-12-01T03:30:15Z",
@@ -770,6 +949,20 @@
     ],
     "6": [
       {
+        "sha": "8c4a29fb1cb5a88acbb3fb611bb8123daffc26a1",
+        "date": "2026-12-01T08:31:29Z",
+        "title": "Add durable practice vs independent evidence and fresh transfers for Grade 6 Ratios",
+        "parents": [
+          "264c135875d19087851a4afe4c65782ab1f669eb"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchneonextra/B4ucqHGzRvCSXK2a9QRw2zVNGEFt"
+        ],
+        "stage": "已复核",
+        "note": "六年级比例迁移，两页套件局部需稳定",
+        "report": "production-watch-2026-12-01"
+      },
+      {
         "sha": "264c135875d19087851a4afe4c65782ab1f669eb",
         "date": "2026-12-01T03:21:52Z",
         "title": "Persist hint and attempt state immediately with cross-tab idempotency",
@@ -811,6 +1004,20 @@
       }
     ],
     "7": [
+      {
+        "sha": "5b11002c40483a59f4a706e1c180509248ece89a",
+        "date": "2026-12-01T08:35:27Z",
+        "title": "fix: persist pre-submission item hints and checks across reload, nav, and tabs",
+        "parents": [
+          "5da080c236ff3eed09258d23fcab22f046475f38"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4neonextra/HZgtEpcprGSxvsQ2oncxrFtVr1Qq"
+        ],
+        "stage": "已复核",
+        "note": "交卷前提示及首答跨重载、导航和页签",
+        "report": "production-watch-2026-12-01"
+      },
       {
         "sha": "5da080c236ff3eed09258d23fcab22f046475f38",
         "date": "2026-12-01T03:27:35Z",

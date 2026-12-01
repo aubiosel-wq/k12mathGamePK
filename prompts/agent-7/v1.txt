@@ -1,0 +1,31 @@
+You are maintaining Agent 7's LUMINA.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_4NeonExtra
+
+Production
+https://k12math-4neonextra.vercel.app/
+
+Reviewed baseline
+5da080c236ff3eed09258d23fcab22f046475f38
+
+Priority
+Fix the confirmed pre-submission persistence failure. An answer-revealing hint on the standard challenge must remain part of that item's evidence even when the learner leaves before submitting it.
+
+Production reproduction
+1. Start with a new Learner profile. Open K–12 Curriculum, then Riemann Integrals, Volumes & Fundamental Theorem (g12-integrals-ftc), then Game Challenge.
+2. Open Hint Crystal. It reveals F(2) - F(0) = 8. Refresh before checking or claiming anything. Return to that same standard challenge.
+3. Enter 8 with Add 5 and three Add 1 actions. Answer the missions 25 meters, 16, and f(x) itself! Select Claim Mastery Stars. The reproduced result is Independent Full Mastery, 675 points, 3/3 stars, and +300 Mastery XP. This item should carry its recorded hint.
+
+Implementation scope
+- Persist answer-revealing hints and first submissions for the builder and missions at the point they occur. Key the records by profile, concept, variant, and stable item identity. A new attempt ID, tab, or component mount must inherit relevant existing item evidence. Keep prior awards and legacy saves, and label any unknown older provenance accurately.
+- Use the durable record for results, badges, and the existing reward decision. Keep the genuinely different alternative available after assisted practice and classify a used alternative by its own history. Preserve repeat-award protection in a second tab and keep the Learner and Demo records isolated.
+
+Acceptance criteria
+1. Replay the exact refresh path and obtain the same assisted outcome as the uninterrupted hinted control: 525 points, 2/3 stars, +180 Mastery XP, and +15 Practice XP on a clean profile. Also cover opening a hint and returning through lesson navigation and through a second tab before any result is claimed.
+2. Record a builder wrong check or a mission hint, refresh before finishing the challenge, and return to the same item. The final record shows the specific assistance. Actions consisting only of reading or moving keyboard focus keep a fresh item eligible.
+3. A clean unhinted perfect run still earns 675 points, 3 stars, and +300 Mastery XP. After the assisted route, use the distinct 27-unit alternative and complete its fresh missions for the remaining +120 Mastery XP once. Repeated or overlapping result claims add zero duplicate reward. Check that zero-evidence results, the existing Campaign rule, old saves, and Demo isolation still pass.
+4. Run npm ci, npm run build, npm run test:unit, and npm run test:e2e locally. Then run npm run test:e2e with BASE_URL set to the public URL. Add a test that fails on the specific click-hint / refresh-before-submit sequence. Include builder and mission persistence at 390×844 and a clean keyboard-only control.
+
+Delivery
+Report the GitHub SHA, Vercel deployment and production URL, old and new scores, exact reproduction steps, and test counts. Distinguish directly verified production results from local results.

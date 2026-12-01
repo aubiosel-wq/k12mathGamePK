@@ -1,0 +1,27 @@
+You are maintaining Agent 5's NUMINA in the OrchCarbonHigh2 repository.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh2
+
+Production
+https://k12math-orchcarbonhigh2.vercel.app/
+
+Reviewed baseline
+6c00084dac563e3e35e27f0db27a6c5cb6170c4b
+
+Goal
+Verify and, where needed, strengthen Campaign goal consistency when the same learner uses two tabs.
+
+Baseline check
+In a fresh Campaign profile open /?view=matrix2d&concept=g12-integrals&tab=sim2d. Set the integral as a goal, pass two available prerequisite quests in Campaign, refresh, and resume. The production suite verified the full route from 0/87 through the remaining prerequisites to the sim2d chamber. The existing general two-tab suite also passed. This follow-up focuses on overlapping goal actions.
+
+Implementation scope
+Use the existing saved Campaign goal and shared gate. Verify a goal replacement and cancellation while another tab is open on a prerequisite. Make the target, requested tab and cancellation converge while retaining assessed progress and once-per-item rewards. Provide a visible way to resume whichever goal is current.
+
+Acceptance criteria
+1. Set the Grade 12 goal and open a prerequisite in tab A. In tab B replace the target, and then cancel it in a separate run. Let tab A finish its already-open quest. Close both and reopen. Its assessment is kept once, and the old target does not return or open automatically. Report the observed state for all tab orders tested.
+2. Set an integral goal again, earn assessed prerequisites through the regular Campaign route, and reopen sim2d once the gate passes. Compare the 2/3 and 3/3 readiness cases across Atlas, Map, lesson link, resume and share. Free mode and participation-only outcomes keep their existing behavior.
+3. At 390×844, operate goal replacement, cancellation and resume by keyboard. Verify the Grade 3 transfer reward, 4.6500 at b = 3 and the zero-width integral. Run the frozen pnpm install, build, verify:curriculum, test:unit and production test:e2e with PLAYWRIGHT_BASE_URL.
+
+Delivery
+Report the GitHub SHA, Vercel deployment, public URL, test counts, and steps to check the goal and reward after a cold reopen.

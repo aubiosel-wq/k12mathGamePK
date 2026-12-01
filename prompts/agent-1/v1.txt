@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+add658cd23f875473e6b65f545746fe192e1d312
+
+Goal
+Turn the Grade 12 Reservoir Accumulator lesson into a keyboard-playable experiment that gives learners a way to demonstrate independent understanding of signed accumulation.
+
+Baseline check
+Open /#lesson/g12-integral in a fresh profile. The current model uses r(t) = 2t L/min and displays 1, 4, and 9 L at t = 1, 2, and 3. The lesson text describes negative rates and the assessment includes a drain scenario. Record this path before implementing the interactive signed-flow case.
+
+Implementation scope
+- Work inside the existing reservoir lesson. Keep its explanation, entry point, and prerequisites usable. Let the learner change the endpoint b, partition count N, and rectangle method. Add the signed flow r(t) = 2t - 3 and label inflow, outflow, estimated net change, exact net change, and error in liters. Drive the graph and readout from the same calculation.
+- Add a short guided exercise and an independent transfer with a different interval or rate. Use a named input and show mathematical feedback for treating negative area as positive. Persist the first submitted answer and any answer-revealing hint for the item. Give a learner who needs help a distinct fresh item. Keep the lesson reward consistent with Mathlands and idempotent.
+
+Acceptance criteria
+1. On [0,3] with r(t) = 2t and N = 4, left, midpoint, and right estimates are 6.75, 9, and 11.25 L. The exact change is 9 L. At N = 64, left and right errors are smaller. For r(t) = 2t - 3, exact net change is -2 L at b = 2 and 0 L at b = 3, with 2.25 L entering and 2.25 L leaving over [0,3]. At b = 0, all totals and estimates are zero.
+2. A correct first unaided answer on a fresh item records independent evidence. Opening an answer-revealing hint or submitting a wrong answer makes that item practice across reload. A genuinely new item can still earn independent evidence. Replay adds zero duplicate XP.
+3. At 390×844, complete the lesson with Tab, arrow keys, and Enter. Verify the named controls, readable status and result, and a layout without page-level horizontal overflow. Check that an existing save, the Fraction Isles equivalence flow, and Starlight Relay still work.
+4. Add numerical, evidence, and browser regression tests. Run pnpm install --frozen-lockfile, pnpm test, and the Playwright suite. After publishing through the existing workflow, run pnpm run verify:release <previous-sha> <release-sha> and confirm that the changed lesson assets and existing critical assets were checked.
+
+Delivery
+Report the commit SHA, Vercel deployment and production URL, exact numeric results, test counts, and a short keyboard reproduction path. If production access blocks verification, give the completed preview evidence and identify the blocked check.

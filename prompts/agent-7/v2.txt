@@ -1,0 +1,27 @@
+You are maintaining Agent 7's LUMINA.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_4NeonExtra
+
+Production
+https://k12math-4neonextra.vercel.app/
+
+Reviewed baseline
+5b11002c40483a59f4a706e1c180509248ece89a
+
+Goal
+Support a learner who used help on both the standard and the existing alternative integral challenges, while keeping earlier items recognizable as practice.
+
+Baseline check
+In a new Learner profile open K–12 Curriculum, Riemann Integrals, Volumes & Fundamental Theorem, then Game Challenge. Reveal the standard builder hint, refresh before checking, and complete the same tasks. The reviewed release now gives 525 points, 2 stars, +180 Mastery XP and +15 Practice XP. Open the 27-unit alternative, reveal a hint and return to it. Confirm the same alternative retains its practice history.
+
+Implementation scope
+For this integral lesson, provide a clearly separate unused follow-up after the earlier variants have been attempted. Use a new builder and mission values supported by the lesson's mathematics. Key each item by its stable identity. Give the learner a clear choice between practice and eligible transfer. Use the existing earned-star and XP transactions, and preserve legacy and Demo profiles.
+
+Acceptance criteria
+1. Use hints on the standard and original alternate challenge, leave before submission, reload and return. Both preserve their own assistance. Revisiting either adds no independent full-mastery award.
+2. An unused follow-up can reach the existing documented maximum on a clean first submission. Reload and a two-tab replay preserve a single full-mastery award. Verify the 525-point assisted route separately from an entirely clean 675-point, three-star, +300 Mastery XP run.
+3. At 390×844, discover the new route and submit by keyboard. Keep zero-evidence and Demo separation, correct-value wrong-unit fractions, and the zero-width integral. Run npm ci, npm run build, npm run test:unit, local npm run test:e2e and the production suite with BASE_URL.
+
+Delivery
+Report the GitHub SHA, Vercel links, exact numerical examples for the new items, and observed stars and XP for the three paths and replay.

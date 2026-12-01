@@ -1,0 +1,28 @@
+You are maintaining Agent 4's PRISMIA.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_4carbonHigh
+
+Production
+https://k12math-4carbonhigh.vercel.app/
+
+Reviewed baseline
+057c5bb7983a33aa3a6353373044d8f08e6093b8
+
+Goal
+Give the learner one independent equivalent-fraction transfer that uses a number line after a calibration activity.
+
+Baseline check
+In Unit Fractions & Equivalence, open the Builder hint in Harmonic Measure Calibration and submit 12/16. Use the three original alternates and revisit Stained-Glass Rose Window. The corrected 6/15 now stays practice. The unseen fourth calibration still awards one star and the remaining 40 shards. Keep those verified outcomes.
+
+Implementation scope
+Add one short number-line transfer option within the two fraction assessment paths. Use equal partitions and an explicit requested unit. Give the line item its own durable ID and use the current attempted-item and once-only award ledger. Keep previous calibration items reachable and allow a learner who used the line item's hint to return to practice and try a genuinely unused item.
+
+Acceptance criteria
+1. In a case with 12 equal intervals, identify the point for 3/4 as 9/12. Distinguish the correct value from a response that uses the wrong requested unit. Report the direction for a lower point and a higher point. Keyboard and visible controls show the same position.
+2. A new line item awards independent evidence on a correct first unaided submission. Reload, reopening the same item, or doing an alternate after the same assessed award adds zero duplicate stars and shards. Earlier attempts still appear in practice, including migrated histories when their original provenance is unknown.
+3. Complete the path at 390×844 by keyboard. Check focus on returning from the line task and on Escape from the prerequisite dialogue. Preserve all three calculus entry gates and the Grade 12 integral values of 7.9988 midpoint and 8 exact.
+4. Run pnpm install --frozen-lockfile, pnpm run build, pnpm run check:curriculum, pnpm run test:unit, and the Playwright suite against the deployment with PLAYWRIGHT_BASE_URL.
+
+Delivery
+Provide the GitHub SHA, Vercel deployment and public URL, the math samples, test counts and exact practice versus independent reproduction steps.

@@ -738,10 +738,10 @@
   "current": [
     {
       "id": 1,
-      "sha": "add658cd23f875473e6b65f545746fe192e1d312",
+      "sha": "1d8fea623d48d97a4433266c47e91accb6a39626",
       "items": [
         10,
-        7,
+        8,
         7,
         8,
         8,
@@ -749,7 +749,7 @@
         5,
         5,
         5,
-        3,
+        4,
         6,
         5,
         4,
@@ -761,21 +761,21 @@
         4
       ],
       "dims": [
-        24,
+        25,
         20,
-        18,
+        19,
         15,
         10,
         10
       ],
-      "total": 97,
-      "stage": "发布校验",
+      "total": 99,
+      "stage": "水库积分与键盘工坊",
       "status": "通过",
-      "thisReview": false
+      "thisReview": true
     },
     {
       "id": 2,
-      "sha": "b2766c23220ebaa6d728d80913d4d8e132420537",
+      "sha": "c2ea61e4c7a83ed1f2a1e0df0aa19dd5a849f442",
       "items": [
         10,
         8,
@@ -806,13 +806,13 @@
         9
       ],
       "total": 98,
-      "stage": "分数朗读与分班",
-      "status": "通过",
-      "thisReview": false
+      "stage": "测试辅助代码",
+      "status": "部分通过",
+      "thisReview": true
     },
     {
       "id": 3,
-      "sha": "1fc4cbaeae3df3077e316abdd6b7fd2734536c68",
+      "sha": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
       "items": [
         10,
         8,
@@ -822,7 +822,7 @@
         4,
         5,
         5,
-        4,
+        5,
         4,
         5,
         5,
@@ -837,19 +837,19 @@
       "dims": [
         25,
         17,
-        18,
+        19,
         14,
         10,
         9
       ],
-      "total": 93,
-      "stage": "多轮后 · 分数迁移",
+      "total": 94,
+      "stage": "多分数迁移",
       "status": "通过",
       "thisReview": true
     },
     {
       "id": 4,
-      "sha": "0112b33a41e5b694a2f2e030d7d94d500058cfe5",
+      "sha": "057c5bb7983a33aa3a6353373044d8f08e6093b8",
       "items": [
         10,
         8,
@@ -860,7 +860,7 @@
         6,
         5,
         5,
-        3,
+        4,
         5,
         5,
         4,
@@ -874,19 +874,19 @@
       "dims": [
         24,
         19,
-        19,
+        20,
         14,
         10,
         9
       ],
-      "total": 95,
-      "stage": "第 2 轮",
+      "total": 96,
+      "stage": "备用题证据",
       "status": "通过",
       "thisReview": true
     },
     {
       "id": 5,
-      "sha": "1bfa2adfecee6a5116ee720c1b3bf81f9d60b1d5",
+      "sha": "6c00084dac563e3e35e27f0db27a6c5cb6170c4b",
       "items": [
         10,
         8,
@@ -898,7 +898,7 @@
         5,
         5,
         3,
-        5,
+        6,
         5,
         4,
         3,
@@ -912,18 +912,18 @@
         25,
         20,
         18,
-        14,
+        15,
         10,
         9
       ],
-      "total": 96,
-      "stage": "第 2 轮",
+      "total": 97,
+      "stage": "Campaign 目标",
       "status": "通过",
       "thisReview": true
     },
     {
       "id": 6,
-      "sha": "264c135875d19087851a4afe4c65782ab1f669eb",
+      "sha": "8c4a29fb1cb5a88acbb3fb611bb8123daffc26a1",
       "items": [
         9,
         8,
@@ -936,31 +936,31 @@
         5,
         4,
         5,
-        4,
-        4,
-        3,
+        5,
         4,
         3,
+        4,
         3,
         3,
+        2,
         3
       ],
       "dims": [
         24,
         19,
         20,
-        13,
+        14,
         10,
-        9
+        8
       ],
       "total": 95,
-      "stage": "第 2 轮",
-      "status": "通过",
+      "stage": "六年级比例迁移",
+      "status": "部分通过",
       "thisReview": true
     },
     {
       "id": 7,
-      "sha": "5da080c236ff3eed09258d23fcab22f046475f38",
+      "sha": "5b11002c40483a59f4a706e1c180509248ece89a",
       "items": [
         10,
         8,
@@ -971,10 +971,10 @@
         5,
         5,
         4,
-        3,
+        4,
         5,
         4,
-        3,
+        4,
         3,
         4,
         3,
@@ -985,14 +985,14 @@
       "dims": [
         25,
         20,
-        17,
-        12,
+        18,
+        13,
         10,
         9
       ],
-      "total": 93,
-      "stage": "第 2 轮",
-      "status": "部分通过",
+      "total": 95,
+      "stage": "交卷前证据",
+      "status": "通过",
       "thisReview": true
     }
   ]

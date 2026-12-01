@@ -5,11 +5,15 @@ import MarkdownIt from 'markdown-it';
 import agents from '../data/agents.json' with { type: 'json' };
 import archive from '../data/history.json' with { type: 'json' };
 import reports from '../data/reports.json' with { type: 'json' };
+import promptReleases from '../data/prompts.json' with { type: 'json' };
+import watch from '../data/watch.json' with { type: 'json' };
 import scores from '../data/scores.json' with { type: 'json' };
 import { fullSha } from '../lib/github.mjs';
 import { escape, home, layout } from '../lib/render.mjs';
+import { buildPrompts, latestPromptMarkdown } from '../lib/prompts.mjs';
 
-const model = { agents, archive, reports, ...scores };
+const promptVersions = Object.fromEntries(agents.map(({ id }) => [id, promptReleases[id].at(-1).versionNumber]));
+const model = { agents, archive, reports, promptVersions, ...scores };
 const maximums = [[10, 8, 7], [8, 8, 4], [6, 5, 5, 4], [6, 5, 4], [3, 4, 3], [3, 3, 4]];
 const allSums = (values) => values.reduce((sum, value) => sum + value, 0);
 assert.equal(allSums(scores.rubric.map(({ max }) => max)), 100);
@@ -68,12 +72,15 @@ await cp(new URL('lib/render.mjs', source), output('lib/render.mjs'));
 await cp(new URL('evidence/', source), output('evidence/'), { recursive: true });
 
 const md = new MarkdownIt({ html: false, linkify: false });
+const latestPrompts = await buildPrompts(source, output, agents, promptReleases, archive);
 let table = 0;
 md.renderer.rules.table_open = () => `<div class="table-scroll" role="region" tabindex="0" aria-label="报告表格 ${++table}"><table>`;
 md.renderer.rules.table_close = () => '</table></div>';
 for (const report of reports) {
   assert.match(report.id, /^[a-z\d-]+$/);
-  const content = await readFile(new URL(`reports/${report.id}.md`, source), 'utf8');
+  const content = report.id === 'next-iteration-briefs'
+    ? latestPromptMarkdown(latestPrompts)
+    : await readFile(new URL(`reports/${report.id}.md`, source), 'utf8');
   assert.doesNotMatch(content, /\/(?:Users\/|private\/tmp\/)/, `Local path in ${report.id}`);
   table = 0;
   const isPromptLibrary = report.type === 'iteration-prompts';
@@ -110,5 +117,6 @@ for (const report of reports) {
   await writeFile(output(`reports/${report.id}.md`), content);
 }
 await writeFile(output('catalog.json'), JSON.stringify(model));
+await writeFile(output('watch.json'), JSON.stringify(watch, null, 2) + '\n');
 await writeFile(output('index.html'), home(model));
 console.log(`Built ${agents.length} agents, ${Object.values(archive.versions).flat().length} source snapshots, and ${reports.length} reports.`);

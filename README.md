@@ -22,11 +22,11 @@ npm run preview
 - `npm run build` 校验每个评分项、分数总和及提交链接。构建通过后提交并推送 `main`，再用已关联的 Vercel CLI 部署该提交快照。当前 Vercel GitHub App 尚无本仓库的授权。只同步源码档案时，保留上次验证的生产提交和验收报告。
 - GitHub 速率受限时可在本地终端或 Vercel Function 设置 `PK_GITHUB_TOKEN`，只需要读取这些公开仓库。页面不会收到该变量。
 
-## 迭代提示词
+## 定时复核与迭代提示词
 
-每次给 Agent 拟定下一步迭代提示词时，同步发布到 `/reports/next-iteration-briefs`。该入口按 Agent 保留各自最近一份完整英文提示词，作品卡使用固定的 `#agent-1` 至 `#agent-7` 链接。
+按 [复核发布流程](docs/review-workflow.md) 使用 `npm run watch` 查 PR、生产部署记录与公开产物，按固定 SHA 独立复验并保留历史成绩。站点的 [最新观察记录](https://k12mathgamepk.vercel.app/watch.json) 随复核发布。
 
-发布新一轮时，先把上一份提示词目录以独立的日期与批次名称复制到 `reports/`，在 `data/reports.json` 同步登记为历史报告，再更新本轮涉及的 Agent 提示词和日期。每篇目录沿用 `iteration-prompts` 类型和七个 Agent 标题。构建、推送并部署后，在生产确认新提示词可复制。
+各 Agent 的固定页面为 `/prompts/agent-N`，机器读取 `/prompts/agent-N/latest.json`。该清单给出递增的 `versionNumber`、`baselineSha`、`sha256` 和固定的 `promptUrl`。每次发出后续英文迭代任务时用 `npm run add-prompt` 登记新版本。之前的纯文本版本和聚合提示词档案均可下载，全部 Agent 的当前版本仍在 `/reports/next-iteration-briefs`。
 
 ## 快照复现
 

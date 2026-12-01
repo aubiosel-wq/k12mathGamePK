@@ -1,0 +1,27 @@
+You are maintaining Agent 3's NUMINA in the OrchCarbonHigh repository.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh
+
+Production
+https://k12math-orchcarbonhigh.vercel.app/
+
+Reviewed baseline
+064582a0ab0b06cfd291a7d515a80bd1c1fc9d63
+
+Priority
+Make the two-tab lab-reward acceptance deterministic enough to tell a real persistence defect from a stale button lookup.
+
+Reproduction
+Run npm run test:browser:prod -- --workers=1 -g "simultaneous durable writes". In the same-lab case the two tabs initially expose Record Lab Exploration. If one tab records it first, the other can change to Lab Exploration Recorded while Playwright is still waiting to click the original label. The full independent sweep hit a 45-second timeout at that second click. The exact isolated case passed on retry.
+
+Implementation scope
+Synchronize the two input attempts after confirming both initial controls are available. Allow the second tab's correctly synchronized terminal state. Assert the final state from a new page after closing both tabs. Retain real product assertions in the distinct-lab, duplicate-lab, reset, and StorageEvent-only cases. Change persistence code only if a repeatable application-level failure remains.
+
+Acceptance criteria
+1. Verify first action from either tab, separate lab grants totaling 30 XP, duplicate grants totaling 15 XP, and a reset that remains 0 XP after the stale tab closes. The production check must fail if an actual duplicate or lost award occurs.
+2. Run the targeted concurrent case five times locally and five times on production. Record each result and the delivered full local and production browser suites. Keep the multi-part comparison and equality tests, hint history, keyboard transfer at 390×844, and the exact 4.65 integration readout passing.
+3. Run npm ci, npm test and npm run build. Use a bounded retry expectation tied to the visible terminal state. Preserve two-tab coverage without swallowing timeouts or removing XP assertions.
+
+Delivery
+Report the review and release SHAs, Vercel links, the original timeout path, the five-run evidence, and whether any product-state change was needed.

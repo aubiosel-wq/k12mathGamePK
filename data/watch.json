@@ -1,0 +1,92 @@
+{
+  "observedAt": "2026-12-01T14:49:46.679Z",
+  "agents": [
+    {
+      "agentId": 1,
+      "headSha": "1d8fea623d48d97a4433266c47e91accb6a39626",
+      "pullRequests": [],
+      "deploymentRecords": [],
+      "production": {
+        "fingerprint": "5d7f0de6e86ac88d841354e87a66c8cc94e915e5abee37111c7a2e7138637e5a",
+        "entryAssets": 73
+      },
+      "vercelAlias": {
+        "id": "dpl_EUmxpHCW42aigvZ332ft2jqdfG5B",
+        "sha": "1d8fea623d48d97a4433266c47e91accb6a39626",
+        "url": "https://k12mathgame-abmotcz4g-rock-jp.vercel.app"
+      }
+    },
+    {
+      "agentId": 2,
+      "headSha": "c2ea61e4c7a83ed1f2a1e0df0aa19dd5a849f442",
+      "pullRequests": [],
+      "deploymentRecords": [
+        "https://vercel.com/mkey1588-glitchs-projects/k12math/EbZVbP43kTK4kBvM2pDtVdPkMQsB"
+      ],
+      "production": {
+        "fingerprint": "cfc2db7567b8ce83217bf68936b998d053fd107b1bec4dfda7ddd1ee5d7d83f2",
+        "entryAssets": 3
+      }
+    },
+    {
+      "agentId": 3,
+      "headSha": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
+      "pullRequests": [],
+      "deploymentRecords": [
+        "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/7ph7uJHCVjRMsxEJ2m1bxo82JTEY"
+      ],
+      "production": {
+        "fingerprint": "2cb8287f99d1f7b5d2debbe49557f2d9916caa5f1f5fc6650bb9e827753a1b88",
+        "entryAssets": 2
+      }
+    },
+    {
+      "agentId": 4,
+      "headSha": "057c5bb7983a33aa3a6353373044d8f08e6093b8",
+      "pullRequests": [],
+      "deploymentRecords": [
+        "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/CwTgasjaJP4nWqyK8JNaPFhqfaBu"
+      ],
+      "production": {
+        "fingerprint": "7029c9f4be3cecdc9e7e32a24d761a2482823d7799b79e6b8bb40cb4bcfbab78",
+        "entryAssets": 5
+      }
+    },
+    {
+      "agentId": 5,
+      "headSha": "6c00084dac563e3e35e27f0db27a6c5cb6170c4b",
+      "pullRequests": [],
+      "deploymentRecords": [
+        "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh2/FaKmphXR9agqRt8NKMBpj2dLZsnF"
+      ],
+      "production": {
+        "fingerprint": "1731266911f969ca1a4134a11d0b70d2b064d9dfd429fa8c7b6e0b6e690e9dc6",
+        "entryAssets": 2
+      }
+    },
+    {
+      "agentId": 6,
+      "headSha": "8c4a29fb1cb5a88acbb3fb611bb8123daffc26a1",
+      "pullRequests": [],
+      "deploymentRecords": [
+        "https://vercel.com/mkey1588-glitchs-projects/k12math-orchneonextra/B4ucqHGzRvCSXK2a9QRw2zVNGEFt"
+      ],
+      "production": {
+        "fingerprint": "218806d10f42e2301ee91838927c34d5b94a1d524ac162a491c74ab8f36bb41e",
+        "entryAssets": 2
+      }
+    },
+    {
+      "agentId": 7,
+      "headSha": "5b11002c40483a59f4a706e1c180509248ece89a",
+      "pullRequests": [],
+      "deploymentRecords": [
+        "https://vercel.com/mkey1588-glitchs-projects/k12math-4neonextra/HZgtEpcprGSxvsQ2oncxrFtVr1Qq"
+      ],
+      "production": {
+        "fingerprint": "33d1e15d02617bfc6775aa37e75de34ed3b0a7d0c17f9ba241a421e869ca8a68",
+        "entryAssets": 4
+      }
+    }
+  ]
+}

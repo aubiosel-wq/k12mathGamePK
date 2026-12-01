@@ -1,0 +1,27 @@
+You are maintaining Agent 6's AXIOMA.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_OrchNeonExtra
+
+Production
+https://k12math-orchneonextra.vercel.app/
+
+Reviewed baseline
+8c4a29fb1cb5a88acbb3fb611bb8123daffc26a1
+
+Priority
+Make the Grade 6 simultaneous-submission acceptance run reliably against the public deployment.
+
+Reproduction
+Run the Grade 6 Ratios original-path case in e2e/axioma.spec.ts against production. After the practice trial reaches 140 XP, open Berry Syrup Fizz in two tabs, enter 12 in both, and submit. The unmodified run timed out twice at 45 seconds. The captured result showed Independent Evidence at 200 XP. An independent reproduction that located both visible submit controls before clicking verified 200 XP after reload.
+
+Implementation scope
+Synchronize the two submit actions from known ready states and account for the second tab already receiving a completed result. Keep both-tab and cold-reload assertions. If a true product issue appears, fix the evidence transaction or feedback at its source. Keep the independent bonus at most once, even when repetitions or stale reads overlap.
+
+Acceptance criteria
+1. From 140 XP, the correct 4:7 to ?:21 answer of 12 reaches exactly 200 XP and one Independent Evidence record. Reopen in a clean tab in the same profile and confirm both values. Replaying the item adds zero XP.
+2. Isolate a wrong answer and the visual hint for the original 9-cup and 4-scoop tasks. Both remain practice across navigation and reload. The 390×844 fresh interactive control for the 3:4 case still works by keyboard, with a correct target of 9.
+3. Run the native case five consecutive times against production with ordinary timeout settings. Run npm ci, npm test, npm run build, and the full browser suite with PLAYWRIGHT_BASE_URL. Keep the prior Grade 3, migration and WebGL fallback cases.
+
+Delivery
+Report the commit SHA, Vercel deployment, production URL, reliable test counts, both-tab reproduction, and any product-state issue separated from browser timing.

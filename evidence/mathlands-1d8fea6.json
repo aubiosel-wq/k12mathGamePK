@@ -1,0 +1,319 @@
+{
+  "checkedAt": "2026-12-01T14:50:33.566Z",
+  "previousSha": "add658cd23f875473e6b65f545746fe192e1d312",
+  "releaseSha": "1d8fea623d48d97a4433266c47e91accb6a39626",
+  "productionUrl": "https://k12mathgame.vercel.app/",
+  "githubMainSha": "1d8fea623d48d97a4433266c47e91accb6a39626",
+  "deploymentId": "dpl_EUmxpHCW42aigvZ332ft2jqdfG5B",
+  "deploymentUrl": "https://k12mathgame-abmotcz4g-rock-jp.vercel.app",
+  "deploymentSourceSha": "1d8fea623d48d97a4433266c47e91accb6a39626",
+  "deploymentTarget": "production",
+  "deploymentReadyState": "READY",
+  "deploymentAliases": [
+    "k12mathgame.vercel.app",
+    "k12mathgame-rock-jp.vercel.app"
+  ],
+  "status": "passed",
+  "assets": [
+    {
+      "file": "dist/index.html",
+      "url": "https://k12mathgame.vercel.app/",
+      "critical": true,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "4e5331954053154dcbe9bf267c2924c145d37f4e",
+      "httpStatus": 200,
+      "actualBlob": "4e5331954053154dcbe9bf267c2924c145d37f4e"
+    },
+    {
+      "file": "dist/game.js",
+      "url": "https://k12mathgame.vercel.app/game.js",
+      "critical": true,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "21aa028c4f9972113b02e2ae3fa734a1fa484bd1",
+      "httpStatus": 200,
+      "actualBlob": "21aa028c4f9972113b02e2ae3fa734a1fa484bd1"
+    },
+    {
+      "file": "dist/starlight-relay.js",
+      "url": "https://k12mathgame.vercel.app/starlight-relay.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "6f30ce5ec19361638c644ddd4194860196642c86",
+      "httpStatus": 200,
+      "actualBlob": "6f30ce5ec19361638c644ddd4194860196642c86"
+    },
+    {
+      "file": "dist/relay-atlas.js",
+      "url": "https://k12mathgame.vercel.app/relay-atlas.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "9172fa0173caaa911edfe3bb7e11d1505772c972",
+      "httpStatus": 200,
+      "actualBlob": "9172fa0173caaa911edfe3bb7e11d1505772c972"
+    },
+    {
+      "file": "dist/relay-encounters.js",
+      "url": "https://k12mathgame.vercel.app/relay-encounters.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "394ba03f4a2de0b6d2dfc0192db0403a2cc9369c",
+      "httpStatus": 200,
+      "actualBlob": "394ba03f4a2de0b6d2dfc0192db0403a2cc9369c"
+    },
+    {
+      "file": "dist/fraction-rail.js",
+      "url": "https://k12mathgame.vercel.app/fraction-rail.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "3ec25e3329d3517402742397a4514f7ebcb1ccf9",
+      "httpStatus": 200,
+      "actualBlob": "3ec25e3329d3517402742397a4514f7ebcb1ccf9"
+    },
+    {
+      "file": "dist/isles-workshop.js",
+      "url": "https://k12mathgame.vercel.app/isles-workshop.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "6d454b5350951ea381d92ab363bbff69f158d07b",
+      "httpStatus": 200,
+      "actualBlob": "6d454b5350951ea381d92ab363bbff69f158d07b"
+    },
+    {
+      "file": "dist/beacon-sequences.css",
+      "url": "https://k12mathgame.vercel.app/beacon-sequences.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "d3710e6a1aa07e548e5812572a3292a47c82c275",
+      "httpStatus": 200,
+      "actualBlob": "d3710e6a1aa07e548e5812572a3292a47c82c275"
+    },
+    {
+      "file": "dist/beacon-sequences.js",
+      "url": "https://k12mathgame.vercel.app/beacon-sequences.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "f6a2412128a327b27a89b0f6187a8299379a2bc9",
+      "httpStatus": 200,
+      "actualBlob": "f6a2412128a327b27a89b0f6187a8299379a2bc9"
+    },
+    {
+      "file": "dist/calculus-lesson.css",
+      "url": "https://k12mathgame.vercel.app/calculus-lesson.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "6d564ef0d3f3181743712e63b85513653206926a",
+      "httpStatus": 200,
+      "actualBlob": "6d564ef0d3f3181743712e63b85513653206926a"
+    },
+    {
+      "file": "dist/calculus-lesson.js",
+      "url": "https://k12mathgame.vercel.app/calculus-lesson.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "3715e0a3bb5d67bf74836909c4172260fec5c269",
+      "httpStatus": 200,
+      "actualBlob": "3715e0a3bb5d67bf74836909c4172260fec5c269"
+    },
+    {
+      "file": "dist/doubling-vault.css",
+      "url": "https://k12mathgame.vercel.app/doubling-vault.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "089adc0cbdb8b6aa63105ba9f6d2f76d85345caa",
+      "httpStatus": 200,
+      "actualBlob": "089adc0cbdb8b6aa63105ba9f6d2f76d85345caa"
+    },
+    {
+      "file": "dist/doubling-vault.js",
+      "url": "https://k12mathgame.vercel.app/doubling-vault.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "a65e62bf1223acd6b1ae0bc6508c3093149eb8f1",
+      "httpStatus": 200,
+      "actualBlob": "a65e62bf1223acd6b1ae0bc6508c3093149eb8f1"
+    },
+    {
+      "file": "dist/market-ledger.css",
+      "url": "https://k12mathgame.vercel.app/market-ledger.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "4467b24a0d7136cb328fc67f558a5f0b1221a836",
+      "httpStatus": 200,
+      "actualBlob": "4467b24a0d7136cb328fc67f558a5f0b1221a836"
+    },
+    {
+      "file": "dist/market-ledger.js",
+      "url": "https://k12mathgame.vercel.app/market-ledger.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "1d266f53fea25d19b9e27a2478ff0a2e40357110",
+      "httpStatus": 200,
+      "actualBlob": "1d266f53fea25d19b9e27a2478ff0a2e40357110"
+    },
+    {
+      "file": "dist/missing-point.css",
+      "url": "https://k12mathgame.vercel.app/missing-point.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "1844a81b7bffa363bda81bb15efac64e1b7242f0",
+      "httpStatus": 200,
+      "actualBlob": "1844a81b7bffa363bda81bb15efac64e1b7242f0"
+    },
+    {
+      "file": "dist/missing-point.js",
+      "url": "https://k12mathgame.vercel.app/missing-point.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "897071e3dedc3e8025dd3e6b8ce99ae3301f0ed1",
+      "httpStatus": 200,
+      "actualBlob": "897071e3dedc3e8025dd3e6b8ce99ae3301f0ed1"
+    },
+    {
+      "file": "dist/models.js",
+      "url": "https://k12mathgame.vercel.app/models.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "a217d3a905dcef4bb6179c54017b8ff46ac65c47",
+      "httpStatus": 200,
+      "actualBlob": "a217d3a905dcef4bb6179c54017b8ff46ac65c47"
+    },
+    {
+      "file": "dist/precision-workshop.css",
+      "url": "https://k12mathgame.vercel.app/precision-workshop.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "bf10a1d07f7609fe1b935dd4949c3dcb9a04d6ff",
+      "httpStatus": 200,
+      "actualBlob": "bf10a1d07f7609fe1b935dd4949c3dcb9a04d6ff"
+    },
+    {
+      "file": "dist/precision-workshop.js",
+      "url": "https://k12mathgame.vercel.app/precision-workshop.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "fcb997d18a67fba3aa7924d0bd5553a710d2f6da",
+      "httpStatus": 200,
+      "actualBlob": "fcb997d18a67fba3aa7924d0bd5553a710d2f6da"
+    },
+    {
+      "file": "dist/primary.js",
+      "url": "https://k12mathgame.vercel.app/primary.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "ec519e238473f2d5e648f02c5c6aafdb4bde4fe0",
+      "httpStatus": 200,
+      "actualBlob": "ec519e238473f2d5e648f02c5c6aafdb4bde4fe0"
+    },
+    {
+      "file": "dist/repeating-span.css",
+      "url": "https://k12mathgame.vercel.app/repeating-span.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "3b3311442ae1c896968ad6f38bf7bf17f19894d2",
+      "httpStatus": 200,
+      "actualBlob": "3b3311442ae1c896968ad6f38bf7bf17f19894d2"
+    },
+    {
+      "file": "dist/repeating-span.js",
+      "url": "https://k12mathgame.vercel.app/repeating-span.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "52a35d9352669ded2a71280d2e762b6017cb3ce0",
+      "httpStatus": 200,
+      "actualBlob": "52a35d9352669ded2a71280d2e762b6017cb3ce0"
+    },
+    {
+      "file": "dist/reservoir.css",
+      "url": "https://k12mathgame.vercel.app/reservoir.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "d53a369869128c33f9b59ac352dc07a7d0e3e68c",
+      "httpStatus": 200,
+      "actualBlob": "d53a369869128c33f9b59ac352dc07a7d0e3e68c"
+    },
+    {
+      "file": "dist/reservoir.js",
+      "url": "https://k12mathgame.vercel.app/reservoir.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "f02ded94c0eb1d855525e6e9e77c6f45b780e8b8",
+      "httpStatus": 200,
+      "actualBlob": "f02ded94c0eb1d855525e6e9e77c6f45b780e8b8"
+    },
+    {
+      "file": "dist/secondary.js",
+      "url": "https://k12mathgame.vercel.app/secondary.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "3b2c7ecfe7a01d32bb0dae2395204f286ff1e6d7",
+      "httpStatus": 200,
+      "actualBlob": "3b2c7ecfe7a01d32bb0dae2395204f286ff1e6d7"
+    },
+    {
+      "file": "dist/summit.css",
+      "url": "https://k12mathgame.vercel.app/summit.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "e766eb92ccfed90ab9175fa92b949a65c7243692",
+      "httpStatus": 200,
+      "actualBlob": "e766eb92ccfed90ab9175fa92b949a65c7243692"
+    },
+    {
+      "file": "dist/summit.js",
+      "url": "https://k12mathgame.vercel.app/summit.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "e2210dddc83d711faee2af9a8ca470fbea88887d",
+      "httpStatus": 200,
+      "actualBlob": "e2210dddc83d711faee2af9a8ca470fbea88887d"
+    },
+    {
+      "file": "dist/trading-post-discounts.css",
+      "url": "https://k12mathgame.vercel.app/trading-post-discounts.css",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "950e6ad8cad115a4eefd7506ad1658161993a128",
+      "httpStatus": 200,
+      "actualBlob": "950e6ad8cad115a4eefd7506ad1658161993a128"
+    },
+    {
+      "file": "dist/trading-post-discounts.js",
+      "url": "https://k12mathgame.vercel.app/trading-post-discounts.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "b7c81475cc0bca713b58e5c8a7c6494d888194ca",
+      "httpStatus": 200,
+      "actualBlob": "b7c81475cc0bca713b58e5c8a7c6494d888194ca"
+    }
+  ]
+}

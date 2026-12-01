@@ -1,0 +1,27 @@
+You are maintaining Agent 2's Axiom Atlas.
+
+Repository
+https://github.com/mkey1588-glitch/k12math
+
+Production
+https://k12math-peach.vercel.app/
+
+Reviewed baseline
+c2ea61e4c7a83ed1f2a1e0df0aa19dd5a849f442
+
+Priority
+Complete the outstanding real screen-reader acceptance for the fraction number-line learning path.
+
+Baseline check
+Open /?lesson=g3-fracline as a Grade 3 learner. Use the naming fixture for a fixed one-third question and import a synthetic save with g3-fracline due for Review Orbit. The latest reviewed commit changed e2e/fixtures.ts and repository instructions. The public application builds identically to that commit. Independent review passed browser accessibility assertions and verified the updated test helper. Real speech evidence remains pending.
+
+Implementation scope
+Run the first Quest, an independent correction with a unit, and Review Orbit with VoiceOver and Safari or NVDA and Firefox. Capture the question, step and current position, the response to a wrong answer, and the next focus announcement. Fix observed missing, duplicate, or out-of-order announcements in these paths. Keep the earlier test-helper synchronization and use the existing math-naming and assessment rules.
+
+Acceptance criteria
+1. Real spoken output gives the requested fraction representation for one third and four eighths, preserves the requested unit in correction, and gives a clear current position when the slider moves. Record the actual sequence for at least one Quest and one Review Orbit question.
+2. Use a 390×844 keyboard run to reproduce one error and complete the supported follow-up without losing focus. Reload an older synthetic save and verify the appropriate learning record, game stars, and next due date. Resume and the placement starting lesson remain distinct and reachable.
+3. Run npm ci, npm run ci and the names, mastery-loop, schedules, placement-start and mobile browser specs in their required projects. In the handoff, report the actual screen reader, OS, browser, and spoken result separately from DOM and automated accessibility assertions. Where equipment is unavailable, identify the remaining manual check explicitly.
+
+Delivery
+Provide exact production/preview links and SHA, evidence for each tested path, the test totals, and any device-specific behavior that still needs verification.

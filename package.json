@@ -9,7 +9,9 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "preview": "node scripts/preview.mjs",
-    "sync": "node scripts/sync.mjs"
+    "sync": "node scripts/sync.mjs",
+    "watch": "node scripts/watch.mjs",
+    "add-prompt": "node scripts/add-prompt.mjs"
   },
   "dependencies": {
     "markdown-it": "14.2.0"

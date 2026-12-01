@@ -1,0 +1,29 @@
+You are maintaining Agent 3's NUMINA K–12 Mathematics Odyssey in the OrchCarbonHigh repository.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh
+
+Production
+https://k12math-orchcarbonhigh.vercel.app/
+
+Reviewed baseline
+1fc4cbaeae3df3077e316abdd6b7fd2734536c68
+
+Goal
+Extend the Grade 3–5 transfer flow from comparing unit fractions to comparing and recognizing equality between fractions with different numerators. Keep the existing unit-fraction skill and its evidence recognizable.
+
+Baseline check
+Open /?topic=g35-fractions-decimals&step=lab2d. Complete the guided comparison, advance through the first four transfer items, and start Set 2. Confirm that a used question stays practice and that the next unseen question can demonstrate unit-fraction transfer. Continue to Set 3 and confirm the generated comparison has a stable identity after reload.
+
+Implementation scope
+- Add a small transfer step after the current unit-fraction sequence or as a clear adjacent choice within the same lesson. Use equal-sized wholes and exact rational comparisons. Include cases where comparing denominators alone gives the wrong answer, a case with the reverse comparison, and a case of equivalence. Keep answer-revealing explanations behind an explicit hint or submission.
+- Give each item a stable ID and classify its first submitted answer and hint exposure using the durable transfer records. Provide an unseen item with a different pair of fractions after practice. Display evidence by skill so a prior unit-fraction result cannot stand in for the new comparison skill. Keep existing learners' unit-fraction status, XP totals, and reset behavior.
+
+Acceptance criteria
+1. The item bank verifies 2/3 > 3/5, 3/5 < 2/3, and 3/4 = 6/8 with same-sized wholes. Each item provides named comparison controls, accepts the correct relation, and explains a wrong relation using equivalent partitions or another valid argument. An unopened item shows no answer.
+2. In 390×844, use the keyboard to complete a guided example, get a different transfer item, and earn the new evidence on a correct first unaided attempt. An earlier wrong answer or hint remains practice on the same item after navigation, reload, or a second tab. Replaying a recorded item adds zero duplicate evidence or rewards.
+3. Two tabs can advance to the same active item or reconstruct a consistent next item from the same use history. Verify that the existing fourth-item handoff, reset rules, Campaign sharing, and 15 XP duplicate / 30 XP distinct lab awards still pass. Check the 2D integral exact value of 4.65 at b = 3.
+4. Run npm ci, npm test, npm run build, and npm run test:browser before publishing. Then run npm run test:browser:prod. Add acceptance tests for the three comparison outcomes, keyboard use, and interrupted item evidence.
+
+Delivery
+Report the GitHub SHA, Vercel deployment and production URL, test totals, and exact steps for a wrong comparison followed by genuinely independent transfer.
