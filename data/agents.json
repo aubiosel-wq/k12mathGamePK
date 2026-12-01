@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Mathlands",
+    "platform": "Codex 主会话",
+    "repo": "aubiosel-wq/k12mathGame",
+    "live": "https://k12mathgame.vercel.app/",
+    "original": "https://mathlands-learning-atlas.mkey-it-5878.chatgpt.site/#relay",
+    "color": "#a45438",
+    "summary": "立体世界、分数群岛与星光接力，把数学操作接进逐步解锁的冒险主线。",
+    "verified": "add658cd23f875473e6b65f545746fe192e1d312"
+  },
+  {
+    "id": 2,
+    "name": "Axiom Atlas",
+    "platform": "Claude",
+    "repo": "mkey1588-glitch/k12math",
+    "live": "https://k12math-peach.vercel.app/",
+    "color": "#69518f",
+    "summary": "以年级、分班、课程图谱及 Review Orbit 组织从初次学习到长期复习的路径。",
+    "verified": "b2766c23220ebaa6d728d80913d4d8e132420537",
+    "missing": "独立首发 v1 未取得公开源码或可核对的构建。最早可复核的根提交已合入第 1 轮。"
+  },
+  {
+    "id": 3,
+    "name": "NUMINA",
+    "platform": "Antigravity · Orch Carbon High",
+    "repo": "mkey1588-glitch/k12math_OrchCarbonHigh",
+    "live": "https://k12math-orchcarbonhigh.vercel.app/",
+    "color": "#315d94",
+    "summary": "从课程分享与战役门禁演进到跨页存档，以及分数题组的独立迁移。",
+    "verified": "1fc4cbaeae3df3077e316abdd6b7fd2734536c68"
+  },
+  {
+    "id": 4,
+    "name": "PRISMIA",
+    "platform": "Antigravity · 4 Carbon High",
+    "repo": "mkey1588-glitch/k12math_4carbonHigh",
+    "live": "https://k12math-4carbonhigh.vercel.app/",
+    "color": "#9b6425",
+    "summary": "课程矩阵、三入口先修门禁与旋转实验，分开练习碎片和独立校准证据。",
+    "verified": "0112b33a41e5b694a2f2e030d7d94d500058cfe5"
+  },
+  {
+    "id": 5,
+    "name": "NUMINA",
+    "platform": "Antigravity · Orch Carbon High 2",
+    "repo": "mkey1588-glitch/k12math_OrchCarbonHigh2",
+    "live": "https://k12math-orchcarbonhigh2.vercel.app/",
+    "color": "#166a57",
+    "summary": "有路径规划和 Boss Trial 的独立实现，统一战役入口规则，并合并跨标签页记录。",
+    "verified": "1bfa2adfecee6a5116ee720c1b3bf81f9d60b1d5"
+  },
+  {
+    "id": 6,
+    "name": "AXIOMA",
+    "platform": "Antigravity · Orch Neon Extra",
+    "repo": "mkey1588-glitch/k12math_OrchNeonExtra",
+    "live": "https://k12math-orchneonextra.vercel.app/",
+    "color": "#466d3d",
+    "summary": "认知视角、旋转体实验和即时的提示／初次提交记录，强调独立证据的来历。",
+    "verified": "264c135875d19087851a4afe4c65782ab1f669eb"
+  },
+  {
+    "id": 7,
+    "name": "LUMINA",
+    "platform": "Antigravity · 4 Neon Extra",
+    "repo": "mkey1588-glitch/k12math_4NeonExtra",
+    "live": "https://k12math-4neonextra.vercel.app/",
+    "color": "#8e4975",
+    "summary": "由搭建器和四阶段任务组成，提供独立满星、辅助练习及控制用户档案的反馈。",
+    "verified": "5da080c236ff3eed09258d23fcab22f046475f38"
+  }
+]

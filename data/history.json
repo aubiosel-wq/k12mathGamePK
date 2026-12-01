@@ -1,0 +1,856 @@
+{
+  "capturedAt": "2026-12-01T04:41:25+00:00",
+  "versions": {
+    "1": [
+      {
+        "sha": "add658cd23f875473e6b65f545746fe192e1d312",
+        "date": "2026-11-30T23:26:05Z",
+        "title": "Verify critical production assets on every release",
+        "parents": [
+          "29591b08594a06736a2509176d315d4b45f1bfad"
+        ],
+        "deployments": [
+          "https://k12mathgame-672spli03-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "每次发布均检查关键生产资源",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "29591b08594a06736a2509176d315d4b45f1bfad",
+        "date": "2026-11-30T16:13:24Z",
+        "title": "Add repeatable Mathlands production release checks",
+        "parents": [
+          "661406fd92e3e05ef81b9083157bf821a9c0bf92"
+        ],
+        "deployments": [
+          "https://k12mathgame-hpo59lp3e-rock-jp.vercel.app/"
+        ],
+        "stage": "发布校验",
+        "note": "建立可重复运行的生产发布校验",
+        "report": "original-three"
+      },
+      {
+        "sha": "661406fd92e3e05ef81b9083157bf821a9c0bf92",
+        "date": "2026-11-30T10:54:36Z",
+        "title": "Fix mobile navigation and relay encounter accessibility",
+        "parents": [
+          "0f77791f4bc36a81ef018797bb91fed43952be8d"
+        ],
+        "deployments": [],
+        "stage": "易用性",
+        "note": "移动导航、接力遇敌焦点与奖励",
+        "report": "original-three"
+      },
+      {
+        "sha": "0f77791f4bc36a81ef018797bb91fed43952be8d",
+        "date": "2026-11-30T07:38:46Z",
+        "title": "Grade equivalent fractions in standalone Fraction Isles quests",
+        "parents": [
+          "9b9ac0ae6e34c4e83b9aa4cc2f6710dd4fca10f9"
+        ],
+        "deployments": [
+          "https://k12mathgame-1mlzxg7z5-rock-jp.vercel.app/"
+        ],
+        "stage": "判定修复",
+        "note": "独立分数群岛判定覆盖等值形式",
+        "report": "original-three"
+      },
+      {
+        "sha": "9b9ac0ae6e34c4e83b9aa4cc2f6710dd4fca10f9",
+        "date": "2026-11-30T05:37:16Z",
+        "title": "Apply shared fraction grading to the Starlight Relay",
+        "parents": [
+          "6b07c37a4ed95e2fa180e9986a4c79178e5424f6"
+        ],
+        "deployments": [
+          "https://k12mathgame-kyw00fhyq-rock-jp.vercel.app/"
+        ],
+        "stage": "判定修复",
+        "note": "共享分数判定覆盖星光接力",
+        "report": "original-three"
+      },
+      {
+        "sha": "6b07c37a4ed95e2fa180e9986a4c79178e5424f6",
+        "date": "2026-11-30T05:31:01Z",
+        "title": "Grade equivalent fractions by value on open prompts",
+        "parents": [
+          "21731b1e9f860b7f39f234eb92e62ba98a254f37"
+        ],
+        "deployments": [
+          "https://k12mathgame-1y6px71ei-rock-jp.vercel.app/"
+        ],
+        "stage": "判定修复",
+        "note": "开放分数题按数值判定",
+        "report": "original-three"
+      },
+      {
+        "sha": "21731b1e9f860b7f39f234eb92e62ba98a254f37",
+        "date": "2026-11-30T03:55:42Z",
+        "title": "Configure Mathlands for Vercel",
+        "parents": [
+          "fdcf0bf031b485e26e0206886b95ce402ae1fa8f"
+        ],
+        "deployments": [],
+        "stage": "部署配置",
+        "note": "为 Vercel 配置 Mathlands",
+        "report": "original-three"
+      },
+      {
+        "sha": "fdcf0bf031b485e26e0206886b95ce402ae1fa8f",
+        "date": "2026-11-29T10:30:21Z",
+        "title": "Update Site source",
+        "parents": [
+          "067533263c2a307fd0f6aabffd834b54f330d505"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "分数数据图与反馈",
+        "report": "original-three"
+      },
+      {
+        "sha": "067533263c2a307fd0f6aabffd834b54f330d505",
+        "date": "2026-11-29T10:08:48Z",
+        "title": "Update Site source",
+        "parents": [
+          "12c82b6fcf1b6bf684cd738993560e07ae075ba1"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "乘法缩放分数实验与互动作业",
+        "report": "original-three"
+      },
+      {
+        "sha": "12c82b6fcf1b6bf684cd738993560e07ae075ba1",
+        "date": "2026-11-29T09:32:37Z",
+        "title": "Update Site source",
+        "parents": [
+          "94ecf8cd96bd16703851bb75b2ae52c3ed774f6e"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "同分母加减实验及回归测试",
+        "report": "original-three"
+      },
+      {
+        "sha": "94ecf8cd96bd16703851bb75b2ae52c3ed774f6e",
+        "date": "2026-11-29T06:33:20Z",
+        "title": "Update Site source",
+        "parents": [
+          "125ea3f9fac15710db41f7e02d8cc806d34d0546"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "分数数轴、迁移证据和接力遭遇",
+        "report": "original-three"
+      },
+      {
+        "sha": "125ea3f9fac15710db41f7e02d8cc806d34d0546",
+        "date": "2026-11-28T23:02:55Z",
+        "title": "Update Site source",
+        "parents": [
+          "639e8510d175bfac002c9cd51ffd534cd5eb299d"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "Starlight Relay 串起六个世界",
+        "report": "original-three"
+      },
+      {
+        "sha": "639e8510d175bfac002c9cd51ffd534cd5eb299d",
+        "date": "2026-11-28T15:54:10Z",
+        "title": "Update Site source",
+        "parents": [
+          "88efcd08a6ae65e57a41b36834a702851da2e8f1"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "Infinity 远征与工作坊"
+      },
+      {
+        "sha": "88efcd08a6ae65e57a41b36834a702851da2e8f1",
+        "date": "2026-11-28T10:24:43Z",
+        "title": "Update Site source",
+        "parents": [
+          "ad6fcb69dcf9c53d471d27bf94ebaa21a1cc6174"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "Geometria 立体几何与工作坊"
+      },
+      {
+        "sha": "ad6fcb69dcf9c53d471d27bf94ebaa21a1cc6174",
+        "date": "2026-11-27T23:31:09Z",
+        "title": "Update Site source",
+        "parents": [
+          "9fd552a25f89ef03efb088bcb8ccd879c9e57c00"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "Ratio Highlands 比例工作坊"
+      },
+      {
+        "sha": "9fd552a25f89ef03efb088bcb8ccd879c9e57c00",
+        "date": "2026-11-27T09:02:52Z",
+        "title": "Update Site source",
+        "parents": [
+          "88b9a97c615c286ff48d9d02d66419aa017b16a1"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "Fraction Isles 航线及工作坊",
+        "report": "original-three"
+      },
+      {
+        "sha": "88b9a97c615c286ff48d9d02d66419aa017b16a1",
+        "date": "2026-11-27T01:04:40Z",
+        "title": "Update Site source",
+        "parents": [
+          "dfcf299758881936b50eb1b916445469d1d5ae95"
+        ],
+        "deployments": [],
+        "stage": "第 2 轮",
+        "note": "Measure Mesa 的四段架桥与测量任务",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "dfcf299758881936b50eb1b916445469d1d5ae95",
+        "date": "2026-11-26T13:24:15Z",
+        "title": "Update Site source",
+        "parents": [
+          "da2be42cec458e6876feac488a287f91033e8c70"
+        ],
+        "deployments": [],
+        "stage": "第 1 轮",
+        "note": "Numberwood 村庄与六关数学任务",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "da2be42cec458e6876feac488a287f91033e8c70",
+        "date": "2026-11-26T08:05:03Z",
+        "title": "Update Site source",
+        "parents": [],
+        "deployments": [],
+        "stage": "首发",
+        "note": "首次 Sites 交付六个主题世界",
+        "report": "matched-batches"
+      }
+    ],
+    "2": [
+      {
+        "sha": "4c8a5363d7c5e82e6d7dd17ec0435384738cd501",
+        "date": "2026-12-01T03:22:17Z",
+        "title": "Merge CLAUDE.md: branch, check and auto-merge rule",
+        "parents": [
+          "b2766c23220ebaa6d728d80913d4d8e132420537",
+          "88ac4df3dbef927de83b552f17e32c1acfd1f56b"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/AayQojXLrRQ8nPBrP58k69M3nXx8"
+        ],
+        "stage": "文档合并",
+        "note": "合入规则文档，应用文件无差异",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "88ac4df3dbef927de83b552f17e32c1acfd1f56b",
+        "date": "2026-12-01T02:52:32Z",
+        "title": "Add CLAUDE.md: branch, check and auto-merge rule",
+        "parents": [
+          "b2766c23220ebaa6d728d80913d4d8e132420537"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/4XVNCoyRaivifMqLyceFmrmXpUUS"
+        ],
+        "stage": "文档",
+        "note": "增加工作分支与合并规则文档",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "b2766c23220ebaa6d728d80913d4d8e132420537",
+        "date": "2026-12-01T02:39:44Z",
+        "title": "Merge spoken fraction names and the placement's starting lesson",
+        "parents": [
+          "56451fc95ee30219451e6a0062e9684030af9546",
+          "915b1c2a25e0c6b6e848f580174f1b3951828b6c"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/2A7Ait9Mnpx7BbS2nGzMPe7R3sKe"
+        ],
+        "stage": "已复核",
+        "note": "分数计算名称与分班起点",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "915b1c2a25e0c6b6e848f580174f1b3951828b6c",
+        "date": "2026-12-01T02:05:02Z",
+        "title": "Name number-line questions in words; offer the placement's starting lesson",
+        "parents": [
+          "56451fc95ee30219451e6a0062e9684030af9546"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/2hugSMtjhig4bsNLHybVe8b57MkW"
+        ]
+      },
+      {
+        "sha": "56451fc95ee30219451e6a0062e9684030af9546",
+        "date": "2026-11-30T11:40:07Z",
+        "title": "Merge stacked answer choices on phones and review schedule repair",
+        "parents": [
+          "5b831083172b2aa8de3589d17abaaf933e08f5db",
+          "c59cce26c5af050c0169b15c50fb628f10452406"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/9CBKAZtnGPpYArZo9SGLWD9ivYHL"
+        ],
+        "stage": "回归修复",
+        "note": "手机三选题与旧复习档排程",
+        "report": "original-three"
+      },
+      {
+        "sha": "c59cce26c5af050c0169b15c50fb628f10452406",
+        "date": "2026-11-30T11:05:41Z",
+        "title": "Stack three answer choices on phones; repair review schedules when saves are read",
+        "parents": [
+          "5b831083172b2aa8de3589d17abaaf933e08f5db"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/FAuyri51bX19HHBg59AuHCiYF17w"
+        ]
+      },
+      {
+        "sha": "5b831083172b2aa8de3589d17abaaf933e08f5db",
+        "date": "2026-11-30T07:27:30Z",
+        "title": "Merge star and mastery wording",
+        "parents": [
+          "79c1cdc2dd0d0e1c8e8e1faa0a2147f8d72545a3",
+          "e5cdc2df0bbad2e78e4d32fff6503df315ddf018"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/74KD5BUsTejqZ6KL4KWTSVAXMEaY"
+        ],
+        "stage": "术语修复",
+        "note": "从游戏奖励中拆分课程掌握术语",
+        "report": "original-three"
+      },
+      {
+        "sha": "e5cdc2df0bbad2e78e4d32fff6503df315ddf018",
+        "date": "2026-11-30T05:51:22Z",
+        "title": "Say stars for game rewards and Mastered only for the learning record",
+        "parents": [
+          "79c1cdc2dd0d0e1c8e8e1faa0a2147f8d72545a3"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/2WeYhXkAHwvZoxFTX6Y44zJ3JhhZ"
+        ]
+      },
+      {
+        "sha": "79c1cdc2dd0d0e1c8e8e1faa0a2147f8d72545a3",
+        "date": "2026-11-29T12:44:38Z",
+        "title": "Use the keys only after a new question has taken its own focus in e2e tests",
+        "parents": [
+          "74c4e2245bb0786565b67e85c07a2aae1db1fefb"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/CdYnjJRBtfZiGJVWcA4XQSgKRshV"
+        ]
+      },
+      {
+        "sha": "74c4e2245bb0786565b67e85c07a2aae1db1fefb",
+        "date": "2026-11-29T12:20:30Z",
+        "title": "Merge mastery from evidence, the correction loop and the first lesson",
+        "parents": [
+          "74221362e4e5187275e5735e52a5d8e08c2d5487",
+          "7df75d99c6147427ba3bf8a87821938831979b79"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/FbMmGS1HuMoZqz2Wo4Ujf6JHxbP6"
+        ],
+        "stage": "后续功能",
+        "note": "依据学习证据掌握，增加订正与第一课",
+        "report": "original-three"
+      },
+      {
+        "sha": "7df75d99c6147427ba3bf8a87821938831979b79",
+        "date": "2026-11-29T11:19:42Z",
+        "title": "Base course mastery on evidence, add the correction loop and a first lesson",
+        "parents": [
+          "74221362e4e5187275e5735e52a5d8e08c2d5487"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/3KvX2SCAVNqYFTyPS6KVmVm1J48J"
+        ]
+      },
+      {
+        "sha": "74221362e4e5187275e5735e52a5d8e08c2d5487",
+        "date": "2026-11-29T05:08:34Z",
+        "title": "Let each new hands-on question settle before the e2e tests answer it",
+        "parents": [
+          "b3dd28dd773ebc077379ea6ba959ed46b0017a36"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/8zBB4RwdSZipBWHZ42U4kNjPmrKY"
+        ]
+      },
+      {
+        "sha": "b3dd28dd773ebc077379ea6ba959ed46b0017a36",
+        "date": "2026-11-29T04:49:07Z",
+        "title": "Merge CI checks on GitHub Actions",
+        "parents": [
+          "edfad859df3e40518b06eccb307385abb973f300",
+          "29a4390f077ec735be995c1649ffba25c5768a7d"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/7Lphz6LQA5WGP9YPrJoq65aygkqV"
+        ]
+      },
+      {
+        "sha": "29a4390f077ec735be995c1649ffba25c5768a7d",
+        "date": "2026-11-29T04:28:24Z",
+        "title": "Steady the CI e2e run: wait for the graph readout, own job for the widget sweep",
+        "parents": [
+          "3c604869ffba67f200ab1fdff06aaf13922ba08a"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/BeY55Db9KEuDbyXtBRPbfK86y7d5"
+        ]
+      },
+      {
+        "sha": "3c604869ffba67f200ab1fdff06aaf13922ba08a",
+        "date": "2026-11-29T03:54:44Z",
+        "title": "Split CI e2e by screen size and lengthen timeouts on CI runners",
+        "parents": [
+          "90426509ab318813911ae32cef5df8b6f4dac132"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/HMqMiRY6cQ5zYc5GDQPvtzjEKE3q"
+        ]
+      },
+      {
+        "sha": "90426509ab318813911ae32cef5df8b6f4dac132",
+        "date": "2026-11-29T03:07:22Z",
+        "title": "Run the checks and e2e suite on GitHub Actions for every push",
+        "parents": [
+          "edfad859df3e40518b06eccb307385abb973f300"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/Rkkhw7pCYt4wYtPi1bgFEjzvubQL"
+        ]
+      },
+      {
+        "sha": "edfad859df3e40518b06eccb307385abb973f300",
+        "date": "2026-11-28T11:08:28Z",
+        "title": "Document the Vercel deployment and link the live site",
+        "parents": [
+          "c3a778851501c4528f918094ee13785ca281cd24"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math/33jMpbZ7qvYeaTUHARXktTPyqGs7"
+        ]
+      },
+      {
+        "sha": "c3a778851501c4528f918094ee13785ca281cd24",
+        "date": "2026-11-28T11:04:40Z",
+        "title": "Add Vercel settings: Vite build, dist output, long cache for hashed assets",
+        "parents": [
+          "0054b69d44109b874960ba7e1c68c99001ea04ba"
+        ],
+        "deployments": []
+      },
+      {
+        "sha": "0054b69d44109b874960ba7e1c68c99001ea04ba",
+        "date": "2026-11-27T23:35:18Z",
+        "title": "Record the accessibility merge and version 3 in the roadmap",
+        "parents": [
+          "d6fa0c9d8cf2d3466ff6be17e3cf14473a178aed"
+        ],
+        "deployments": []
+      },
+      {
+        "sha": "d6fa0c9d8cf2d3466ff6be17e3cf14473a178aed",
+        "date": "2026-11-27T23:30:08Z",
+        "title": "Merge accessibility and touch (milestone 3)",
+        "parents": [
+          "6794f11c3423dc9430b84da0ac5ce1331ca210f2",
+          "4c64518a926cd201cd8a60ceaf7fbcccec3111e4"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "合入键盘、读屏及触屏适配"
+      },
+      {
+        "sha": "4c64518a926cd201cd8a60ceaf7fbcccec3111e4",
+        "date": "2026-11-27T23:29:57Z",
+        "title": "Make every screen work by keyboard, screen reader and touch",
+        "parents": [
+          "6794f11c3423dc9430b84da0ac5ce1331ca210f2"
+        ],
+        "deployments": []
+      },
+      {
+        "sha": "6794f11c3423dc9430b84da0ac5ce1331ca210f2",
+        "date": "2026-11-26T01:20:30Z",
+        "title": "Remove screens still fading out when navigating",
+        "parents": [
+          "c1a607da87d0662938bb6e34e47c7c754233a463"
+        ],
+        "deployments": []
+      },
+      {
+        "sha": "c1a607da87d0662938bb6e34e47c7c754233a463",
+        "date": "2026-11-26T01:20:30Z",
+        "title": "Merge account saves, save codes and profiles (milestone 3)",
+        "parents": [
+          "9b3b7dc36b24859d7ec5775219d34a741f847ce8",
+          "b199e19285d5af278767d16028fc3d6db0d8011e"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "合入多档案及存档码"
+      },
+      {
+        "sha": "9b3b7dc36b24859d7ec5775219d34a741f847ce8",
+        "date": "2026-11-25T17:02:02Z",
+        "title": "Merge answer by doing (milestone 3)",
+        "parents": [
+          "e567d60e646e39c3780482f7d706be40aefd7cb6",
+          "a35c73ab87589521ca7e6eebf6302c1920bc9a79"
+        ],
+        "deployments": [],
+        "stage": "后续功能",
+        "note": "合入数学表达式、作图与排序控件"
+      },
+      {
+        "sha": "b199e19285d5af278767d16028fc3d6db0d8011e",
+        "date": "2026-11-25T17:01:58Z",
+        "title": "Add account saves, save codes and multiple explorer profiles",
+        "parents": [
+          "e567d60e646e39c3780482f7d706be40aefd7cb6"
+        ],
+        "deployments": []
+      },
+      {
+        "sha": "a35c73ab87589521ca7e6eebf6302c1920bc9a79",
+        "date": "2026-11-25T17:01:58Z",
+        "title": "Add hands-on answer types: widgets, expressions, graphs and ordering",
+        "parents": [
+          "e567d60e646e39c3780482f7d706be40aefd7cb6"
+        ],
+        "deployments": []
+      },
+      {
+        "sha": "e567d60e646e39c3780482f7d706be40aefd7cb6",
+        "date": "2026-11-25T06:11:29Z",
+        "title": "Merge placement and spaced review (milestone 2)",
+        "parents": [
+          "0cfc2fff4017e91e162649b5b9cded5dd296345f",
+          "f42b63debab36c1d191a7df434332e3f863a7a73"
+        ],
+        "deployments": [],
+        "stage": "第 2 轮",
+        "note": "分班测试、掌握估计及间隔复习",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "f42b63debab36c1d191a7df434332e3f863a7a73",
+        "date": "2026-11-25T06:03:37Z",
+        "title": "Add placement check, mastery estimates and spaced review",
+        "parents": [
+          "9e292685e768a7d02697e747a6bcfa82e74acdf7"
+        ],
+        "deployments": [],
+        "stage": "同期子提交",
+        "note": "分班、掌握估计与间隔复习实现",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "0cfc2fff4017e91e162649b5b9cded5dd296345f",
+        "date": "2026-11-25T06:03:32Z",
+        "title": "Add hints, worked explanations and misconception feedback for grades 6–12",
+        "parents": [
+          "9e292685e768a7d02697e747a6bcfa82e74acdf7"
+        ],
+        "deployments": [],
+        "stage": "同期子提交",
+        "note": "扩大 Grade 6–12 的提示、例题与错因反馈",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "9e292685e768a7d02697e747a6bcfa82e74acdf7",
+        "date": "2026-11-25T01:27:05Z",
+        "title": "Axiom Atlas v1 baseline plus v2 milestone 1",
+        "parents": [],
+        "deployments": [],
+        "stage": "第 1 轮",
+        "note": "v1 基础与 v2 M1 的合并源码",
+        "report": "matched-batches"
+      }
+    ],
+    "3": [
+      {
+        "sha": "1fc4cbaeae3df3077e316abdd6b7fd2734536c68",
+        "date": "2026-12-01T03:24:46Z",
+        "title": "fix: track fraction transfer items durably with set exhaustion and cross-tab convergence",
+        "parents": [
+          "975db4d9402634d7b3cdb84e8478946ab2b1c219"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/D5PppCayAJ4fQTCHDu7G9d3RfEE8"
+        ],
+        "stage": "已复核",
+        "note": "题组耗尽、独立性记录与跨页选择收敛",
+        "report": "antigravity-current"
+      },
+      {
+        "sha": "975db4d9402634d7b3cdb84e8478946ab2b1c219",
+        "date": "2026-11-30T23:46:41Z",
+        "title": "feat: add production browser runner, sharded cross-tab persistence, and unaided fraction transfer",
+        "parents": [
+          "39897ec267a382f0d7aa2d9a1a6b8243477b59f9"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/ApNVQwcco9QLo8PRCKCr5wEeN9wm"
+        ],
+        "stage": "上一批复核",
+        "note": "分片存档、生产浏览器脚本及分数迁移",
+        "report": "antigravity-iteration-1"
+      },
+      {
+        "sha": "39897ec267a382f0d7aa2d9a1a6b8243477b59f9",
+        "date": "2026-11-30T16:28:02Z",
+        "title": "feat: reconcile cross-tab progress, add dimension tab keyboard nav, and commit Playwright browser regression suite",
+        "parents": [
+          "cab4a672db4ada2778b68d0ccc177be53739e01d"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/BXuMts4BevZrEvAKGSEDmUF2hmKE"
+        ],
+        "stage": "后续功能",
+        "note": "跨页记录合并、维度标签键盘与浏览器回归",
+        "report": "original-three"
+      },
+      {
+        "sha": "cab4a672db4ada2778b68d0ccc177be53739e01d",
+        "date": "2026-11-30T11:12:15Z",
+        "title": "fix: accurate quest error feedback, 3D sweep formula, unspoiled fraction prompt, and cross-tab mode sync",
+        "parents": [
+          "efe2e6486c0d9008b960e87e84400561be085e41"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/H3LUbS2Xs2Jffspqs17nu7PtpgJJ"
+        ],
+        "stage": "后续功能",
+        "note": "按相对误差反馈、扫掠体积及跨页模式",
+        "report": "original-three"
+      },
+      {
+        "sha": "efe2e6486c0d9008b960e87e84400561be085e41",
+        "date": "2026-11-30T05:56:18Z",
+        "title": "fix: make saved mode authoritative on shared links and clean share URLs",
+        "parents": [
+          "34e11aad089d21881ca5b70007332a57f47179bb"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/4tKiohUWfeDXwVKRkeSKyTbhNY92"
+        ],
+        "stage": "第 2 轮",
+        "note": "持久模式优先及去除分享链接的 mode 参数",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "34e11aad089d21881ca5b70007332a57f47179bb",
+        "date": "2026-11-29T06:51:21Z",
+        "title": "feat: P0/P1 mathematical consistency, evidence-gated campaign access, accessibility, and regression suite",
+        "parents": [
+          "9cfa45912c0e8264f73d914081774a4b2f83c7e5"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/CPEoJraoRdhwkvHu3Ny2obDyxSot"
+        ],
+        "stage": "第 1 轮",
+        "note": "数学实验、先修门禁与课程脚本",
+        "report": "matched-batches"
+      },
+      {
+        "sha": "9cfa45912c0e8264f73d914081774a4b2f83c7e5",
+        "date": "2026-11-29T04:16:11Z",
+        "title": "feat: initial release of NUMINA K-12 Mathematics Odyssey",
+        "parents": [],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/2PiAXRsYdUfZxYhZKnusNVvRrRwx"
+        ],
+        "stage": "首发",
+        "note": "NUMINA 第一个完整 K–12 版本",
+        "report": "antigravity-baseline"
+      }
+    ],
+    "4": [
+      {
+        "sha": "0112b33a41e5b694a2f2e030d7d94d500058cfe5",
+        "date": "2026-12-01T03:24:43Z",
+        "title": "fix: distinguish assisted vs independent evidence, add fresh fraction calibrations, and preserve legacy saves",
+        "parents": [
+          "e30df0cda5b5c351ec1754195d76515e1ca051a1"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/cYjo9McWqWkrToHNj3CjA6zmSXYx"
+        ],
+        "stage": "第 2 轮",
+        "note": "独立校准、辅助练习及旧档记录",
+        "report": "antigravity-current"
+      },
+      {
+        "sha": "e30df0cda5b5c351ec1754195d76515e1ca051a1",
+        "date": "2026-11-30T23:57:49Z",
+        "title": "fix: enforce assessed Campaign prerequisites, searchable keyboard UX, and Riemann animation sync",
+        "parents": [
+          "cd12b99d53af030f906dfbe191993f7b1e2de879"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/8Si2TfntVPruP7SgJsMAF6AVyJvM"
+        ],
+        "stage": "第 1 轮",
+        "note": "先修门禁、键盘搜索与黎曼和同步",
+        "report": "antigravity-iteration-1"
+      },
+      {
+        "sha": "cd12b99d53af030f906dfbe191993f7b1e2de879",
+        "date": "2026-11-30T16:22:11Z",
+        "title": "feat: PRISMIA K-12 Mathematical Odyssey (3D/2D labs, cognitive lenses, dependency DAG)",
+        "parents": [],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/HrEK3tSx3e1vebTzb8sNtBzaaa4H"
+        ],
+        "stage": "首发",
+        "note": "PRISMIA 课程、认知视角及实验室",
+        "report": "antigravity-baseline"
+      }
+    ],
+    "5": [
+      {
+        "sha": "1bfa2adfecee6a5116ee720c1b3bf81f9d60b1d5",
+        "date": "2026-12-01T03:30:15Z",
+        "title": "Enforce unified Campaign gating, multi-tab merge persistence, 390x844 keyboard nav, and prod-runnable E2E tests",
+        "parents": [
+          "f0b52f4a72ce2e69524321bfefb85848f0be228f"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh2/5CYQZ25AjmYEekTY5wVtUDYZWytT"
+        ],
+        "stage": "第 2 轮",
+        "note": "统一战役门禁、跨页合并和生产浏览器回归",
+        "report": "antigravity-current"
+      },
+      {
+        "sha": "f0b52f4a72ce2e69524321bfefb85848f0be228f",
+        "date": "2026-11-30T23:46:12Z",
+        "title": "feat: complete Riemann lab, fraction transfer evidence, and mobile/keyboard parity",
+        "parents": [
+          "6586e0d5356d6feea1a09eb39d836fac16888096"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh2/9hdVx4iVAZUPay2agJvAefMUHDM1"
+        ],
+        "stage": "第 1 轮",
+        "note": "积分实验、分数迁移与移动适配",
+        "report": "antigravity-iteration-1"
+      },
+      {
+        "sha": "6586e0d5356d6feea1a09eb39d836fac16888096",
+        "date": "2026-11-30T16:23:27Z",
+        "title": "feat: NUMINA K-12 Mathematical Odyssey",
+        "parents": [],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh2/2EsPb8cMuWMSDBoqK4dnXV8XrLhQ"
+        ],
+        "stage": "首发",
+        "note": "独立实现的 NUMINA 首发",
+        "report": "antigravity-baseline"
+      }
+    ],
+    "6": [
+      {
+        "sha": "264c135875d19087851a4afe4c65782ab1f669eb",
+        "date": "2026-12-01T03:21:52Z",
+        "title": "Persist hint and attempt state immediately with cross-tab idempotency",
+        "parents": [
+          "dccb940280f7bcaf3bf19346cc488aef608176ed"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchneonextra/AsNmo7JdL7uzcU3VsUg7HCaL8ELP"
+        ],
+        "stage": "第 2 轮",
+        "note": "即时记录提示与作答，跨页奖励去重",
+        "report": "antigravity-current"
+      },
+      {
+        "sha": "dccb940280f7bcaf3bf19346cc488aef608176ed",
+        "date": "2026-11-30T23:36:31Z",
+        "title": "Separate practice from independent evidence and align 3D revolution volume",
+        "parents": [
+          "e8a575a0303be58c82b0d248993b3ede3b4d00f8"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchneonextra/HRtAeCDgFJXLMSnFYm8ycaAMGFHS"
+        ],
+        "stage": "第 1 轮",
+        "note": "独立证据与 3D 旋转体数值",
+        "report": "antigravity-iteration-1"
+      },
+      {
+        "sha": "e8a575a0303be58c82b0d248993b3ede3b4d00f8",
+        "date": "2026-11-30T17:40:50Z",
+        "title": "Initial commit: AXIOMA K-12 mathematics game",
+        "parents": [],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchneonextra/4KJaV7TFTurR38ooZDZvPZhRzQYS"
+        ],
+        "stage": "首发",
+        "note": "AXIOMA 首发",
+        "report": "antigravity-baseline"
+      }
+    ],
+    "7": [
+      {
+        "sha": "5da080c236ff3eed09258d23fcab22f046475f38",
+        "date": "2026-12-01T03:27:35Z",
+        "title": "fix: distinguish assisted practice from independent full mastery, add fresh challenge variants & regressions",
+        "parents": [
+          "b306876329d025681104e30c48a96a4a3e35e8df"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4neonextra/3rEKMnaBLpJSBk7yUybKLAjMKqnq"
+        ],
+        "stage": "第 2 轮",
+        "note": "独立满星、辅助练习与新挑战题组",
+        "report": "antigravity-current"
+      },
+      {
+        "sha": "b306876329d025681104e30c48a96a4a3e35e8df",
+        "date": "2026-11-30T23:48:45Z",
+        "title": "fix: require evidence for mastery, fix integration studio 4-64 & mobile a11y, add unit/e2e regressions",
+        "parents": [
+          "47c3160f0695675f19a2e891b667171e516626bd"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4neonextra/9yuxaGgK2Ea629oUEhnpPyh1YQ8e"
+        ],
+        "stage": "第 1 轮",
+        "note": "零证据与进度、积分及移动回归",
+        "report": "antigravity-iteration-1"
+      },
+      {
+        "sha": "47c3160f0695675f19a2e891b667171e516626bd",
+        "date": "2026-11-30T17:46:14Z",
+        "title": "feat: LUMINA K-12 Mathematics Universe (39 concepts, 14 3D labs, 2D motion studio, dependency atlas)",
+        "parents": [],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4neonextra/9ZzjQxz9nQB8VkQt2NXmvp5u3a4t"
+        ],
+        "stage": "首发",
+        "note": "LUMINA 首发，39 个课题与 14 个 3D 实验",
+        "report": "antigravity-baseline"
+      }
+    ]
+  }
+}

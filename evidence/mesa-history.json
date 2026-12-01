@@ -1,0 +1,8 @@
+{
+  "description": "Tape in meters. Near rim at 1 m, far rim at 5 m, marker at 1 m.",
+  "first": "MEASURE MESA · WEST BANK\nSurvey ledge\nSurvey the span\n\nThe tape is pinned at the near rim. Slide the green marker to the far rim. How much tape lies between them?\n\nNear rim\nFar rim\n0\n1\n2\n3\n4\n5\n6\n7\nm\nTape marker\n1 m\n−\n+\nLength of the gap\nm\nBack to the mesa\nRecord measurement\n\nMove the green marker to the far cliff edge. Yours is before the edge.",
+  "ledger": "4 m",
+  "saved": "4 m",
+  "next": "Cut the bridge planks",
+  "width": 390
+}

@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-11-30T18:01:04.953Z",
+  "previousSha": "0f77791f4bc36a81ef018797bb91fed43952be8d",
+  "releaseSha": "29591b08594a06736a2509176d315d4b45f1bfad",
+  "productionUrl": "https://k12mathgame.vercel.app/",
+  "githubMainSha": "29591b08594a06736a2509176d315d4b45f1bfad",
+  "deploymentId": "dpl_HPgWZFawxL8KaticPCsF9wTvhxiR",
+  "deploymentUrl": "https://k12mathgame-hpo59lp3e-rock-jp.vercel.app",
+  "deploymentSourceSha": "29591b08594a06736a2509176d315d4b45f1bfad",
+  "status": "passed",
+  "assets": [
+    {
+      "sha256": "c43c4cb243fec0d3a5c60a08b291ba6cb6bdc6180e3f5625b97f7327d6523963"
+    },
+    {
+      "sha256": "23098cbc1784e90f21833945cf56f2247304064c42514bc6da714ea953ec5fc9"
+    },
+    {
+      "sha256": "ba2ecd783a21640a53cbc406c6f35690bd3b07895420f43969927ebc76d4ef51"
+    },
+    {
+      "sha256": "8838b4f7aa8ab46b486b5061856b22eb995c01651e14f9cdc737ddaa3867b746"
+    },
+    {
+      "sha256": "feffcd7359db40249db68e52d3b474382d61fa35c2fc153af6108fa4022f321f"
+    },
+    {
+      "sha256": "a618fc17c98602cf633be5122aab9e58cb6e2bae7ca97d00e9b6198f31f168fb"
+    },
+    {
+      "sha256": "5930b7e8b45bb24146c61e2307bb23919006b3c9cea295569bedc64363da87fa"
+    },
+    {
+      "sha256": "2362d7fde36bcc9b427c387b7e5275eca66d763e638d00a990f80123ae76f1ea"
+    },
+    {
+      "sha256": "05c81159f86ed2871eecb13efaed2e3de144fbcbf1fc8553548d13b8aab187ec"
+    },
+    {
+      "sha256": "11a13824e6ceaa2a0a6558999548673b2268bef50aa5d31314f2469263d67f11"
+    },
+    {
+      "sha256": "9b8e686285d0441d02269a55d57f655bc4c4bff850ce0029643b27d0d9cfe224"
+    }
+  ],
+  "summary": "Published source, deployment and critical asset verification metadata"
+}

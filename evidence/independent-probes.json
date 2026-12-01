@@ -1,0 +1,17 @@
+{
+  "luminaInterruptedHint": {
+    "hint": "Professor Nova’s Hint: Since d/dx(x³) = 3x², F(2) − F(0) = 2³ − 0³ = 8!\nHint exposure recorded: this builder now counts as assisted practice rather than independent full mastery.",
+    "result": {
+      "outcome-badge": "Independent Full Mastery (3/3★)",
+      "score": "675",
+      "stars": "3 / 3",
+      "mastery-xp": "+300 XP",
+      "practice-xp": "+0 XP"
+    }
+  },
+  "numinaSetThree": {
+    "generatedSetStillOpen": true,
+    "set": "Set 3 • Item 1 of 4",
+    "question": "Two identical 1-meter ice cores are partitioned equally: Sample A = 1/13 m vs. Sample B = 1/8 m. Which share is longer?"
+  }
+}

@@ -1,0 +1,7 @@
+[
+  { "id": "antigravity-current", "title": "Antigravity 五版最新生产复核", "category": "逐项验收", "date": "2026-12-01", "summary": "生产入口与源码比对、五份验收清单、精确复现与当前评分变化。" },
+  { "id": "matched-batches", "title": "七个 Agent 同轮横评", "category": "量化横评", "date": "2026-12-01", "summary": "首发、首轮及第二轮的固定提交、六维排名和 19 个评分小项。" },
+  { "id": "antigravity-iteration-1", "title": "Antigravity 上一批复核", "category": "历史报告", "date": "2026-12-01", "summary": "五版生产抽样、上一批剩余问题及已交付的五段英文迭代提示词。" },
+  { "id": "antigravity-baseline", "title": "Antigravity 五版首发横评", "category": "首发基线", "date": "2026-12-01", "summary": "固定首发源码与分数、数学和教学抽样、第一轮英文迭代提示词。" },
+  { "id": "original-three", "title": "最初三版历次生产复核", "category": "历史报告", "date": "2026-11-30", "summary": "从等值分数、掌握用词和战役分享开始的早期记录与英文提示词。" }
+]

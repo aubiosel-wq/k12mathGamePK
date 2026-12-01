@@ -1,0 +1,17 @@
+{
+  "name": "k12-math-game-pk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "sync": "node scripts/sync.mjs"
+  },
+  "dependencies": {
+    "markdown-it": "14.2.0"
+  }
+}

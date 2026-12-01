@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2026-12-01T02:58:07.552Z",
+  "previousSha": "29591b08594a06736a2509176d315d4b45f1bfad",
+  "releaseSha": "add658cd23f875473e6b65f545746fe192e1d312",
+  "productionUrl": "https://k12mathgame.vercel.app/",
+  "githubMainSha": "add658cd23f875473e6b65f545746fe192e1d312",
+  "deploymentId": "dpl_BhUyGAeAYRWcbxv7Wt49uS91vrxP",
+  "deploymentUrl": "https://k12mathgame-672spli03-rock-jp.vercel.app",
+  "deploymentSourceSha": "add658cd23f875473e6b65f545746fe192e1d312",
+  "deploymentTarget": "production",
+  "deploymentReadyState": "READY",
+  "deploymentAliases": [
+    "k12mathgame.vercel.app",
+    "k12mathgame-rock-jp.vercel.app"
+  ],
+  "status": "passed",
+  "assets": [
+    {
+      "url": "https://k12mathgame.vercel.app/",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "httpStatus": 200,
+      "sha256": "ec9faa993a22266d3cdd0e9ec372eb28df90d5bbfb73fd742d668d7db6097655"
+    },
+    {
+      "url": "https://k12mathgame.vercel.app/game.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "httpStatus": 200,
+      "sha256": "c43c4cb243fec0d3a5c60a08b291ba6cb6bdc6180e3f5625b97f7327d6523963"
+    },
+    {
+      "url": "https://k12mathgame.vercel.app/starlight-relay.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "httpStatus": 200,
+      "sha256": "dcf418100ac50e87c1477f35fa2cc990e31cff39611f33406c38b9f1cb057b7f"
+    },
+    {
+      "url": "https://k12mathgame.vercel.app/relay-atlas.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "httpStatus": 200,
+      "sha256": "11a13824e6ceaa2a0a6558999548673b2268bef50aa5d31314f2469263d67f11"
+    },
+    {
+      "url": "https://k12mathgame.vercel.app/relay-encounters.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "httpStatus": 200,
+      "sha256": "9b8e686285d0441d02269a55d57f655bc4c4bff850ce0029643b27d0d9cfe224"
+    },
+    {
+      "url": "https://k12mathgame.vercel.app/fraction-rail.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "httpStatus": 200,
+      "sha256": "7dd6e897895fffb852a5b57513d6e110cae414ea4f11821bd7a8264c00e24162"
+    },
+    {
+      "url": "https://k12mathgame.vercel.app/isles-workshop.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "httpStatus": 200,
+      "sha256": "fe430f7bab274fcd38166e151ce7ca2904ccd5e6671c5caf5ede4625daa5a664"
+    }
+  ],
+  "summary": "Published source, deployment and critical asset verification metadata"
+}
