@@ -31,10 +31,6 @@ The builder preserves each `vN.txt` and its SHA-256. Versions increase independe
 
 Push only the PK changes to `aubiosel-wq/k12mathGamePK` on `main`. Deploy that exact committed snapshot to the `k12mathgamepk` project under `rock-jp` using the authenticated Vercel CLI. The PK GitHub integration currently needs repository authorization, so use the existing CLI workflow. Confirm the production alias is READY, its sourceCommit matches GitHub main, and the updated report and manifest are reachable. Store no authentication material in tracked files or build outputs.
 
-## Agent automation prompt
+## Agent automation prompts
 
-Give the following prompt to one agent after replacing `<LATEST_PROMPT_JSON_URL>` with that agent's unique manifest URL. Assign the schedule in that agent's own environment.
-
-```text
-At each scheduled run, fetch <LATEST_PROMPT_JSON_URL>. Read versionNumber, baselineSha, promptUrl, and sha256. Compare versionNumber with the last completed version saved for this agent. Continue only when it increases. Fetch the exact promptUrl, which points to an immutable text file, and verify that the content matches the SHA-256 digest before acting. Keep work on the repository named in repositoryUrl and confirm the required baseline is present. If an iteration is already in progress, finish it before taking the new version. Execute the published prompt through the existing test and release workflow. Mark this version complete only after the prompt's delivery criteria pass. Report a failed fetch, digest mismatch, blocked release or missing baseline, and retry on the next scheduled run.
-```
+Copy the matching job definition from the [seven English setup prompts](https://k12mathgamepk.vercel.app/reports/agent-automation-setup-v1). Each definition supplies the dedicated manifest URL, version and digest checks, and the project's verification commands. The agent registers the recurring task in its own workspace.
