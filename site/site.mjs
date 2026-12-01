@@ -1,9 +1,6 @@
 import { archiveRows, formatTime, scoreTable } from '/lib/render.mjs';
 
-const model = await fetch('/catalog.json').then((response) => {
-  if (!response.ok) throw new Error('Catalog unavailable');
-  return response.json();
-});
+const model = JSON.parse(document.querySelector('#catalog-data').textContent);
 const params = new URLSearchParams(location.search);
 const scores = document.querySelector('#scores');
 const scoreStatus = document.querySelector('#score-status');

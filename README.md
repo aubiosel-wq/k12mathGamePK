@@ -19,7 +19,7 @@ npm run preview
 - Vercel 的 `/api/releases` 查询固定的七个公开 GitHub 仓库。打开网页或点击「检查仓库更新」会获取近期发现的提交。页面在前台时约每十分钟检查一次。缓存命中时检测可能稍有延迟。
 - 网页新发现的提交标记为「待复核」。报告、评分及生产验收始终绑定各自确认的 SHA。
 - 复核一个新版本时，先运行 `npm run sync` 生成可提交的源码档案。根据相同的 19 项细则复测应用、核对 GitHub 和 Vercel 对应关系、移除该 SHA 的 pending 标记并更新 `data/scores.json`、`data/agents.json` 与 `reports/`。需要新增报告时同时登记在 `data/reports.json`。
-- `npm run build` 校验每个评分项、分数总和及提交链接。构建通过后提交并推送 `main`，由 Vercel 发布。只同步源码档案时，保留上次验证的生产提交和验收报告。
+- `npm run build` 校验每个评分项、分数总和及提交链接。构建通过后提交并推送 `main`，再用已关联的 Vercel CLI 部署该提交快照。当前 Vercel GitHub App 尚无本仓库的授权。只同步源码档案时，保留上次验证的生产提交和验收报告。
 - GitHub 速率受限时可在本地终端或 Vercel Function 设置 `PK_GITHUB_TOKEN`，只需要读取这些公开仓库。页面不会收到该变量。
 
 ## 快照复现
