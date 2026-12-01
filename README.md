@@ -22,6 +22,12 @@ npm run preview
 - `npm run build` 校验每个评分项、分数总和及提交链接。构建通过后提交并推送 `main`，再用已关联的 Vercel CLI 部署该提交快照。当前 Vercel GitHub App 尚无本仓库的授权。只同步源码档案时，保留上次验证的生产提交和验收报告。
 - GitHub 速率受限时可在本地终端或 Vercel Function 设置 `PK_GITHUB_TOKEN`，只需要读取这些公开仓库。页面不会收到该变量。
 
+## 迭代提示词
+
+每次给 Agent 拟定下一步迭代提示词时，同步发布到 `/reports/next-iteration-briefs`。该入口按 Agent 保留各自最近一份完整英文提示词，作品卡使用固定的 `#agent-1` 至 `#agent-7` 链接。
+
+发布新一轮时，先把上一份提示词目录以独立的日期与批次名称复制到 `reports/`，在 `data/reports.json` 同步登记为历史报告，再更新本轮涉及的 Agent 提示词和日期。每篇目录沿用 `iteration-prompts` 类型和七个 Agent 标题。构建、推送并部署后，在生产确认新提示词可复制。
+
 ## 快照复现
 
 从版本列表下载对应提交的源码。Mathlands 的早期版本可以直接用静态 HTTP 服务器服务 `dist/`。其他项目按固定提交的 README 和锁文件安装依赖并执行 `npm run build` 或 `pnpm run build`，用该项目的 Preview 命令检查。可同时参考对应评测中的视口、输入与步骤。

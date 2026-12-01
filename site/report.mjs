@@ -5,7 +5,13 @@ for (const block of document.querySelectorAll('pre > code')) {
   button.className = 'button check-button';
   button.type = 'button';
   const isPrompt = block.classList.contains('language-text');
-  button.textContent = isPrompt ? '复制英文提示词' : '复制代码';
+  const english = isPrompt && Boolean(block.closest('.prompt-library'));
+  button.textContent = english ? 'Copy prompt' : isPrompt ? '复制英文提示词' : '复制代码';
+  if (english) {
+    const heading = block.parentElement.previousElementSibling;
+    const number = heading?.id.match(/^agent-(\d+)$/)?.[1];
+    if (number) button.setAttribute('aria-label', `Copy Agent ${number} prompt`);
+  }
   const status = document.createElement('span');
   status.setAttribute('role', 'status');
   wrapper.append(button, status);
@@ -13,14 +19,14 @@ for (const block of document.querySelectorAll('pre > code')) {
   button.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(block.textContent);
-      status.textContent = '已复制';
+      status.textContent = english ? 'Copied' : '已复制';
     } catch {
       const selection = window.getSelection();
       const range = document.createRange();
       range.selectNodeContents(block);
       selection.removeAllRanges();
       selection.addRange(range);
-      status.textContent = '已选中文本，可以手动复制。';
+      status.textContent = english ? 'Prompt selected. Use your copy shortcut.' : '已选中文本，可以手动复制。';
     }
   });
 }

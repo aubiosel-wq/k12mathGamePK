@@ -1,4 +1,5 @@
 [
+  { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-01", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
   { "id": "antigravity-current", "title": "Antigravity 五版最新生产复核", "category": "逐项验收", "date": "2026-12-01", "summary": "生产入口与源码比对、五份验收清单、精确复现与当前评分变化。" },
   { "id": "matched-batches", "title": "七个 Agent 同轮横评", "category": "量化横评", "date": "2026-12-01", "summary": "首发、首轮及第二轮的固定提交、六维排名和 19 个评分小项。" },
   { "id": "antigravity-iteration-1", "title": "Antigravity 上一批复核", "category": "历史报告", "date": "2026-12-01", "summary": "五版生产抽样、上一批剩余问题及已交付的五段英文迭代提示词。" },

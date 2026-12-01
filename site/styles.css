@@ -173,6 +173,11 @@ table { border-collapse: collapse; width: 100%; }
 .prose pre code { padding: 0; background: transparent; }
 .copy-area { display: flex; align-items: center; gap: 8px; margin: 12px 0 4px; }
 .copy-area span { font-size: .8rem; color: var(--muted); }
+.prompt-index { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.prompt-index a { padding: 4px 9px; border: 1px solid var(--line); border-radius: 5px; background: var(--white); font-size: .8rem; font-weight: 650; text-decoration: none; }
+.prompt-index a:hover { text-decoration: underline; }
+.prompt-library h2 { scroll-margin-top: 12px; }
+.prompt-library pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 
 @media (max-width: 1000px) {
   .shell { width: min(100% - 48px, 1200px); }

@@ -76,9 +76,35 @@ for (const report of reports) {
   const content = await readFile(new URL(`reports/${report.id}.md`, source), 'utf8');
   assert.doesNotMatch(content, /\/(?:Users\/|private\/tmp\/)/, `Local path in ${report.id}`);
   table = 0;
+  const isPromptLibrary = report.type === 'iteration-prompts';
+  const articleAttributes = isPromptLibrary ? 'class="prose prompt-library" lang="en"' : 'class="prose"';
+  const env = {};
+  const tokens = md.parse(content, env);
+  let promptIndex = '';
+  if (isPromptLibrary) {
+    const promptIds = [];
+    for (let index = 0; index < tokens.length; index += 1) {
+      const heading = tokens[index];
+      if (heading.type !== 'heading_open' || heading.tag !== 'h2') continue;
+      const match = tokens[index + 1].content.match(/^Agent ([1-7])\b/);
+      assert.ok(match, 'Each prompt section must name its Agent');
+      const id = Number(match[1]);
+      const fence = tokens[index + 3];
+      assert.ok(fence?.type === 'fence' && fence.info.trim() === 'text',
+        `Agent ${id} needs a copyable prompt block`);
+      heading.attrSet('id', `agent-${id}`);
+      promptIds.push(id);
+    }
+    assert.deepEqual(promptIds, agents.map(({ id }) => id), 'All seven agents need prompts in order');
+    assert.equal(tokens.filter(({ type, info }) => type === 'fence' && info.trim() === 'text').length, agents.length);
+    promptIndex = `<nav class="prompt-index" aria-label="Choose an agent" lang="en">
+      ${agents.map(({ id, name }) => `<a href="#agent-${id}">Agent ${id} · ${escape(name)}</a>`).join('')}
+    </nav>`;
+  }
   const page = layout(`${report.title} · K12 Game PK`, `<main class="shell report-page" id="main">
     <div class="back-row"><a href="/#reports">← 返回报告列表</a><a href="/reports/${report.id}.md" download>下载 Markdown</a></div>
-    <article class="prose" aria-label="${escape(report.title)}">${md.render(content)}</article>
+    ${promptIndex}
+    <article ${articleAttributes} aria-label="${escape(report.title)}">${md.renderer.render(tokens, md.options, env)}</article>
   </main>`, 'report.mjs');
   await writeFile(output(`reports/${report.id}.html`), page);
   await writeFile(output(`reports/${report.id}.md`), content);
