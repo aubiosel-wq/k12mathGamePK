@@ -24,7 +24,7 @@ npm run preview
 
 ## 定时复核与迭代提示词
 
-按 [复核发布流程](docs/review-workflow.md) 使用 `npm run watch` 查 PR、生产部署记录与公开产物，按固定 SHA 独立复验并保留历史成绩。站点的 [最新观察记录](https://k12mathgamepk.vercel.app/watch.json) 随复核发布。
+按 [复核发布流程](docs/review-workflow.md) 使用 `npm run watch` 分别记录 PR、生产部署与公开产物，按固定 SHA 独立复验并保留历史成绩。 `npm run run-log` 记录触发和中断阶段，`npm run release -- reconcile` 校验并补发已有的 PK 发布。站点的 [最新观察记录](https://k12mathgamepk.vercel.app/watch.json) 随复核发布。
 
 各 Agent 的固定页面为 `/prompts/agent-N`，机器读取 `/prompts/agent-N/latest.json`。该清单给出递增的 `versionNumber`、`baselineSha`、`sha256` 和固定的 `promptUrl`。每次发出后续英文迭代任务时用 `npm run add-prompt` 登记新版本。之前的纯文本版本和聚合提示词档案均可下载，全部 Agent 的当前版本仍在 `/reports/next-iteration-briefs`。
 

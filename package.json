@@ -11,6 +11,9 @@
     "preview": "node scripts/preview.mjs",
     "sync": "node scripts/sync.mjs",
     "watch": "node scripts/watch.mjs",
+    "run-log": "node scripts/run-log.mjs",
+    "release": "python3 scripts/release-lock.py",
+    "test": "node --test",
     "add-prompt": "node scripts/add-prompt.mjs"
   },
   "dependencies": {

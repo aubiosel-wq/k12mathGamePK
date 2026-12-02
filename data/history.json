@@ -764,8 +764,16 @@
         ],
         "pending": true,
         "stage": "回归脚本",
-        "note": "双标签页回归，本地与公开验收结果分列",
-        "report": "production-watch-2026-12-02-mathlands"
+        "note": "源码复验通过。锁定安装、图谱、构建与双标签页本地重复 5/5。",
+        "report": "production-watch-2026-12-02-mathlands-v3",
+        "sourceReview": {
+          "status": "passed",
+          "lockedInstall": true,
+          "graphCheck": true,
+          "build": true,
+          "targetedLocalPassed": 5,
+          "targetedLocalRuns": 5
+        }
       },
       {
         "sha": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",

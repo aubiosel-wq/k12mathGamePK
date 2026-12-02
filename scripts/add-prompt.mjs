@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile, rename, writeFile } from 'node:fs/promises';
 import agents from '../data/agents.json' with { type: 'json' };
 import archive from '../data/history.json' with { type: 'json' };
-import { promptHash, validatePrompt } from '../lib/prompts.mjs';
+import { promptHash, requireReviewedBaseline, validatePrompt } from '../lib/prompts.mjs';
 
 const [argument, title, baselineSha, file] = process.argv.slice(2);
 const agent = agents.find(({ id }) => id === Number(argument));
@@ -10,7 +10,7 @@ assert.ok(agent && title?.trim() && !title.includes('\n') && file,
   'Usage: npm run add-prompt -- <agent number> "<title>" <full reviewed SHA> <local prompt.txt>');
 const body = (await readFile(file, 'utf8')).trimEnd() + '\n';
 validatePrompt(body, agent, baselineSha);
-assert.ok(archive.versions[agent.id].some(({ sha }) => sha === baselineSha), 'Add the reviewed source to the archive first');
+requireReviewedBaseline(agent, baselineSha, archive);
 
 const source = new URL('../', import.meta.url);
 const indexPath = new URL('data/prompts.json', source);
