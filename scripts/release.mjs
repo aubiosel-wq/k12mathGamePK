@@ -25,6 +25,22 @@ assert.ok((command === 'reconcile' && !publishSha) || (command === 'publish' && 
 const runId = process.env.PK_RUN_ID;
 const log = journal('pk');
 
+function auditedService(service, operation) {
+  return async (...args) => {
+    let result;
+    try {
+      result = await operation(...args);
+    } catch (error) {
+      error.service = service;
+      throw error;
+    }
+    if (runId) {
+      for (const blocker of ['authorization', 'quota']) await log.recovered(service, blocker);
+    }
+    return result;
+  };
+}
+
 async function git(...args) {
   try {
     const { stdout } = await execute('git', args, { cwd: root, timeout: 30_000, maxBuffer: 4 * 1024 * 1024 });
@@ -123,24 +139,26 @@ async function verifyPublic(sha) {
 try {
   const result = await reconcileRelease({
     load: () => readJson(receipt), save: (state) => writeJson(receipt, state),
-    githubMain, productionAlias, checkCandidate,
-    push: (sha) => git('-c', 'credential.helper=', '-c', 'credential.helper=!gh auth git-credential',
-      'push', 'origin', `${sha}:refs/heads/main`),
-    findDeployment, deploy, promote: (id) => vercel(['promote', id, '--yes'], { scope, timeout: 90_000 }),
-    verifyPublic, log: runId ? (event) => log.update(runId, event) : undefined,
+    githubMain: auditedService('github-main', githubMain),
+    productionAlias: auditedService('vercel-alias', productionAlias),
+    checkCandidate,
+    push: auditedService('github-push', (sha) => git('-c', 'credential.helper=',
+      '-c', 'credential.helper=!gh auth git-credential', 'push', 'origin', `${sha}:refs/heads/main`)),
+    findDeployment: auditedService('vercel-deployments', findDeployment),
+    deploy: auditedService('vercel-publish', deploy),
+    promote: auditedService('vercel-publish', (id) => vercel(['promote', id, '--yes'], { scope, timeout: 90_000 })),
+    verifyPublic: auditedService('pk-public', verifyPublic),
+    log: runId ? (event) => log.update(runId, event) : undefined,
   }, { publishSha });
   if (runId && result.status !== 'waiting') {
     await log.update(runId, { stage: result.status === 'published' ? 'published' : 'reconciled',
       sourceSha: result.sourceSha, deploymentId: result.deploymentId });
-    for (const service of ['github', 'vercel']) {
-      for (const blocker of ['authorization', 'quota']) await log.recovered(service, blocker);
-    }
   }
   console.log(JSON.stringify(result));
 } catch (error) {
   const blocker = error.code === 'authorization' || error.code === 'quota' ? error.code : 'operation';
   const stage = error.stage || 'reconcile';
-  const service = error.service || (stage === 'verify-public' ? 'pk-public' : 'vercel');
+  const service = error.service || 'pk-release';
   const notification = runId ? await log.update(runId, { stage, status: 'blocked', blocker, service,
     sourceSha: error.sourceSha, deploymentId: error.deploymentId }) : { notify: true };
   console.log(JSON.stringify({ status: 'blocked', stage, service, blocker, message: error.message, ...notification }));
