@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "6aed3e6c5bb2340ef15220aa5b0561986080c892",
+      "sha": "0f6948c82735385e15b5583c6f2d8cd3910675a9",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 99,
-      "stage": "曲线水库与收敛",
+      "stage": "累计变化与恢复",
       "status": "通过",
       "thisReview": true
     },

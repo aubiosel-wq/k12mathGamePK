@@ -27,6 +27,13 @@
       "publishedDate": "2026-12-02",
       "baselineSha": "6aed3e6c5bb2340ef15220aa5b0561986080c892",
       "sha256": "21bcf804da20381d07495cabcec90e6e403ca27a9f4a3a49641426ac6bbc4928"
+    },
+    {
+      "versionNumber": 5,
+      "title": "Match accumulation practice to the selected rate",
+      "publishedDate": "2026-12-03",
+      "baselineSha": "0f6948c82735385e15b5583c6f2d8cd3910675a9",
+      "sha256": "760c76a859bab996ce3e65ac3f0afba9522375b6de36d7f20b1b340124551b35"
     }
   ],
   "2": [

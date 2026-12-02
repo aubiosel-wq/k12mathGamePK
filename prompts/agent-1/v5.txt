@@ -1,0 +1,28 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+0f6948c82735385e15b5583c6f2d8cd3910675a9
+
+Goal
+Make the Reservoir Accumulator practice match the chosen rate. Help learners distinguish an exact return at a sampling time, a return between samples, and an interval with no later return.
+
+Reproduction
+At 390×844 open /#lesson/g12-integral. Tab to Explore. Choose Signed flow 2t - 3 and Accumulated change. Set the endpoints to [0.5,2.5], using quarter-minute arrow-key steps. The graph correctly shows a -1 L minimum at minute 1.5 and an exact return at minute 2.5. Activate Start challenge. Guided practice now shows t² - 1 even though the chosen graph used 2t - 3.
+
+Implementation scope
+Route guided practice and transfer to the chosen rate and the accumulated-change view. Identify the displayed rate and assigned interval in each task. Add a signed linear scenario where a sample equals the starting amount and an inflow-only scenario where there is no later return. Keep the curved comparison where the return falls between samples. Give targeted feedback for confusing zero slope with zero change, assuming a return in a rising interval, or mistaking a sampling endpoint for a return. Use the existing keyboard and touch controls, storage and evidence model. Preserve saved state, drafts and earned evidence for the existing linear and curved tasks and the current accumulation transfers.
+
+Acceptance criteria
+1. With 2t - 3 on [0.5,2.5], verify a minimum of -1 L at minute 1.5 and an exact return at minute 2.5. If b is reduced to 2.25, show -0.4375 L at the end and no later return in the visible interval. With 2t on [0.5,1.5], verify a 0 L minimum at the start, +2 L at the end, and no later return. With t² - 1 on [0.25,1.75], verify the minimum -27/64 L at minute 1 and the return bracket [1.5,1.75], bounded by -25/192 L and 9/32 L. Preserve the existing explanations for rounded readings.
+2. At 390×844 use the keyboard to select each rate, open Accumulated change, and start guided practice. Each branch uses the same rate as the experiment. Complete a distinct exact-return and a no-return transfer, with visible focus, readable feedback, and no horizontal overflow. Confirm touch can reach the same choices. The curved bracket path, signed-rate graph, partition methods and existing non-accumulation challenges still work.
+3. A wrong first answer or an answer-revealing hint remains practice on that item after reload. Each new unaided item can earn independent evidence once. Older linear, curved and accumulation saves retain their original evidence and XP, including a draft opened before this release. Keep the once-only lesson XP behavior across all paths.
+4. Run pnpm test and complete the full local and production browser suites, including Fraction Isles and Starlight Relay. Record workers, actual exits and any retries. Publish the tested GitHub SHA and run pnpm run verify:release against the previous and new production SHAs. Confirm the public alias serves the verified deployment.
+
+Delivery
+Report the tested commit and deployment, the original mismatch and its keyboard reproduction, all three return outcomes, browser and Node totals, and any verification still outstanding.

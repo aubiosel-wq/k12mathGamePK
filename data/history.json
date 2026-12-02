@@ -1,7 +1,33 @@
 {
-  "capturedAt": "2026-12-02T04:58:13.076Z",
+  "capturedAt": "2026-12-02T15:07:59.108Z",
   "versions": {
     "1": [
+      {
+        "sha": "0f6948c82735385e15b5583c6f2d8cd3910675a9",
+        "date": "2026-12-02T06:56:35Z",
+        "title": "Apply reservoir controls immediately during rapid input",
+        "parents": [
+          "d88a4229c90742eb948ef50e421994d3ba87609a"
+        ],
+        "deployments": [
+          "https://k12mathgame-r7dowehag-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v4 · 累计图、最低点与恢复区间，合入快速输入修正",
+        "report": "production-watch-2026-12-03-mathlands-v4"
+      },
+      {
+        "sha": "d88a4229c90742eb948ef50e421994d3ba87609a",
+        "date": "2026-12-02T06:51:59Z",
+        "title": "Explore accumulated reservoir change and recovery",
+        "parents": [
+          "6aed3e6c5bb2340ef15220aa5b0561986080c892"
+        ],
+        "deployments": [],
+        "stage": "同轮中间提交",
+        "note": "累计图初版。生产复验基线使用同轮后续的 0f6948c。",
+        "report": "production-watch-2026-12-03-mathlands-v4"
+      },
       {
         "sha": "6aed3e6c5bb2340ef15220aa5b0561986080c892",
         "date": "2026-12-02T00:20:50Z",
