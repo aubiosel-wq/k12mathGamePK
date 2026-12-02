@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-01T23:50:25.862Z",
+  "capturedAt": "2026-12-02T04:58:13.076Z",
   "versions": {
     "1": [
+      {
+        "sha": "6aed3e6c5bb2340ef15220aa5b0561986080c892",
+        "date": "2026-12-02T00:20:50Z",
+        "title": "Compare curved signed flow in Reservoir Accumulator",
+        "parents": [
+          "d9ebf40f2102dd8ba3324fe4620c947ecf058096"
+        ],
+        "deployments": [
+          "https://k12mathgame-aanoog6fr-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v3 · 曲线水库、收敛、符号与迁移",
+        "report": "production-watch-2026-12-02-mathlands-v3"
+      },
       {
         "sha": "d9ebf40f2102dd8ba3324fe4620c947ecf058096",
         "date": "2026-12-01T21:44:43Z",

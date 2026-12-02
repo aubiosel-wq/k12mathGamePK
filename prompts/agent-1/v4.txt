@@ -1,0 +1,27 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+6aed3e6c5bb2340ef15220aa5b0561986080c892
+
+Goal
+Extend The Reservoir Accumulator so learners can see when the reservoir has the least water relative to a selected start and when it gets back to its starting amount. Relate the slope of accumulated net change to the signed inflow rate.
+
+Baseline reproduction
+At 390×844 open /#lesson/g12-integral, enter Explore, and select the curved rate t² - 1 using the keyboard. On [0,2] with N = 4, the left estimate is -0.25 L and the exact net change is 2/3 L. The existing graph shows rate in L/min and the readout gives net change for the selected interval. Keep the signed rate graph, partition controls, both linear presets, and the estimate-versus-exact transfer available.
+
+Implementation scope
+Add an accessible accumulated-change view to the same experiment. Use the selected lower endpoint a and the existing antiderivative to compute C_a(t) = F(t) - F(a) on [a,b]. Label the axes and readouts in minutes and liters. Let keyboard and touch users follow how C_a changes as b moves. Explain that zero rate at minute 1 means the curve is momentarily flat and is the minimum on intervals containing that point. Returning to the starting amount requires C_a to reach zero. Where quarter-minute controls bracket the return, let learners reason from adjacent readings. Give the graph a text equivalent with meaningful values and signs. Add one guided comparison and one independent transfer with a nonzero a. Preserve the existing practice, independent evidence, and one-time XP rules.
+
+Acceptance criteria
+1. For t² - 1 starting at a = 0, the accumulated values at t = 0, 1, 1.5, 1.75, and 2 are 0, -2/3, -3/8, 7/192, and 2/3 L. The view places the minimum at minute 1 and identifies that recovery is between minutes 1.5 and 1.75. For a = 0.5, verify C_a(1) = -5/24 L, C_a(1.25) = -9/64 L, and C_a(1.5) = 1/12 L. The recovery bracket shifts to [1.25,1.5]. Display exact values or label rounded values. Verify a = b gives zero, and a = 1, b = 2 has increasing accumulation and no return to the starting amount after a.
+2. At 390×844 use Tab and arrow keys to open the accumulated view, change both endpoints, identify the minimum and bracket, and complete the transfer. Check for accessible names, visible focus, readable graph text values, and no horizontal overflow. Verify that a wrong first answer or an answer-revealing hint keeps the item in practice through a reload. A fresh unaided transfer can earn independent evidence once. Verify both pre-curve and curved saves retain their XP and evidence.
+3. Run pnpm test and the full local and production Playwright suites. Include the existing reservoir, Fraction Isles, and Starlight Relay regressions. Record the worker count, actual process exits, and any retry. Publish the tested GitHub SHA and run pnpm run verify:release with the previous and new production SHAs. Confirm the public alias exposes the exact verified release.
+
+Delivery
+Report the commit and deployment, exact accumulated values and recovery brackets, the keyboard reproduction, test totals, and any verification that remains.

@@ -20,6 +20,13 @@
       "publishedDate": "2026-12-02",
       "baselineSha": "d9ebf40f2102dd8ba3324fe4620c947ecf058096",
       "sha256": "65f8a423178660df8d3f9d1d78d5797dab37eb80af0adacec1192ed02e6d236a"
+    },
+    {
+      "versionNumber": 4,
+      "title": "Model accumulated change and return to the starting amount",
+      "publishedDate": "2026-12-02",
+      "baselineSha": "6aed3e6c5bb2340ef15220aa5b0561986080c892",
+      "sha256": "21bcf804da20381d07495cabcec90e6e403ca27a9f4a3a49641426ac6bbc4928"
     }
   ],
   "2": [
