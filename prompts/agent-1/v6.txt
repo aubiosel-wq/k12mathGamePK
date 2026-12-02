@@ -1,0 +1,30 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+99c3719673fc06acb672124f14d4606e500ba449
+
+Goal
+Keep independent evidence tied to an actual transfer that the learner has not already seen solved. Make it clear when the current question bank has reached review material.
+
+Reproduction
+At 390×844 open /#lesson/g12-integral in a fresh browser context. Choose Explore, Signed flow 2t - 3, and Accumulated change. Start challenge, complete guided practice, and start transfer. On transfer 1, [0.75,2.25], reveal the answer hint. Use Try a fresh problem to reach transfer 7, using the hint on each intermediate item. The seventh prompt repeats the first rate, interval and readings. Choose the exact return at minute 2.25 on the first try. The current release records independent evidence and grants 50 XP even though the exact answer was shown in transfer 1.
+
+Implementation scope
+Give accumulated-change transfers a stable identity for the mathematical task, including its rate, interval and question objective. A new position or a shuffled choice order does not make a fresh task. Keep distinct eligible cases until the bank is exhausted. After exhaustion, either provide a genuinely new mathematical case or offer an explicitly labelled practice replay. Any replay of a task whose answer was already shown or attempted stays practice, even after reload or opening a second tab. Persist attempt and hint history under the stable task identity. Preserve the original prompts, drafts, attempt states, evidence and XP already recorded by older linear, curved, and rate-specific accumulation saves. Keep the existing once-only lesson reward behavior.
+
+Add a signed-flow transfer where the amount rises after the minimum and still fails to recover by the end. Use the actual sign and accumulated readings in the explanation and distractors. Keep the three return outcomes from the previous release and maintain both keyboard and touch paths.
+
+Acceptance criteria
+1. Recreate the 1-to-7 path from a fresh save. After a hint on [0.75,2.25], a duplicate of that task is clearly labelled practice and cannot grant independent evidence. If the seventh item instead uses a genuinely different mathematical case, its first unaided correct answer can earn independent credit. Test a duplicate after reload and in two tabs, and verify no repeated XP award. Verify the label and the evidence outcome, not only different element IDs or question numbers.
+2. For 2t - 3 with a = 0.25, show a minimum of -25/16 L at minute 1.5. With b = 2.5, the rate is +2 L/min, the accumulated change is -9/16 L, and the reservoir has not recovered. With b = 2.75, the accumulated change is exactly 0 L. Include a transfer that distinguishes the positive terminal rate from recovery and validates the chosen outcome with these readings. Preserve the inflow-only no-return, linear exact-return, and curved bracket paths.
+3. At 390×844, use Tab and the arrow keys to choose the rate, enter the transfer, reopen a saved item and progress to fresh work or labelled review. Keep visible focus and no horizontal overflow. Exercise the same choices by touch. Reopen a pre-v5 curved draft and a v5 rate-specific save with a previously earned independent result and 50 XP. Keep those records, and confirm any new hint or wrong first attempt stays attached to the same task after reload.
+4. Run pnpm test and the full local and production Playwright suites, including the Reservoir, Fraction Isles and Starlight Relay regressions. Record worker counts, exits and retries. Publish the tested SHA to GitHub main and run pnpm run verify:release against the previous and current production SHAs. Confirm the production alias serves the verified deployment.
+
+Delivery
+Report the exact commit and deployment, what now happens when a bank is exhausted, the signed-flow readings, the reproduction and migration results, test counts, and any verification still outstanding.

@@ -1,6 +1,7 @@
 [
   { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
   { "id": "agent-automation-setup-v1", "title": "七个 Agent 的英文定时任务配置 · v1", "category": "定时任务", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份独立的定时任务配置，含固定订阅、版本校验、复测与发布规则。" },
+  {"id":"production-watch-2026-12-03-mathlands-v5","title":"Mathlands 流量预设与独立迁移 v5 生产复验","category":"生产复验","type":"production-review","date":"2026-12-03","summary":"复验 99c3719 的三种累计变化场景，复现提示后重复题误计独立证据。附英文 v6。"},
   {"id":"production-watch-2026-12-03-mathlands-v4","title":"Mathlands 累计变化 v4 的独立生产复验","category":"生产复验","type":"production-review","date":"2026-12-03","summary":"复验定时交付的 0f6948c、累计变化、键盘与触屏。英文 v5 修复练习和图表所选流量不一致。"},
   { "id": "production-watch-2026-12-02-mathlands-v3", "title": "Mathlands 曲线水库 v3 的独立生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-02", "summary": "核对 6aed3e6 的曲线流量、收敛、跨版本证据与全量回归。附 Agent 3 的待验证状态和 Mathlands 英文 v4。" },
   { "id": "production-watch-2026-12-02-mathlands", "title": "Mathlands 自动迭代 v2 的独立生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-02", "summary": "核对 d9ebf40 的双端点模型、本地与生产回归、旧档和第 3 版英文提示词。" },
