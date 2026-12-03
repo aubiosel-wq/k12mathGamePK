@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-02T21:13:52.420Z",
+  "capturedAt": "2026-12-03T00:07:48.442Z",
   "versions": {
     "1": [
+      {
+        "sha": "a7db926a8a839031aeb3357eecbe1d2a179ebfee",
+        "date": "2026-12-02T21:53:47Z",
+        "title": "Keep reservoir transfer evidence tied to distinct tasks",
+        "parents": [
+          "99c3719673fc06acb672124f14d4606e500ba449"
+        ],
+        "deployments": [
+          "https://k12mathgame-l7ycpfnf3-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v6 · 独立证据与复练边界通过，发现跨课会话续学问题",
+        "report": "production-watch-2026-12-03-mathlands-v6"
+      },
       {
         "sha": "99c3719673fc06acb672124f14d4606e500ba449",
         "date": "2026-12-02T15:52:42Z",

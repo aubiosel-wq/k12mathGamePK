@@ -1,0 +1,28 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+a7db926a8a839031aeb3357eecbe1d2a179ebfee
+
+Goal
+Preserve each lesson's saved panel and completion details when stale tabs write progress for a different lesson. Keep completion, evidence and one-time XP consistent.
+
+Reproduction
+At 390×844, use two tabs in the same fresh browser profile. Open /#lesson/g12-integral in tab A and /#lesson/g12-derivative in tab B before completing either. In B, select Explore and Start challenge, answer 18 m/s in guided Summit practice, and start its transfer. In A, select Explore and Start challenge. Submit -1 L for the default Reservoir guided scenario and 0 L for its first transfer. A shows 50 XP, independent evidence and a saved Reservoir session at Challenge with finished=true and reward=50. In B, finish its transfer with 9 m/s. The completion history now records both lessons and shows 100 XP, but the Reservoir session is gone. A fresh tab on the Reservoir link opens Learn. Manually opening Challenge reveals that the separately stored exercise evidence still exists.
+
+Implementation scope
+Use the existing player state and lesson state model. Write changes to the lesson actually edited while preserving the latest stored sessions of other lessons. Treat completion, stage changes, and intentional resets or fresh starts of a lesson according to their existing semantics. Keep once-only awards, quest completion history, fraction exercise state, other saved learner progress, and separate reservoir task identities intact. Account for a stale writer with either no entry or an older entry for a lesson. Keep the same-lesson concurrent submission and review behavior from v6.
+
+Acceptance criteria
+1. Reproduce the two-tab Reservoir and Summit flow in both completion orders, with both tabs open before either completion. When both finish, a fresh tab shows 100 XP. Each lesson reopens at its saved Challenge stage, retains its original completion timestamp and reward, and shows its prior evidence. Revise a stage in one lesson from a stale tab and confirm that the other lesson retains its latest saved stage and completion details.
+2. Exercise an additional stale save during ordinary navigation or a learning panel change, with one tab missing the other lesson's record and one tab holding an older stage. Keep intentional session changes working for the lesson being edited. Verify that revisiting or resubmitting a completed lesson cannot grant another reward.
+3. At 390×844 test the keyboard and touch paths. Retain legacy progress and the v6 behavior where a hinted task remains practice in two tabs, and a distinct unaided transfer may earn evidence. Keep the Fraction Isles and Starlight Relay routes passing. Preserve accessible focus and existing task-bank review labels.
+4. Run pnpm test and the full local and production Playwright suites. Record actual exits, workers and any retries. Publish the tested SHA and use pnpm run verify:release with the previous and current production SHAs. Confirm the production alias serves the verified deployment.
+
+Delivery
+Report the exact commit and deployment, the two-tab order and cold-reopen results, the saved-state fields checked, local and production test totals, and any verification still outstanding.

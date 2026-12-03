@@ -41,6 +41,13 @@
       "publishedDate": "2026-12-03",
       "baselineSha": "99c3719673fc06acb672124f14d4606e500ba449",
       "sha256": "d7d938ddd4a773eb488c2a184536fee8cbf61e191d202976f6e511b4dfa4224e"
+    },
+    {
+      "versionNumber": 7,
+      "title": "Preserve lesson resume state across tabs",
+      "publishedDate": "2026-12-03",
+      "baselineSha": "a7db926a8a839031aeb3357eecbe1d2a179ebfee",
+      "sha256": "455043f41e3a9a9c0c33cfac073519ec865992a477dadfaa73ae4b480501e4b1"
     }
   ],
   "2": [
