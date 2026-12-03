@@ -62,6 +62,13 @@
       "publishedDate": "2026-12-03",
       "baselineSha": "0be64f8588775f16b4a8d9b64c22e86873f32213",
       "sha256": "3d2f69b21ebdbfc8bfa3f961dbcb807be2167ba570480e8c705916263fb50c9d"
+    },
+    {
+      "versionNumber": 10,
+      "title": "Refresh the open World Map recommendation after a shared completion",
+      "publishedDate": "2026-12-03",
+      "baselineSha": "c17534228d3bfc0d39afd2f978666dc33edc4672",
+      "sha256": "ed7b478054405c8d4bb4be1bfb514f7beb285c02d4d97f6742e8f8c79126bac2"
     }
   ],
   "2": [

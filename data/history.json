@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-03T06:15:23.110Z",
+  "capturedAt": "2026-12-03T12:20:08.841Z",
   "versions": {
     "1": [
+      {
+        "sha": "c17534228d3bfc0d39afd2f978666dc33edc4672",
+        "date": "2026-12-03T09:58:56Z",
+        "title": "Update open quest lists when another tab completes a quest",
+        "parents": [
+          "0be64f8588775f16b4a8d9b64c22e86873f32213"
+        ],
+        "deployments": [
+          "https://k12mathgame-kz54acysv-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v9 · 任务列表同步通过，世界地图推荐滞后",
+        "report": "production-watch-2026-12-03-mathlands-v9"
+      },
       {
         "sha": "0be64f8588775f16b4a8d9b64c22e86873f32213",
         "date": "2026-12-03T03:50:40Z",

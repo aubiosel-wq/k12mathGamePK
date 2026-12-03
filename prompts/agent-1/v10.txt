@@ -1,0 +1,30 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+c17534228d3bfc0d39afd2f978666dc33edc4672
+
+Goal
+Keep the recommended quest and the highlighted realm on an already open World Map consistent with shared quest completion in the same browser profile.
+
+Reproduction
+1. At 390 x 844 in a fresh profile, open /#map in tab A. At the default grade filter, Your next quest is Counting the Meadow and the action is Begin quest.
+2. In tab B open /#lesson/k-count. Enter Challenge, choose B 3, select Next challenge, choose C 5 and select Complete quest. Confirm a single 50 XP reward.
+3. Return to tab A. The header shows 50 XP and the save contains the completion, but the card still recommends Counting the Meadow. Its Begin quest action opens /#lesson/k-count. Open a fresh map tab and confirm the recommendation is The Hundred-Step Trail with target /#lesson/k-trail.
+
+Implementation scope
+Use the existing same-profile storage and lifecycle synchronization to derive the recommendation from saved completion, the selected grade, and the existing quest-selection rules. Update the card's title, state and action target together. Refresh the active realm marker if the recommended quest changes realms. Preserve the selected grade, map zoom and expanded state, scroll, the navigation drawer and focus on surviving controls. Keep the focused card action usable after a recommendation change. Preserve the current resume and replay behavior for applicable saved states and preserve active lesson drafts, one-time rewards and local-only behavior when storage is unavailable.
+
+Acceptance criteria
+1. Reproduce the two-tab case with an actual storage event at 390 x 844. The open map updates from Counting the Meadow to The Hundred-Step Trail without a reload, filter change or navigation. Leave keyboard focus on the original action before the other tab completes and confirm Enter opens the new quest. Repeat with touch and verify the displayed action and destination agree. Check the saved completion and total 50 XP.
+2. Use a saved profile or a second scenario where completing the current recommendation changes its realm. Confirm the map's highlighted realm agrees with the new recommendation while the grade and map view remain stable. Check that an unrelated completion preserves the recommendation when the selection rules still choose it. Check returning to an already open map from a background tab.
+3. Keep v9's Journal Completed and All quests updates, Infinity Reach In progress removal and focus fallback, and expanded Numberwood list passing. Keep v8's two-lesson progress, XP and draft preservation, legacy saves, Fraction Isles and Starlight Relay passing. Assert the visible recommendation and destination as well as the stored completion in the new regression tests.
+4. Run pnpm test and the full local and production Playwright suites. Record actual test counts, exits, worker counts and retries. Publish the tested commit to GitHub main and run pnpm run verify:release against the reviewed baseline and the new full SHA. Verify that the public alias serves the tested deployment.
+
+Delivery
+Provide the full source SHA, Vercel deployment ID and links, test counts and exact two-tab reproduction. Include before and after recommendation, action destination, active realm, focus and XP.

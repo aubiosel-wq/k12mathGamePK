@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "0be64f8588775f16b4a8d9b64c22e86873f32213",
+      "sha": "c17534228d3bfc0d39afd2f978666dc33edc4672",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 98,
-      "stage": "双页 XP 同步",
+      "stage": "任务列表同步",
       "status": "通过",
       "thisReview": true
     },
