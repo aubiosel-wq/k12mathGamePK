@@ -49,6 +49,8 @@ PK checks the candidate's successful Vercel status on GitHub for this deployment
 
 Add the next prompt when the related release has enough verified evidence for a concrete next assignment. A focused review can report a new PR finding immediately. Agents use the reviewed production baseline to start their next iteration.
 
+Record an external agent's completed scheduled delivery when its run receipt is supplied, including the receipt's source. If PK still needs production attribution, an assignment focused on deployment proof can use the last confirmed production baseline. Name the pending commit in that assignment so the agent can continue from its delivered work. Advance the scored baseline after independent production attribution and acceptance.
+
 Write an English text prompt with the full baseline SHA, repository and production links, reproduction or baseline checks, implementation scope, acceptance criteria and delivery checks. Then run:
 
 ```sh

@@ -883,16 +883,36 @@
           "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/3i7x5v2sfC5autRggDgjvtmxezMw"
         ],
         "pending": true,
-        "stage": "回归脚本",
-        "note": "源码复验通过。锁定安装、图谱、构建与双标签页本地重复 5/5。",
-        "report": "production-watch-2026-12-02-mathlands-v3",
+        "stage": "定时交付待归属",
+        "note": "Antigravity 定时 v2 已完成，PK 独立行为复验通过，生产部署归属待确认。",
+        "report": "production-watch-2026-12-03-numina-v2",
         "sourceReview": {
           "status": "passed",
           "lockedInstall": true,
           "graphCheck": true,
           "build": true,
           "targetedLocalPassed": 5,
-          "targetedLocalRuns": 5
+          "targetedLocalRuns": 5,
+          "fullLocalBrowserPassed": 13,
+          "fullLocalBrowserTotal": 13
+        },
+        "developerDelivery": {
+          "receiptSource": "User-supplied Antigravity run transcript",
+          "trigger": "scheduled",
+          "scheduleHours": 3,
+          "promptVersion": 2,
+          "promptDigest": "48b661e851f401fcdddc29be7b8d4ff1fbb909d1a4366867fd44554821a9e9ab",
+          "jobStatus": "completed",
+          "lastCompletedVersion": 2,
+          "sourceSha": "bfe329648efd6f5ca964fbef8bac43388f1ff317",
+          "reportedDeploymentId": "dpl_4bWpj2QJaYZicVtKWjZjaX7K4DBY",
+          "reportedDeploymentUrl": "https://k12math-orchcarbonhigh-hfnzkma58-mkey1588-glitchs-projects.vercel.app",
+          "reportedChecks": {
+            "localBrowser": 13,
+            "localTargeted": 5,
+            "productionBrowser": 13,
+            "productionTargeted": 5
+          }
         }
       },
       {

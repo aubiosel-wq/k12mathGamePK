@@ -93,8 +93,8 @@
     {
       "agentId": 3,
       "headSha": "bfe329648efd6f5ca964fbef8bac43388f1ff317",
-      "reason": "The public assets were reachable with the prior fingerprint. The external Vercel team denied source-SHA lookup and the new full test run could not start.",
-      "report": "/reports/production-watch-2026-12-02-mathlands-v3"
+      "reason": "Scheduled v2 completion is recorded. Independent production browser tests passed 13/13 and 5/5. The Vercel alias lookup returned 403, the public marker returned 404, and the development receipt and GitHub Vercel status identify different deployments.",
+      "report": "/reports/production-watch-2026-12-03-numina-v2"
     }
   ]
 }

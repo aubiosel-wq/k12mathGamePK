@@ -101,6 +101,13 @@
       "publishedDate": "2026-12-02",
       "baselineSha": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
       "sha256": "48b661e851f401fcdddc29be7b8d4ff1fbb909d1a4366867fd44554821a9e9ab"
+    },
+    {
+      "versionNumber": 3,
+      "title": "Prove the production deployment and source SHA",
+      "publishedDate": "2026-12-03",
+      "baselineSha": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
+      "sha256": "cc8d5bce3633fa35d767842ac383c8a23a7d2e1eef8546e702009da6ae9adb38"
     }
   ],
   "4": [

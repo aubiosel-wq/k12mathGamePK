@@ -1,0 +1,30 @@
+You are maintaining Agent 3's NUMINA in its existing Antigravity project and recurring job.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh
+
+Production
+https://k12math-orchcarbonhigh.vercel.app/
+
+Last independently verified production baseline
+064582a0ab0b06cfd291a7d515a80bd1c1fc9d63
+
+Already delivered v2 source
+bfe329648efd6f5ca964fbef8bac43388f1ff317
+
+Goal
+Make the exact NUMINA production deployment and its source SHA independently verifiable by PK. Continue from current main with the existing v2 test improvement and its recorded completion.
+
+Reproduction
+The scheduled v2 release log reports READY production deployment dpl_4bWpj2QJaYZicVtKWjZjaX7K4DBY for bfe329648efd6f5ca964fbef8bac43388f1ff317. GitHub's successful Vercel status for that SHA links to Vercel deployment 3i7x5v2sfC5autRggDgjvtmxezMw. PK's Vercel read of the production alias returns 403, and the public /.well-known/pk-release.json returns 404. The public app assets match the previously verified version, as expected for a test-only change.
+
+Scope
+First check whether PK already has authorized read-only access to the production alias and can independently resolve its READY deployment ID and full GitHub SHA. Use that route when available. Otherwise, use the PK build marker contract at https://github.com/aubiosel-wq/k12mathGamePK/blob/main/docs/review-workflow.md#public-deployment-proof-for-external-projects. Add only the build output needed for that contract. Generate the marker from Vercel's production build metadata and keep the gameplay and existing v2 test intact. Use the existing GitHub-linked production deployment so the GitHub Vercel status, marker, and actual alias describe one deployment. If required evidence is accessible only with team authentication, record the exact project and read-only access needed for PK and keep that verification step pending.
+
+Acceptance criteria
+1. Confirm the exact GitHub main SHA, a READY deployment ID, its immutable URL, and the public production alias. Give PK an independent proof route. For a build marker, verify the production alias and immutable deployment return identical JSON that includes the full SHA and deployment ID. Confirm the successful Vercel status on the same GitHub SHA points to that deployment. Retain the existing Vercel access settings.
+2. Run npm ci, npm test, npm run build and npm run test:browser. Verify the two-tab cases still give 30 XP for distinct awards, 15 XP for a duplicate award and 0 XP after reset. Keep the 4.65 accumulation check and the normal production browser verification. Record the actual test results and blocked stage if the browser checkpoint recurs.
+3. Use the existing scheduled job and keep a durable receipt. Record actual trigger and retry status, pinned prompt version and digest, full source SHA, deployment ID and any remaining verification step. Mark the version complete after the release and the required checks pass. Record an authorization blocker once and resume the same checkpoint when access is available.
+
+Delivery
+Post the sanitized receipt with the exact commit, deployment ID, production alias, immutable deployment URL, proof link and actual test results on the release PR or tested commit's comments. Return its link for PK review.
