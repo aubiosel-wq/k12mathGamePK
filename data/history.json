@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-03T15:23:52.726Z",
+  "capturedAt": "2026-12-03T18:20:57.773Z",
   "versions": {
     "1": [
+      {
+        "sha": "8d89cc43c4f428045942b01aa742029f78b742f1",
+        "date": "2026-12-03T15:59:14Z",
+        "title": "Sync the World Map resume action from shared saves",
+        "parents": [
+          "a13f0011ea9677b014a9ca8e6779a95d0adfeb78"
+        ],
+        "deployments": [
+          "https://k12mathgame-g122z3g49-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v11 · 跨页续学同步通过，续学控件的目的地语义待加强",
+        "report": "production-watch-2026-12-04-mathlands-v11"
+      },
       {
         "sha": "a13f0011ea9677b014a9ca8e6779a95d0adfeb78",
         "date": "2026-12-03T12:57:04Z",
@@ -1053,7 +1067,7 @@
         ],
         "pending": true,
         "stage": "定时交付待归属",
-        "note": "首轮定时触发与模型有回执，数轴功能通过，固定部署归属待核对。",
+        "note": "定时试跑与功能复验通过，开发端已授权恢复完成 v2，PK 生产归属待确认。",
         "report": "production-watch-2026-12-04-prismia-pilot-v2",
         "developerDelivery": {
           "receiptUrl": "https://github.com/mkey1588-glitch/k12math_4carbonHigh/commit/6554e2df6060cd973cae21c8f6708830dbd22d10#commitcomment-213049598",
@@ -1068,7 +1082,31 @@
           "promptVersion": 2,
           "promptDigest": "5477d94cb68075858fc4d13788eeb805add3d5c4c84434eaec727cb17935d8c0",
           "sourceSha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
-          "reportedDeploymentId": "dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5"
+          "reportedDeploymentId": "dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5",
+          "recovery": {
+            "trigger": "scheduled",
+            "attempt": "retry",
+            "iteration": 2,
+            "firedAt": "2026-12-03T15:11:23Z",
+            "finalizedAt": "2026-12-03T17:11:00Z",
+            "resumedStage": "immutable_deployment_attribution",
+            "source": "Updated GitHub handoff with sanitized Antigravity and Vercel MCP evidence",
+            "receiptUpdatedAt": "2026-12-03T17:11:32Z",
+            "model": "gemini-4-carbon-high",
+            "reasoningEffort": "High",
+            "reportedStatus": "complete",
+            "verifiedByProducer": {
+              "sourceSha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+              "deploymentId": "dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5",
+              "readyState": "READY",
+              "target": "production",
+              "deploymentAliasMatched": true,
+              "authenticatedImmutableMarkerStatus": 200,
+              "identicalMarkerBytes": true,
+              "contentLength": 377,
+              "etag": "\"b76d3802162de5294f3a836f857663c1\""
+            }
+          }
         },
         "sourceReview": {
           "status": "passed",

@@ -76,6 +76,13 @@
       "publishedDate": "2026-12-04",
       "baselineSha": "a13f0011ea9677b014a9ca8e6779a95d0adfeb78",
       "sha256": "fe008737db8e789896094800d468eab3ac6f5d546ce9c094f29590e2657729e7"
+    },
+    {
+      "versionNumber": 12,
+      "title": "Name and announce the active map recommendation",
+      "publishedDate": "2026-12-04",
+      "baselineSha": "8d89cc43c4f428045942b01aa742029f78b742f1",
+      "sha256": "b73ec0e53c1532ae86d2fde15dfdb85272079d766d59438fdc1b07366d71577f"
     }
   ],
   "2": [

@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "a13f0011ea9677b014a9ca8e6779a95d0adfeb78",
+      "sha": "8d89cc43c4f428045942b01aa742029f78b742f1",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 98,
-      "stage": "地图推荐同步",
+      "stage": "地图续学同步",
       "status": "通过",
       "thisReview": true
     },

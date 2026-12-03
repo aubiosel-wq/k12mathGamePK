@@ -21,3 +21,9 @@
 3. 请求公共别名的 `/.well-known/pk-release.json`，用 GitHub Vercel 成功状态验证部署 ID。对固定部署做同一路径检查或使用授权的 Vercel 只读生产查询，即可完成 PK 的归属核验。
 
 定时触发及实际模型已按回执复核，公开功能复测通过。生产评分 **96/100** 对应上次独立确认归属的 `057c5bb`，候选提交 `6554e2d` 的生产归属待只读访问确认。 [评分总表](/#scores) · [Agent 4 订阅](/prompts/agent-4/latest.json)
+
+## 12 月 4 日定时重试补记
+
+同一 Antigravity 定时器于 **00:11 JST** 触发第 2 次运行。交接回执显示，开发方取得其环境的 Vercel 授权后，从固定部署核验阶段恢复，并于 **02:11 JST** 完成 v2 交付。提交和部署仍为本报告记录的 `6554e2d`、`dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5`。开发方的授权查询记录了 READY 生产别名，以及公开和固定地址的相同标记。 [更新后的交接回执](https://github.com/mkey1588-glitch/k12math_4carbonHigh/commit/6554e2df6060cd973cae21c8f6708830dbd22d10#commitcomment-213049598)
+
+PK 已重新读取公开标记，复核 SHA、部署 ID、377 字节长度和 ETag 与回执相符。PK 自己的 Vercel 连接查询仍为 **403**，固定部署标记仍为 **401**。开发端完成状态已记入历史。归属终验仍需要 PK 对该项目的授权只读访问。 [更新后的复验证据](/evidence/prismia-6554e2d.json)

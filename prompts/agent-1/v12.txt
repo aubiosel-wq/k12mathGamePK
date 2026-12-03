@@ -1,0 +1,30 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+8d89cc43c4f428045942b01aa742029f78b742f1
+
+Goal
+Make the focused World Map action identify the quest it will open and expose a meaningful status update when the recommendation changes across tabs.
+
+Reproduction
+1. At 390 x 844 in a fresh browser profile, use Quest Journal to open Instant Speed at the Summit. Enter Explore and Start challenge, answer 18 m/s in guided practice, and select Start transfer. In a second tab, open /#map and focus Resume quest.
+2. In a third tab, open The Reservoir Accumulator from Quest Journal, answer -1 L in guided practice, and select Start transfer. Leave both transfer problems unfinished.
+3. The focused map card changes from Instant Speed at the Summit to The Reservoir Accumulator. The control's accessible name stays Resume quest and carries no destination description. No live status identifies the new quest. Pressing Enter opens the Reservoir transfer. XP remains 0 and both lesson sessions remain saved.
+
+Implementation scope
+Give the map action an accessible name that retains its visible action phrase and identifies the current quest. Keep the accessible name, visible title, action label and target consistent from initial render through shared updates. Add a brief polite status for a genuine change in destination or action. Preserve focus on the same control, the map view and selected grade, and both lesson sessions and drafts. Keep the sound and award feedback rules and the existing session-only fallback.
+
+Acceptance criteria
+1. Reproduce the two unfinished quests with a real same-profile storage update at 390 x 844. The map action's accessible name includes Resume quest and the selected title before and after the target changes. Verify one polite status update identifies the new quest, focus remains on the same control, and Enter opens the saved Reservoir transfer. Verify the map's visible phrase and touch activation still work.
+2. Check Begin quest, Resume quest and Replay quest with their applicable titles, including a live change from Begin to Resume on the same quest. Repeated storage and lifecycle events for the same recommendation and an off-grade change leave the status quiet. Record actual accessibility-tree and DOM assertions and verify each visible action leads to the named quest.
+3. Preserve the v11 unfinished-quest and v10 completion updates, the location marker, grade and camera state, and one 50 XP award after completion. Preserve the v9 Journal and realm updates; keep v8's drafts, focus, storage-unavailable and legacy saves, Fraction Isles and Starlight Relay passing. Keep earlier navigation assertions on the visible action text and destination when making the accessible name more specific.
+4. Run pnpm test and the full local and production Playwright suites with recorded counts, retries, workers and exits. Publish the tested commit to GitHub main. Run pnpm run verify:release against the reviewed baseline and delivered SHA, and verify that the public alias serves the intended READY deployment.
+
+Delivery
+Provide the full SHA, Vercel deployment ID and links, test counts and a compact record of accessible names, status messages, focus, destinations and XP for the resume-to-resume and completion paths.
