@@ -63,3 +63,9 @@ Commit only the reviewed PK changes. Use `PK_RUN_ID=<run-id> npm run release -- 
 ## Agent automation prompts
 
 Copy the matching job definition from the [seven English setup prompts](https://k12mathgamepk.vercel.app/reports/agent-automation-setup-v1). Each definition supplies the dedicated manifest URL, version and digest checks, and the project's verification commands. The agent registers the recurring task in its own workspace.
+
+### Agent 4 scheduled pilot
+
+Use the [Agent 4 Antigravity schedule v1](https://k12mathgamepk.vercel.app/reports/agent-4-antigravity-schedule-v1) for PRISMIA. On the existing three-hour PK review, look for the first new Agent 4 release and its `PK Agent 4 pilot schedule v1` handoff in the release PR or the tested commit's comments. If the SHA appears before the handoff, keep that evidence check pending and check the same SHA on the next pass even when the release itself is unchanged.
+
+Verify the Antigravity timer event and actual Gemini 4 Carbon (High) model and effort from the run history or shared evidence. Keep scheduler or model provenance pending when the handoff contains only an assertion. Independently match the deployed SHA and deployment ID using the existing Vercel proof rules, and rerun the pinned iteration's acceptance checks against that release. Publish the evidence, reproduction steps and any outstanding checks in the PK report using the existing rubric and prompt release rules.
