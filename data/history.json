@@ -1,7 +1,45 @@
 {
-  "capturedAt": "2026-12-03T00:07:48.442Z",
+  "capturedAt": "2026-12-03T03:10:32.099Z",
   "versions": {
     "1": [
+      {
+        "sha": "d346b1e689cbf36698d347f4c6837e29255b7e2e",
+        "date": "2026-12-03T02:47:05Z",
+        "title": "Save fraction rewards before leaving the lesson",
+        "parents": [
+          "e16205afabb6f0ab182f2878f1b2a583e560d9b1"
+        ],
+        "deployments": [
+          "https://k12mathgame-5x1bu9p3a-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v7 · 跨课保存通过，双页已打开时 XP 显示滞后",
+        "report": "production-watch-2026-12-03-mathlands-v7"
+      },
+      {
+        "sha": "e16205afabb6f0ab182f2878f1b2a583e560d9b1",
+        "date": "2026-12-03T02:43:21Z",
+        "title": "Keep progress writes synchronous for immediate lesson inputs",
+        "parents": [
+          "5517f7f69dcbb6ce523d56c769daabac403f84f9"
+        ],
+        "deployments": [],
+        "stage": "同轮中间提交",
+        "note": "调整保存时序，最终验收使用同轮后续版本。",
+        "report": "production-watch-2026-12-03-mathlands-v7"
+      },
+      {
+        "sha": "5517f7f69dcbb6ce523d56c769daabac403f84f9",
+        "date": "2026-12-03T00:58:55Z",
+        "title": "Preserve lesson progress across stale tabs",
+        "parents": [
+          "a7db926a8a839031aeb3357eecbe1d2a179ebfee"
+        ],
+        "deployments": [],
+        "stage": "同轮中间提交",
+        "note": "跨课保存初版，最终验收使用同轮后续版本。",
+        "report": "production-watch-2026-12-03-mathlands-v7"
+      },
       {
         "sha": "a7db926a8a839031aeb3357eecbe1d2a179ebfee",
         "date": "2026-12-02T21:53:47Z",

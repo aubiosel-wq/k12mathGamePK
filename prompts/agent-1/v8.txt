@@ -1,0 +1,28 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+d346b1e689cbf36698d347f4c6837e29255b7e2e
+
+Goal
+Keep the displayed XP and shared completion summary current in tabs that are already open. Keep the in-progress lesson, draft, focus and saved resume state stable when another tab earns progress.
+
+Reproduction
+At 390×844 open Reservoir Accumulator (/#lesson/g12-integral) and Instant Speed at the Summit (/#lesson/g12-derivative) in two tabs of the same fresh browser profile. In Summit, finish guided practice with 18 m/s and enter 9 in the first transfer without submitting. In Reservoir, answer -1 L in guided practice and 0 L in the first transfer. Reservoir shows 50 XP. The Summit tab receives the player-storage update and retains its typed answer and focus, but its XP header stays at 0. Submit the Summit draft. Summit shows 100 XP, while the open Reservoir tab stays at 50. Fresh tabs open at Challenge with the correct 100 XP and evidence for both lessons.
+
+Implementation scope
+Refresh only the shared progress that the visible status UI needs when another tab saves player progress. Handle legitimate completion and reward updates without remounting the active quiz, changing the chosen panel, moving focus, clearing a draft, or emitting an extra award or reward announcement. Preserve last-write behavior for the lesson actually edited and retain existing cross-lesson storage, once-only rewards and exercise evidence. Keep relay, fraction progress and the existing behavior when storage is unavailable. Use the normal same-profile storage and page lifecycle rather than a network service.
+
+Acceptance criteria
+1. Run the two-tab reproduction in both completion orders. After the first completion the other open tab shows 50 XP without reload. After the second completion both tabs show 100 XP. The stored completion timestamps and 50 XP awards remain unique and the two Challenge sessions still cold-reopen with evidence. Verify a repeated save or a revisit cannot display a duplicate reward announcement or add XP.
+2. In the tab waiting to submit, leave a typed answer focused before the other tab completes. Confirm both the value and focus survive the shared update, no unexpected scroll or panel change occurs, and Enter still submits the original draft. Verify at 390×844 with keyboard input and with a touch visit. Keep an accessible XP or progress name and the existing task-bank review labels.
+3. Keep the v7 stale-panel and two-lesson cold-reopen tests, the v6 hinted review bank, legacy saves, Fraction Isles and Starlight Relay passing. Use an actual two-tab storage update to verify the visible header instead of checking only persisted localStorage. Record the observed UI and persisted state separately.
+4. Run pnpm test and the full local and production Playwright suites. Record worker counts, actual exits and any retries. Publish the tested SHA to GitHub main and run pnpm run verify:release against the previous and current SHAs. Confirm the production alias serves the verified deployment.
+
+Delivery
+Report the exact commit and deployment, XP on both open tabs after each step, draft and focus behavior, stored sessions and the local and production test totals.
