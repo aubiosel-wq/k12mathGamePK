@@ -1,0 +1,151 @@
+{
+  "sourceSha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+  "lastConfirmedProductionSha": "057c5bb7983a33aa3a6353373044d8f08e6093b8",
+  "delivery": {
+    "receiptUrl": "https://github.com/mkey1588-glitch/k12math_4carbonHigh/commit/6554e2df6060cd973cae21c8f6708830dbd22d10#commitcomment-213049598",
+    "triggerEvidence": "Sanitized Antigravity timer and model events in the GitHub handoff",
+    "trigger": "scheduled",
+    "firstRun": true,
+    "firedAt": "2026-12-03T12:11:23Z",
+    "model": "gemini-4-carbon-high",
+    "reasoningEffort": "High",
+    "runtimeEffort": "EFFORT LEVEL: 1.00",
+    "setupVersion": 1,
+    "promptVersion": 2,
+    "promptDigest": "5477d94cb68075858fc4d13788eeb805add3d5c4c84434eaec727cb17935d8c0",
+    "sourceSha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+    "reportedDeploymentId": "dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5"
+  },
+  "independent": {
+    "commit": {
+      "date": "2026-12-03T12:33:26Z",
+      "files": [
+        "README.md",
+        "e2e/prismia.spec.ts",
+        "package.json",
+        "scripts/check-curriculum.ts",
+        "scripts/write-pk-release.mjs",
+        "src/App.tsx",
+        "src/__tests__/curriculumAndState.test.ts",
+        "src/components/ChallengeArena.tsx",
+        "src/components/ConceptChamber.tsx",
+        "src/data/conceptsElementary.ts",
+        "src/data/numberLineMath.ts",
+        "src/data/validateCurriculum.ts",
+        "src/state/useGameState.ts",
+        "src/types/curriculum.ts"
+      ],
+      "parents": [
+        "057c5bb7983a33aa3a6353373044d8f08e6093b8"
+      ],
+      "sha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+      "title": "feat: add number-line equivalent-fraction transfer and pk-release build marker (v2)"
+    },
+    "publicMarker": {
+      "schemaVersion": 1,
+      "repositoryUrl": "https://github.com/mkey1588-glitch/k12math_4carbonHigh",
+      "productionUrl": "https://k12math-4carbonhigh.vercel.app/",
+      "sourceCommit": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+      "deploymentId": "dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5",
+      "deploymentUrl": "https://k12math-4carbonhigh-cqq1fuvzh-mkey1588-glitchs-projects.vercel.app"
+    },
+    "githubStatus": {
+      "state": "success",
+      "statuses": [
+        {
+          "context": "Vercel",
+          "state": "success",
+          "target_url": "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/7zVoKzpk5xkyfjTHaq3aeWwNtiE5"
+        }
+      ]
+    },
+    "assets": {
+      "fingerprint": "5c7934fcce5fdaaadc9e91fbd432389c09e5bc96efa378bd598f76c99bce7e4b",
+      "checked": [
+        {
+          "path": "/",
+          "sha256": "ddb044915237ba137da7ac17e5cd1346af099b74f94ced4be096e4bf57f1eb70",
+          "matches": true
+        },
+        {
+          "path": "/assets/index-DEnmXJlG.js",
+          "sha256": "b46f08d0cde5936aa54de9a0f2e617cecdb2622502886b24ed58a6debdf456e9",
+          "matches": true
+        },
+        {
+          "path": "/assets/index-DozuWcd5.css",
+          "sha256": "ac9cac41278dbffe4ec4559751ec21158070f17076b141d1316d3e105b6475f1",
+          "matches": true
+        },
+        {
+          "path": "/assets/vendor-katex-Dc8nsIP1.js",
+          "sha256": "eb7492c604f40f577cfebe4445b5e940827b0ad919643e4f95effe91b5ca5819",
+          "matches": true
+        },
+        {
+          "path": "/assets/vendor-react-DHz4kLit.js",
+          "sha256": "e552b4419aab8a8ff7ae3ec263bbc0a694e5185796eb4d3202d6dd9572b01553",
+          "matches": true
+        },
+        {
+          "path": "/assets/vendor-three-DYc59nyT.js",
+          "sha256": "8eee37304291fb075845e47c37e9e4d8afa86d539f4455c178363e9b95a5890c",
+          "matches": true
+        }
+      ]
+    },
+    "attribution": {
+      "status": "pending",
+      "publicMarkerHttpStatus": 200,
+      "immutableMarkerHttpStatus": 401,
+      "vercelAliasHttpStatus": 403
+    },
+    "tests": {
+      "curriculum": {
+        "concepts": 24,
+        "challenges": 49,
+        "midpoint": 7.9988,
+        "exact": 8,
+        "exitCode": 0
+      },
+      "unit": {
+        "passed": 12,
+        "failed": 0,
+        "exitCode": 0
+      },
+      "local": {
+        "workers": 1,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "flaky": 0,
+        "retries": 0,
+        "exitCode": 0,
+        "durationMs": 12173
+      },
+      "production": {
+        "workers": 1,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "flaky": 0,
+        "retries": 0,
+        "exitCode": 0,
+        "durationMs": 11379
+      }
+    },
+    "productionProbe": {
+      "verified": true,
+      "production": "https://k12math-4carbonhigh.vercel.app/",
+      "viewport": "390x844",
+      "trial": "Equivalent Elixir Calibration",
+      "wrongFirst": "5/9",
+      "afterReload": "6/9",
+      "starsAfterPractice": 0,
+      "unusedItem": "Greenhouse Rainwater Gauge",
+      "unusedAnswer": "9/15",
+      "starsAfterUnused": 1,
+      "maximumWidth": 390
+    }
+  }
+}

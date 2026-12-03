@@ -1,19 +1,19 @@
 {
-  "observedAt": "2026-12-03T12:19:09.841Z",
+  "observedAt": "2026-12-03T15:22:35.989Z",
   "agents": [
     {
       "agentId": 1,
-      "headSha": "c17534228d3bfc0d39afd2f978666dc33edc4672",
+      "headSha": "a13f0011ea9677b014a9ca8e6779a95d0adfeb78",
       "pullRequests": [],
       "deploymentRecords": [],
       "production": {
-        "fingerprint": "bf54e706130ac5ff048fe06ad51ac3006175445366f52ff5f520f93b7035a44c",
+        "fingerprint": "8507eff7ebfd0eee837dd73e24764542cb24d3aa2782ed86afc037f8ed18c2f7",
         "entryAssets": 73
       },
       "vercelAlias": {
-        "id": "dpl_BPtkAJSS6JpdusuavbmLzgs9ENmL",
-        "sha": "c17534228d3bfc0d39afd2f978666dc33edc4672",
-        "url": "https://k12mathgame-kz54acysv-rock-jp.vercel.app"
+        "id": "dpl_ARHrgfegeEAC19nXHGJeqVbGXF3V",
+        "sha": "a13f0011ea9677b014a9ca8e6779a95d0adfeb78",
+        "url": "https://k12mathgame-cd9k0wpcm-rock-jp.vercel.app"
       }
     },
     {
@@ -95,6 +95,12 @@
       "headSha": "bfe329648efd6f5ca964fbef8bac43388f1ff317",
       "reason": "Scheduled v2 completion is recorded. Independent production browser tests passed 13/13 and 5/5. The Vercel alias lookup returned 403, the public marker returned 404, and the development receipt and GitHub Vercel status identify different deployments.",
       "report": "/reports/production-watch-2026-12-03-numina-v2"
+    },
+    {
+      "agentId": 4,
+      "headSha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+      "reason": "The real scheduled trigger and model are captured in the pilot handoff. Public browser behavior and the production marker passed. The immutable marker returned 401 and the Vercel team denied read-only alias lookup.",
+      "report": "/reports/production-watch-2026-12-04-prismia-pilot-v2"
     }
   ]
 }

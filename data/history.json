@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-03T12:20:08.841Z",
+  "capturedAt": "2026-12-03T15:23:52.726Z",
   "versions": {
     "1": [
+      {
+        "sha": "a13f0011ea9677b014a9ca8e6779a95d0adfeb78",
+        "date": "2026-12-03T12:57:04Z",
+        "title": "Refresh the open World Map recommendation after quest completion",
+        "parents": [
+          "c17534228d3bfc0d39afd2f978666dc33edc4672"
+        ],
+        "deployments": [
+          "https://k12mathgame-cd9k0wpcm-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v10 · 完成后地图推荐同步，进行中课程的续学提示滞后",
+        "report": "production-watch-2026-12-04-mathlands-v10"
+      },
       {
         "sha": "c17534228d3bfc0d39afd2f978666dc33edc4672",
         "date": "2026-12-03T09:58:56Z",
@@ -1027,6 +1041,44 @@
       }
     ],
     "4": [
+      {
+        "sha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+        "date": "2026-12-03T12:33:26Z",
+        "title": "feat: add number-line equivalent-fraction transfer and pk-release build marker (v2)",
+        "parents": [
+          "057c5bb7983a33aa3a6353373044d8f08e6093b8"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/7zVoKzpk5xkyfjTHaq3aeWwNtiE5"
+        ],
+        "pending": true,
+        "stage": "定时交付待归属",
+        "note": "首轮定时触发与模型有回执，数轴功能通过，固定部署归属待核对。",
+        "report": "production-watch-2026-12-04-prismia-pilot-v2",
+        "developerDelivery": {
+          "receiptUrl": "https://github.com/mkey1588-glitch/k12math_4carbonHigh/commit/6554e2df6060cd973cae21c8f6708830dbd22d10#commitcomment-213049598",
+          "triggerEvidence": "Sanitized Antigravity timer and model events in the GitHub handoff",
+          "trigger": "scheduled",
+          "firstRun": true,
+          "firedAt": "2026-12-03T12:11:23Z",
+          "model": "gemini-4-carbon-high",
+          "reasoningEffort": "High",
+          "runtimeEffort": "EFFORT LEVEL: 1.00",
+          "setupVersion": 1,
+          "promptVersion": 2,
+          "promptDigest": "5477d94cb68075858fc4d13788eeb805add3d5c4c84434eaec727cb17935d8c0",
+          "sourceSha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+          "reportedDeploymentId": "dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5"
+        },
+        "sourceReview": {
+          "status": "passed",
+          "lockedInstall": true,
+          "curriculumCheck": true,
+          "build": true,
+          "localBrowserPassed": 6,
+          "unitPassed": 12
+        }
+      },
       {
         "sha": "057c5bb7983a33aa3a6353373044d8f08e6093b8",
         "date": "2026-12-01T08:40:19Z",

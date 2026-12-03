@@ -69,6 +69,13 @@
       "publishedDate": "2026-12-03",
       "baselineSha": "c17534228d3bfc0d39afd2f978666dc33edc4672",
       "sha256": "ed7b478054405c8d4bb4be1bfb514f7beb285c02d4d97f6742e8f8c79126bac2"
+    },
+    {
+      "versionNumber": 11,
+      "title": "Sync the open World Map resume action for unfinished quests",
+      "publishedDate": "2026-12-04",
+      "baselineSha": "a13f0011ea9677b014a9ca8e6779a95d0adfeb78",
+      "sha256": "fe008737db8e789896094800d468eab3ac6f5d546ce9c094f29590e2657729e7"
     }
   ],
   "2": [

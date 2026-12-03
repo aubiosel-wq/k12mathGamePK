@@ -1,0 +1,30 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+a13f0011ea9677b014a9ca8e6779a95d0adfeb78
+
+Goal
+Keep the World Map recommendation and Resume quest action current when another tab opens and makes progress in an unfinished quest in the same browser profile.
+
+Reproduction
+1. At 390 x 844 in a fresh profile, open /#map with the default grade selection. The card recommends Counting the Meadow with Begin quest.
+2. In a second tab, use /#journal to find and open Instant Speed at the Summit. Enter Explore and Start challenge. Answer 18 m/s in guided practice, select Start transfer, and stop at Transfer problem 1. The stored last quest is g12-derivative and XP is 0.
+3. Return to the open map. It still shows Counting the Meadow and Begin quest. A fresh map in the same browser profile instead shows Instant Speed at the Summit with Resume quest and highlights Infinity Reach. When the other tab subsequently completes Summit with 9 m/s, v10 updates the already open resume map and awards 50 XP.
+
+Implementation scope
+Use the existing storage and lifecycle synchronization to derive the displayed recommendation from the current persisted last quest and applicable resume state, together with the observer's selected grade. Update the recommendation and action when the relevant saved session becomes resumable, using the same selection rules as a fresh map. Preserve the active lesson's draft and session, the existing v10 completion path, and the map's focus, drawer, zoom, pan and scroll. Keep session-only behavior when storage is unavailable. Limit shared reads to the navigation display and retain the current write behavior for lesson actions.
+
+Acceptance criteria
+1. Reproduce the Summit case with a real same-profile update while XP stays at 0. The original map updates to Instant Speed at the Summit with Resume quest and highlights Infinity Reach without reload, refiltering or navigation. Leave focus on the card action and verify Enter opens the saved Transfer problem 1. Exercise both keyboard and touch at 390 x 844.
+2. Start the current recommended quest in another tab without completing it. Verify the same card label goes from Begin quest to Resume quest while its title, action target and active realm stay consistent. Verify an unfinished quest outside the selected grade leaves the current recommendation intact. Check that a stale or repeated update preserves persisted sessions, XP and navigation focus.
+3. Finish a resumed quest and verify the v10 completion update, the new destination and one 50 XP award. Keep v10's cross-realm, saved state, map camera and replay cases, v9's Journal and realm lists, and v8's two-lesson focus, drafts, legacy saves, Fraction Isles and Starlight Relay passing.
+4. Run pnpm test and the full local and production Playwright suites, recording worker counts, exits and retries. Publish the tested SHA to GitHub main. Run pnpm run verify:release against the reviewed baseline and delivered SHA and verify that the alias serves the intended READY deployment.
+
+Delivery
+Report the full source SHA, deployment ID and links, test counts, and the open map's title, action, target, realm, focus and XP before progress, after resume and after completion.
