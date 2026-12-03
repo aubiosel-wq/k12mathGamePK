@@ -1,0 +1,30 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+0be64f8588775f16b4a8d9b64c22e86873f32213
+
+Goal
+Keep an already open Quest Journal up to date when another tab of the same browser profile completes a quest. Synchronize the visible completion badge, filtered membership and result count. Apply the same behavior where the realm quest list uses the shared quest controls.
+
+Reproduction
+1. Use a fresh browser profile at 390 x 844. In tab A open /#journal, search for "Reservoir" and select Completed. The list shows "0 quests". Keep focus in Search quests.
+2. In tab B open /#lesson/g12-integral. Activate Explore and Start challenge. Submit -1 in guided practice, activate Start transfer, and submit 0 in the first transfer. Verify "Independently demonstrated" and 50 XP.
+3. Tab A's header updates to 50 XP and its filter and search stay active. The Completed list still shows "0 quests". Append a trailing space to the search term to reapply the same query. The list now shows "1 quest" and The Reservoir Accumulator is marked Completed. With All quests selected, an already open, filtered Journal likewise retains "50 XP" as the quest row state until the query is reapplied.
+
+Implementation scope
+Use the existing same-profile storage and page lifecycle synchronization for saved completions. Refresh the affected list, count and status on a shared completion change. Keep the current search text, grade, realm, status filter and Show more state. Leave the search and filter controls mounted and retain focus on surviving controls or quest rows. If the focused row disappears under a filter, move focus to a logical nearby control or the results status. Keep the view's scroll position stable where content still permits it. Keep the active lesson, its pending answer and exact saved stage stable when another tab earns progress. Use the existing completion and reward records as the source of truth. Preserve existing session-only behavior when storage is unavailable.
+
+Acceptance criteria
+1. Reproduce the live update with a real two-tab storage event at 390 x 844. With "Reservoir" and Completed active, verify tab A changes from "0 quests" to "1 quest" without a reload, refilter, navigation or typing. The result has the visible Completed state and a usable accessible name. Search value, selected filter and focus remain intact. Repeat with All quests and confirm the existing row state updates from "50 XP" to "Completed" and the matching count stays at 1. Exercise keyboard navigation and mobile touch.
+2. Verify the shared list on /#realm/6/lessons with an active search or grade filter. In the In progress view, complete a quest that was already displayed as in progress in the observer tab, and confirm it leaves the filtered results and the count updates. Verify that returning to an already open tab displays the current result. Confirm a completion outside the active filter leaves the matching rows and count consistent, and that Show more and any current navigation state are preserved.
+3. Keep v8's two completion orders, XP totals of 0/0, 50/50 and 100/100, one reward per quest, input/focus/panel preservation, cold-reopen behavior, Achievements and storage-unavailable checks passing. Keep the guided, transfer and independent-evidence behavior for Reservoir and Summit, legacy saves, Fraction Isles and Starlight Relay passing. Capture live UI assertions alongside the relevant saved state in the regression tests.
+4. Run pnpm test and the full local and production Playwright suites. Record workers, actual exits and retries. Publish the tested commit to GitHub main and run pnpm run verify:release against 0be64f8588775f16b4a8d9b64c22e86873f32213 and the new full SHA. Verify the public production alias points to the tested deployment.
+
+Delivery
+Provide the full release SHA, production and deployment URLs, test counts and exits, and a short reproduction record for the Journal and the realm quest list. Include the result count, row status and focus before and after an update from another tab.

@@ -55,6 +55,13 @@
       "publishedDate": "2026-12-03",
       "baselineSha": "d346b1e689cbf36698d347f4c6837e29255b7e2e",
       "sha256": "de72b7d6a345c87ef75e484ec05172913cdc5da848dc4c278fcdf8ec4acfedcf"
+    },
+    {
+      "versionNumber": 9,
+      "title": "Synchronize quest completion in open lists",
+      "publishedDate": "2026-12-03",
+      "baselineSha": "0be64f8588775f16b4a8d9b64c22e86873f32213",
+      "sha256": "3d2f69b21ebdbfc8bfa3f961dbcb807be2167ba570480e8c705916263fb50c9d"
     }
   ],
   "2": [

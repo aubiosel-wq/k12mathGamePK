@@ -1,6 +1,7 @@
 [
   { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
   { "id": "agent-automation-setup-v1", "title": "七个 Agent 的英文定时任务配置 · v1", "category": "定时任务", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份独立的定时任务配置，含固定订阅、版本校验、复测与发布规则。" },
+  {"id":"production-watch-2026-12-03-mathlands-v8","title":"Mathlands 双标签页进度显示 v8 生产复验","category":"生产复验","type":"production-review","date":"2026-12-03","summary":"双页 XP 实时更新通过，复现任务日志完成列表滞后。附英文 v9。"},
   {"id":"production-watch-2026-12-03-mathlands-v7","title":"Mathlands 跨标签页续学 v7 生产复验","category":"生产复验","type":"production-review","date":"2026-12-03","summary":"复验 d346b1e 的双课续学与奖励，发现已打开标签页的 XP 显示滞后。附英文 v8。"},
   {"id":"production-watch-2026-12-03-mathlands-v6","title":"Mathlands 题库复练与独立迁移 v6 生产复验","category":"生产复验","type":"production-review","date":"2026-12-03","summary":"复验 a7db926 的题库复练和独立证据，复现双标签页的课程会话覆盖问题。附英文 v7。"},
   {"id":"production-watch-2026-12-03-mathlands-v5","title":"Mathlands 流量预设与独立迁移 v5 生产复验","category":"生产复验","type":"production-review","date":"2026-12-03","summary":"复验 99c3719 的三种累计变化场景，复现提示后重复题误计独立证据。附英文 v6。"},

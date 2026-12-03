@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-03T03:10:32.099Z",
+  "capturedAt": "2026-12-03T06:15:23.110Z",
   "versions": {
     "1": [
+      {
+        "sha": "0be64f8588775f16b4a8d9b64c22e86873f32213",
+        "date": "2026-12-03T03:50:40Z",
+        "title": "Keep shared progress current across open tabs",
+        "parents": [
+          "d346b1e689cbf36698d347f4c6837e29255b7e2e"
+        ],
+        "deployments": [
+          "https://k12mathgame-ezizpeydw-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v8 · 双页 XP 同步通过，任务日志完成状态仍滞后",
+        "report": "production-watch-2026-12-03-mathlands-v8"
+      },
       {
         "sha": "d346b1e689cbf36698d347f4c6837e29255b7e2e",
         "date": "2026-12-03T02:47:05Z",
