@@ -83,6 +83,13 @@
       "publishedDate": "2026-12-04",
       "baselineSha": "8d89cc43c4f428045942b01aa742029f78b742f1",
       "sha256": "b73ec0e53c1532ae86d2fde15dfdb85272079d766d59438fdc1b07366d71577f"
+    },
+    {
+      "versionNumber": 13,
+      "title": "Make the expedition reward line interactive",
+      "publishedDate": "2026-12-04",
+      "baselineSha": "841d8cac1e0c08f403f96277466f8b89ed39ced3",
+      "sha256": "32e42802ede63a73e556d4c27c08e4563bbbafe6f14725efd9ed197f971f628e"
     }
   ],
   "2": [

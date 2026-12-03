@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-03T18:20:57.773Z",
+  "capturedAt": "2026-12-03T21:22:41.600Z",
   "versions": {
     "1": [
+      {
+        "sha": "841d8cac1e0c08f403f96277466f8b89ed39ced3",
+        "date": "2026-12-03T19:02:10Z",
+        "title": "Name the recommended quest action and announce shared changes",
+        "parents": [
+          "8d89cc43c4f428045942b01aa742029f78b742f1"
+        ],
+        "deployments": [
+          "https://k12mathgame-k4cw27it3-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v12 · 地图续学按钮和变更提示通过，转入优化课目标线实验",
+        "report": "production-watch-2026-12-04-mathlands-v12"
+      },
       {
         "sha": "8d89cc43c4f428045942b01aa742029f78b742f1",
         "date": "2026-12-03T15:59:14Z",

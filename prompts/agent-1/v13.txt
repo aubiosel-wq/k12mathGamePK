@@ -1,0 +1,28 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+841d8cac1e0c08f403f96277466f8b89ed39ced3
+
+Goal
+Make the objective-line experiment described in Grade 12 Stock the Expedition available in the lesson's Explore panel. Connect the packing story, a movable objective line, and the distinction between an optimal point and an optimal edge.
+
+Reproduction
+Open /#lesson/g12-optimize at 390 x 844. In Learn, select Picture it. The text asks the learner to slide the 3x + 2y reward line outward until it last touches the feasible region. Explore currently shows four vertex controls and Play steps. Selecting (2, 4) correctly reports Reward 14. The objective value and its line have no interactive control.
+
+Implementation scope
+Extend this quest's existing Model lab. Keep vertex selection and expose a labelled keyboard- and touch-operable objective value control, the corresponding line, its equation and a readable description of whether it intersects or touches the feasible region. Show the kit and weight limits in context and connect the existing Picture it and Math rule text to the investigation. Offer the tied-vertex example already used by the lesson as a clearly named second scenario with its own visible limits. Distinguish the continuous feasible set from whole-number kit plans. Keep the existing challenges, feedback, progress and 50 XP behavior.
+
+Acceptance criteria
+1. In the packing scenario, use x + y <= 6 and 2x + y <= 8 with x and y nonnegative, and objective 3x + 2y. The four vertices remain (0, 0), (0, 6), (2, 4) and (4, 0), with rewards 0, 12, 14 and 12. Move the line to reward 12, 14 and 15. Verify intersection at 12, last contact at (2, 4) at 14, and no feasible intersection at 15. The displayed equation, visual line and textual feedback agree.
+2. In the tied scenario, use 2x + 3y <= 12 and 2x + y <= 8 with x and y nonnegative, and objective 2x + 3y. The four vertices are (0, 0), (0, 4), (3, 2) and (4, 0), with rewards 0, 12, 12 and 8. At 12, highlight the optimal edge from (0, 4) to (3, 2). Explain that its midpoint (1.5, 3) can attain the continuous optimum and the endpoint plans are the two whole-number optima. Verify that changing scenarios also changes the displayed limits, objective and explanations.
+3. At 390 x 844, use the keyboard and touch to move the line, select a vertex and proceed to the existing Challenge. Verify visible focus, usable control names and text alternatives for the graph, readable feedback and no horizontal overflow. Preserve normal reload and completion behavior, older saves and the single 50 XP rule. Keep v12's map names and status, the existing quest-list synchronization, Fraction Isles and Starlight Relay passing.
+4. Run pnpm test and the full local and production Playwright suites with recorded test counts, workers, retries and exits. Publish the tested SHA to GitHub main and run pnpm run verify:release against the reviewed baseline and delivered SHA. Verify that the public alias serves the intended READY deployment.
+
+Delivery
+Provide the full source SHA, Vercel deployment ID and links, test counts, and the observed reward line, contact point or edge, and textual feedback for both documented scenarios.
