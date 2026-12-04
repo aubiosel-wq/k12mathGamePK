@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+3ec02b790c3ccd640cf6d8c5820f0f2ef3a28339
+
+Goal
+Extend Grade 12 Stock the Expedition with a case in which the best continuous reward is strictly greater than the best feasible whole-kit reward. Let learners use the same graph and objective line to discover both answers and explain why rounding the continuous maximum can fail.
+
+Reproduction
+At 390 x 844, open /#lesson/g12-optimize and select Learn, then Math rule. The text explains that integer counts can require a separate search. In Explore, set Packing limits to objective value 14. The unique continuous optimum (2, 4) is also a whole-kit plan. Set Tied vertices to 12. Its continuous optimal edge contains the whole-kit optima (0, 4) and (3, 2). Both scenarios illustrate different geometry, and both have equal continuous and whole-kit maximum rewards. The existing objective slider uses whole-number steps.
+
+Implementation scope
+Add a clearly named third scenario to this quest's existing experiment. Use x and y for numbers of water and food kits, x + y <= 5, 4x + 2y <= 15, x and y nonnegative, and reward 3x + 2y. Explain what both resource limits mean. Use the existing graph, line control, and textual readouts to distinguish the continuous region and feasible whole-kit plans. Show the continuous maximum and the best feasible whole-kit plan separately, with enough reasoning for a learner to verify each result. Link the Math rule to this new case and provide a short check in Explore with explanatory feedback. Keep the existing two Challenge questions, their order, and the single 50 XP completion rule.
+
+Acceptance criteria
+1. Show the new limits and objective in the scenario's story, graph, and text. The continuous feasible vertices are (0, 0), (0, 5), (2.5, 2.5), and (3.75, 0). At objective value 12.5 the line has last contact at (2.5, 2.5), which needs fractional kit counts. Explain why the bound is 12.5, for example by adding x + y <= 5 and half of 4x + 2y <= 15 and checking where equality holds.
+2. At 12, the feasible line segment runs from (2, 3) to (3, 1.5) and contains the unique optimal whole-kit plan (2, 3) with reward 12. At 13 there is no feasible intersection. Let learners verify the whole-kit result with a readable enumeration: for x = 0, 1, 2, 3, the largest feasible y is 5, 4, 3, 1, giving rewards 10, 11, 12, 11. Show why x cannot be 4. State the exact 0.5-point gap. The Explore check should explain that (3, 3) breaks both limits and that (2, 2) is feasible but earns just 10.
+3. At 390 x 844, test the new scenario and values 12, 12.5, and 13 using keyboard and touch. Ensure a visible focus indicator, a labelled control that reaches 12.5, an accessible decimal value, and text that identifies the feasible segment, continuous contact, and best whole-kit plan without relying on color. Verify that switching cases updates the limits, maths, graph and feedback without leaving stale results. Keep the two original scenarios' constraints, contact geometry and integer-value controls working, including Packing limits at 12, 14, and 15 and Tied vertices at 12.
+4. Demonstrate that a save with the second Challenge question in progress resumes it after the update. A fresh completion awards 50 XP once. Replaying and using the Explore check preserve existing completion and XP. Keep Fraction Isles, Starlight Relay, and the map and Journal synchronization regression tests passing.
+5. Run pnpm test and the full local and production Playwright suites. Report counts, workers, retries, and exit status. Run pnpm run verify:release against the reviewed baseline and delivered SHA and verify the public production alias points to the READY deployment built from that SHA.
+
+Delivery
+Provide the full GitHub SHA, Vercel deployment ID and URLs, test results, and reproduction observations for both optima. Record the real trigger, this prompt version, its digest, the reviewed baseline, and the delivered SHA in the existing run log.
