@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+7ebab00ab78e4e2376bfc44a0f2da073dbf8b760
+
+Goal
+Extend the Grade 12 Calibrate the Observatory model so learners can distinguish central coverage, the two tails together, and each single tail. Connect the selected region to raw instrument thresholds.
+
+Reproduction
+At 390 x 844, open /#lesson/g12-normal, then Explore. Choose 2 standard deviations. The graph shades the center from z = -2 to +2 and reports about 95% inside. Instrument A shows [40, 60] and Instrument B shows [72, 88]. The controls select readings and band width. There is no region control or readout for the share above 88, below 72, or outside both B thresholds.
+
+Implementation scope
+Keep the existing readings, band controls, shared z-axis and center view. Add a labelled way to inspect the center, both outside tails, the lower tail, and the upper tail. Update the shaded region and the numeric and textual readouts together. Use the lesson's approximate 68%, 95%, and 99.7% central coverages and explain the complement and symmetry. Add a short worked example that compares a high-only alert with an alert at either extreme. Keep the existing two Challenge questions in order and the quest's one-time 50 XP behavior.
+
+Acceptance criteria
+1. At bands 1, 2, and 3, the approximate central percentages remain 68%, 95%, and 99.7%. The matching outside totals are 32%, 5%, and 0.3%. Each single tail is approximately 16%, 2.5%, and 0.15%, respectively. Show how each outside total comes from 100% minus the center and how the symmetric model divides it in half. Each displayed percentage or calculation makes the approximation clear.
+2. The graph shades the region described by the selected control and the text. The lower tail starts below z = -k, the upper tail starts above z = +k, and the outside view shows both. Keep the stable signed scale and both reading markers when regions or bands change. If tails reach the edge of the displayed graph, make their continuation clear. Describe the selected region in text without relying on color.
+3. At band 2, the worked example uses Instrument B with mean 80 and SD 4. A high-only alert above 88 is approximately 2.5%. A low-only alert below 72 is also approximately 2.5%. An alert below 72 or above 88 is approximately 5%. Show the equivalent cutoffs of 40 and 60 for A. At bands 1 and 3, keep both instruments' published raw interval endpoints and show the corresponding thresholds for the selected region.
+4. At 390 x 844, use keyboard and touch to select a band, change to each region, and return to the center. Controls have clear accessible names and visible keyboard focus. Verify that graph, labels, thresholds, percentages, and reading markers stay synchronized without horizontal overflow. A save made at the second Challenge question resumes it. The lab preserves saved Challenge progress and gives no extra XP. Keep the single 50 XP completion, replay, the packing form, Fraction Isles, Starlight Relay, and map and Journal synchronization working.
+5. Run pnpm test and the full local and production Playwright suites. Record counts, workers, retries and exits. Run pnpm run verify:release against the reviewed baseline and delivered SHA. Confirm the public alias serves the READY deployment built from that SHA.
+
+Delivery
+Provide the full GitHub SHA, Vercel deployment ID and URLs, test results, and observed percentages and raw thresholds for all three bands. Record the actual trigger, pinned prompt version and digest, baseline SHA, and delivered SHA in the run log.

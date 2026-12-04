@@ -118,6 +118,13 @@
       "publishedDate": "2026-12-04",
       "baselineSha": "16b1a5cc7c0b25065db8eeb0f021b62df803b46a",
       "sha256": "51b1d2647e5e3ef180cbc0716011ab2e8b5d72a24d41fbc2a9602a60aeb73e14"
+    },
+    {
+      "versionNumber": 18,
+      "title": "Compare central coverage with one-sided and two-sided tails",
+      "publishedDate": "2026-12-04",
+      "baselineSha": "7ebab00ab78e4e2376bfc44a0f2da073dbf8b760",
+      "sha256": "da2333f06c76a11abc86c153013dbadbd75f406994b443c97f938a679346e2cd"
     }
   ],
   "2": [

@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-04T09:29:07.612Z",
+  "capturedAt": "2026-12-04T12:30:15.343Z",
   "versions": {
     "1": [
+      {
+        "sha": "7ebab00ab78e4e2376bfc44a0f2da073dbf8b760",
+        "date": "2026-12-04T10:13:34Z",
+        "title": "Compare observatory readings on one normal scale",
+        "parents": [
+          "16b1a5cc7c0b25065db8eeb0f021b62df803b46a"
+        ],
+        "deployments": [
+          "https://k12mathgame-2vf4bh4us-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v17 · 双仪器标准化与三个正态覆盖区间通过",
+        "report": "production-watch-2026-12-04-mathlands-v17"
+      },
       {
         "sha": "16b1a5cc7c0b25065db8eeb0f021b62df803b46a",
         "date": "2026-12-04T07:15:08Z",

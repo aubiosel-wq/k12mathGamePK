@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "16b1a5cc7c0b25065db8eeb0f021b62df803b46a",
+      "sha": "7ebab00ab78e4e2376bfc44a0f2da073dbf8b760",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "装载题反馈与错误定位",
+      "stage": "正态分布仪器对照",
       "status": "通过",
       "thisReview": true
     },
