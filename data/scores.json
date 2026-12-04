@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "66c605c83004c9980c0e9db0f104358276ec08a1",
+      "sha": "d3eff6625697349b6dc3c4016d415dde7ea52b37",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "正态分布尾部",
+      "stage": "正态模型与观测计数",
       "status": "通过",
       "thisReview": true
     },

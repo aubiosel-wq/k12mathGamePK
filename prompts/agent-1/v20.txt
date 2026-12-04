@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+d3eff6625697349b6dc3c4016d415dde7ea52b37
+
+Goal
+Make the label reshuffling described in Grade 11 The Expedition Trial visible and interactive. Let learners connect the assignment mechanism, the distribution of differences, and the inclusive tail count.
+
+Reproduction
+At 390 x 844, open /#lesson/g11-inference. Select Learn, then Picture it. The text asks learners to pool outcomes and reshuffle their treatment labels. In Explore, selecting 5, 50 or 300 extreme trials out of 1,000 correctly displays 0.005, 0.05 or 0.30. These are preselected tail counts. The lesson offers no group assignments or reshuffled differences to inspect.
+
+Implementation scope
+Add a small, exact randomization activity to this lesson's Explore panel. Use six distinct outcome scores, 1 through 6, from a story with two randomly assigned trail-sign groups, A and B, of three observations each. Under the sharp no-effect model, hold the scores fixed and reassign only the labels, with 20 equally likely assignments. Show the group means and signed difference A minus B as assignments are explored, and a labelled distribution or accessible frequency table. Provide two observed assignments and count reshuffles with an absolute difference at least as large as the observed absolute difference. Keep the original 1,000-trial estimates available as a simulation example and preserve the two current Challenge questions and their order.
+
+Acceptance criteria
+1. Choose each set of three scores for A once and place its complement in B. The activity enumerates 20 distinct assignments. Switching observed examples leaves this null distribution unchanged. The signed differences -3, -7/3, -5/3, -1, -1/3, +1/3, +1, +5/3, +7/3 and +3 have frequencies 1, 1, 2, 3, 3, 3, 3, 2, 1 and 1. Show that these add to 20. Let learners inspect at least one reshuffle and see the scores, groups, means and difference update together.
+2. For observed A = [4, 5, 6] and B = [1, 2, 3], the means are 5 and 2 and the difference is +3. The two-sided inclusive result is 2/20 = 0.10, with differences -3 and +3. For A = [1, 5, 6] and B = [2, 3, 4], the means are 4 and 3 and the difference is +1. The two-sided inclusive result is 14/20 = 0.70. At this threshold, show 6 assignments exactly at absolute difference 1 and 8 farther away. Distinguish the observed difference from whichever reshuffle is currently selected. Label proportions as conditional on the stated random-assignment and no-effect model.
+3. At 390 x 844, use keyboard and touch to change the observed assignment and inspect a reshuffle. Verify visible keyboard focus, usable control names, readable signs and fractional values, and a text alternative for the distribution and highlighted tail. Results stay synchronized without horizontal overflow. Keep the original simulation ratios 5/1,000, 50/1,000 and 300/1,000 correct and accessible.
+4. A save made on the second original Challenge question resumes there. Using Explore preserves saved Challenge progress and XP. A fresh completion earns 50 XP once and replay preserves the total. Retain the Grade 12 observatory recorded-data and normal-model comparison, the packing form, Fraction Isles, Starlight Relay, and map and Journal synchronization.
+5. Run pnpm test and the full local and production Playwright suites. Record counts, workers, retries and exits. Run pnpm run verify:release against the reviewed baseline and delivered SHA. Confirm the public production alias serves the READY deployment built from that SHA.
+
+Delivery
+Provide the full GitHub SHA, Vercel deployment ID and URLs, test counts, distribution frequencies, and the observed inclusive tail counts for both assignments. Record the actual trigger, pinned prompt version and digest, baseline SHA, and delivered SHA in the run log.

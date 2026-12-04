@@ -132,6 +132,13 @@
       "publishedDate": "2026-12-05",
       "baselineSha": "66c605c83004c9980c0e9db0f104358276ec08a1",
       "sha256": "c1cb72cb2292bc9e744690d9e0203ae465808d13e22b232bac26aae84f95e306"
+    },
+    {
+      "versionNumber": 20,
+      "title": "Explore exact label reshuffling and inclusive tails",
+      "publishedDate": "2026-12-05",
+      "baselineSha": "d3eff6625697349b6dc3c4016d415dde7ea52b37",
+      "sha256": "2112179ef8625afddf0dcc8b11b0ad5c079cadcd984ebc091581b96b34bb5b68"
     }
   ],
   "2": [

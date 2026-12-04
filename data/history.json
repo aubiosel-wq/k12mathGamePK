@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-04T15:28:52.246Z",
+  "capturedAt": "2026-12-04T18:34:09.122Z",
   "versions": {
     "1": [
+      {
+        "sha": "d3eff6625697349b6dc3c4016d415dde7ea52b37",
+        "date": "2026-12-04T16:20:08Z",
+        "title": "Compare recorded observatory readings with normal coverage",
+        "parents": [
+          "66c605c83004c9980c0e9db0f104358276ec08a1"
+        ],
+        "deployments": [
+          "https://k12mathgame-lsf0mxg8o-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v19 · 记录计数与模型对照、88 边界判定通过",
+        "report": "production-watch-2026-12-05-mathlands-v19"
+      },
       {
         "sha": "66c605c83004c9980c0e9db0f104358276ec08a1",
         "date": "2026-12-04T13:17:38Z",

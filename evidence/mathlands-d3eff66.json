@@ -1,0 +1,654 @@
+{
+  "checkedAt": "2026-12-04T18:38:00.710Z",
+  "previousSha": "66c605c83004c9980c0e9db0f104358276ec08a1",
+  "releaseSha": "d3eff6625697349b6dc3c4016d415dde7ea52b37",
+  "productionUrl": "https://k12mathgame.vercel.app/",
+  "status": "passed",
+  "assets": [
+    {
+      "file": "dist/index.html",
+      "url": "https://k12mathgame.vercel.app/",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "4e5331954053154dcbe9bf267c2924c145d37f4e",
+      "httpStatus": 200,
+      "responseUrl": "https://k12mathgame.vercel.app/",
+      "sha256": "4f1c7189becd5a406fdc01aaaa312a9459c76020118a9aa740c5e0d12e9f6d9d",
+      "actualBlob": "4e5331954053154dcbe9bf267c2924c145d37f4e"
+    },
+    {
+      "file": "dist/game.js",
+      "url": "https://k12mathgame.vercel.app/game.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "efcf24cc8555250d8a6f2e8f918d79037fc3295e",
+      "httpStatus": 200,
+      "responseUrl": "https://k12mathgame.vercel.app/game.js",
+      "sha256": "6321f62612d075c579e168a0c25df04080ccbc0c804ce5f91847920f41c43fe2",
+      "actualBlob": "efcf24cc8555250d8a6f2e8f918d79037fc3295e"
+    },
+    {
+      "file": "dist/starlight-relay.js",
+      "url": "https://k12mathgame.vercel.app/starlight-relay.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "6f30ce5ec19361638c644ddd4194860196642c86",
+      "httpStatus": 200,
+      "responseUrl": "https://k12mathgame.vercel.app/starlight-relay.js",
+      "sha256": "dcf418100ac50e87c1477f35fa2cc990e31cff39611f33406c38b9f1cb057b7f",
+      "actualBlob": "6f30ce5ec19361638c644ddd4194860196642c86"
+    },
+    {
+      "file": "dist/relay-atlas.js",
+      "url": "https://k12mathgame.vercel.app/relay-atlas.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "9172fa0173caaa911edfe3bb7e11d1505772c972",
+      "httpStatus": 200,
+      "responseUrl": "https://k12mathgame.vercel.app/relay-atlas.js",
+      "sha256": "11a13824e6ceaa2a0a6558999548673b2268bef50aa5d31314f2469263d67f11",
+      "actualBlob": "9172fa0173caaa911edfe3bb7e11d1505772c972"
+    },
+    {
+      "file": "dist/relay-encounters.js",
+      "url": "https://k12mathgame.vercel.app/relay-encounters.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "394ba03f4a2de0b6d2dfc0192db0403a2cc9369c",
+      "httpStatus": 200,
+      "responseUrl": "https://k12mathgame.vercel.app/relay-encounters.js",
+      "sha256": "9b8e686285d0441d02269a55d57f655bc4c4bff850ce0029643b27d0d9cfe224",
+      "actualBlob": "394ba03f4a2de0b6d2dfc0192db0403a2cc9369c"
+    },
+    {
+      "file": "dist/fraction-rail.js",
+      "url": "https://k12mathgame.vercel.app/fraction-rail.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "3ec25e3329d3517402742397a4514f7ebcb1ccf9",
+      "httpStatus": 200,
+      "responseUrl": "https://k12mathgame.vercel.app/fraction-rail.js",
+      "sha256": "7dd6e897895fffb852a5b57513d6e110cae414ea4f11821bd7a8264c00e24162",
+      "actualBlob": "3ec25e3329d3517402742397a4514f7ebcb1ccf9"
+    },
+    {
+      "file": "dist/isles-workshop.js",
+      "url": "https://k12mathgame.vercel.app/isles-workshop.js",
+      "critical": true,
+      "changed": false,
+      "status": "passed",
+      "expectedBlob": "6d454b5350951ea381d92ab363bbff69f158d07b",
+      "httpStatus": 200,
+      "responseUrl": "https://k12mathgame.vercel.app/isles-workshop.js",
+      "sha256": "fe430f7bab274fcd38166e151ce7ca2904ccd5e6671c5caf5ede4625daa5a664",
+      "actualBlob": "6d454b5350951ea381d92ab363bbff69f158d07b"
+    },
+    {
+      "file": "dist/models.js",
+      "url": "https://k12mathgame.vercel.app/models.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "dd12244d11dcfc301ca2213d51d1ca72ed6f699e",
+      "httpStatus": 200,
+      "responseUrl": "https://k12mathgame.vercel.app/models.js",
+      "sha256": "26fb8d71832d8df0214fd6d196b46ff72247f293283caf2a3238a2b960e355b7",
+      "actualBlob": "dd12244d11dcfc301ca2213d51d1ca72ed6f699e"
+    },
+    {
+      "file": "dist/secondary.js",
+      "url": "https://k12mathgame.vercel.app/secondary.js",
+      "critical": false,
+      "changed": true,
+      "status": "passed",
+      "expectedBlob": "05938ab0fbe7a384964f1aed893a87f77b149d14",
+      "httpStatus": 200,
+      "responseUrl": "https://k12mathgame.vercel.app/secondary.js",
+      "sha256": "60e78832b73b1fbbb7f41d5824cc78fc675434b0c5bab4cdeae158a2955169d3",
+      "actualBlob": "05938ab0fbe7a384964f1aed893a87f77b149d14"
+    }
+  ],
+  "smoke": {
+    "status": "passed",
+    "exitCode": 0,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "durationMs": 35286.386
+  },
+  "githubMainSha": "d3eff6625697349b6dc3c4016d415dde7ea52b37",
+  "deploymentId": "dpl_Hcp9EYLi3ZgbwTegFwyXTwgwhWpC",
+  "deploymentUrl": "https://k12mathgame-lsf0mxg8o-rock-jp.vercel.app",
+  "deploymentSourceSha": "d3eff6625697349b6dc3c4016d415dde7ea52b37",
+  "deploymentTarget": "production",
+  "deploymentReadyState": "READY",
+  "deploymentAliases": [
+    "k12mathgame.vercel.app",
+    "k12mathgame-rock-jp.vercel.app"
+  ],
+  "entryAssetFingerprint": "fe8b71b062cd9e6c80d31e3a03b554e6fd9a8797233cda2f67bccc30b07d93f0",
+  "entryAssetChecks": [
+    {
+      "path": "/",
+      "sha256": "4f1c7189becd5a406fdc01aaaa312a9459c76020118a9aa740c5e0d12e9f6d9d",
+      "matches": true
+    },
+    {
+      "path": "/beacon-sequences.css",
+      "sha256": "83833a9f360ef53e163b517f09394981ad1c27bc69e36fdb1507cdcb102b57be",
+      "matches": true
+    },
+    {
+      "path": "/beacon-sequences.js",
+      "sha256": "36999cb87e56c893c651933497181703dd891a83da0d5c5a03ee939beaec0ae6",
+      "matches": true
+    },
+    {
+      "path": "/calculus-lesson.css",
+      "sha256": "2e5f79341d21b0bd1cdab750b08dec2eb07d9ae20a80ea361af60ef532c947ff",
+      "matches": true
+    },
+    {
+      "path": "/calculus-lesson.js",
+      "sha256": "a91db814aeb86a229b1ab817a7e98bb9433753cfe9475844771db045ea61868c",
+      "matches": true
+    },
+    {
+      "path": "/doubling-vault.css",
+      "sha256": "d029ee3d14161341478f060809bd5eb42b71839dc07c4d28c0bafdf619e47387",
+      "matches": true
+    },
+    {
+      "path": "/doubling-vault.js",
+      "sha256": "ffb5fed398c2cd702dd071c3f5167465e17ed3eee661fc202f3bd92fcff390ec",
+      "matches": true
+    },
+    {
+      "path": "/fraction-arithmetic.css",
+      "sha256": "77048dc43203c46007f782592a9621752ce6fc1f154f5a789002de25b46ce62c",
+      "matches": true
+    },
+    {
+      "path": "/fraction-arithmetic.js",
+      "sha256": "c11dd74832df6a2525abeaee061a070f6e0df6ad29d6d74137fc7dd42d0e9aa0",
+      "matches": true
+    },
+    {
+      "path": "/fraction-evidence.js",
+      "sha256": "1bbb4a8ae425a2d2f39bdf983aa3b2f3559a84995f7e5922de717c9e758b75bb",
+      "matches": true
+    },
+    {
+      "path": "/fraction-plots.css",
+      "sha256": "f6c0a6c1ddab79055ab9ff49ffb97109ccd8d523d6affc270da9dfa499756690",
+      "matches": true
+    },
+    {
+      "path": "/fraction-plots.js",
+      "sha256": "11776c8b6bb7ea2ffd9ccef0f534d0bce21db6b266d7378f6054f1c997699d71",
+      "matches": true
+    },
+    {
+      "path": "/fraction-rail.css",
+      "sha256": "6a82eb9b3ea767b7656f2c9d4dbbe997767f5eb716741f966234512ca7e1aba7",
+      "matches": true
+    },
+    {
+      "path": "/fraction-rail.js",
+      "sha256": "7dd6e897895fffb852a5b57513d6e110cae414ea4f11821bd7a8264c00e24162",
+      "matches": true
+    },
+    {
+      "path": "/fraction-scaling.css",
+      "sha256": "25f48b0aea65190515156c5e4672caf1218109de00f2fff3d2036bcac3bd41d5",
+      "matches": true
+    },
+    {
+      "path": "/fraction-scaling.js",
+      "sha256": "b8b616fef621b9bff9848662ea4e4d7c3f9456f897591d493c32b464b9bced9a",
+      "matches": true
+    },
+    {
+      "path": "/game.js",
+      "sha256": "6321f62612d075c579e168a0c25df04080ccbc0c804ce5f91847920f41c43fe2",
+      "matches": true
+    },
+    {
+      "path": "/geometria-art.js",
+      "sha256": "2c3a9335117591ed75f8d7f2098d4c34e64cc2b215be149a40afca37a7a29ca6",
+      "matches": true
+    },
+    {
+      "path": "/geometria-solids.js",
+      "sha256": "c749ee3ddf78c63b2586f1cf1e9aee4e8396bdd0f7b44c647292d9a4259dea6f",
+      "matches": true
+    },
+    {
+      "path": "/geometria-workshop.css",
+      "sha256": "ede2e8d77a8fce7d16923795914dcbba0ccfa12d49306358088a0300f42f9b6f",
+      "matches": true
+    },
+    {
+      "path": "/geometria-workshop.js",
+      "sha256": "01b9afc19538475a6cb781b1cd9a9e2182a8beb0ce4bcae22d2777ad9a3d6cf7",
+      "matches": true
+    },
+    {
+      "path": "/geometria.css",
+      "sha256": "7808579956b1d94277889e3abed458c7247ebd3843f2663c48a2e5ecca6623de",
+      "matches": true
+    },
+    {
+      "path": "/geometria.js",
+      "sha256": "23098cbc1784e90f21833945cf56f2247304064c42514bc6da714ea953ec5fc9",
+      "matches": true
+    },
+    {
+      "path": "/highlands-art.js",
+      "sha256": "57612d695173b48915534c6d67903aeb7802c46af6681f6528cc3dc00cd3a855",
+      "matches": true
+    },
+    {
+      "path": "/highlands-workshop.css",
+      "sha256": "a4ce7e1e2f1751e5bbe9ac6c7faec552744481e79e4497332e8ed43babcd788e",
+      "matches": true
+    },
+    {
+      "path": "/highlands-workshop.js",
+      "sha256": "268f024c4a282a68115218e58a78111d15152facc906d2f3de4cd3b513613f06",
+      "matches": true
+    },
+    {
+      "path": "/highlands.css",
+      "sha256": "32718db57443c8e8c92a2fd8155dc6e2d208ea0f2186ff1e73d9c051f1286bd7",
+      "matches": true
+    },
+    {
+      "path": "/highlands.js",
+      "sha256": "ba2ecd783a21640a53cbc406c6f35690bd3b07895420f43969927ebc76d4ef51",
+      "matches": true
+    },
+    {
+      "path": "/icons.js",
+      "sha256": "8c08d6b56afad05e6c673499cbd2fee05fd2772d6d8afaeb1195d17b208496a3",
+      "matches": true
+    },
+    {
+      "path": "/infinity-art.js",
+      "sha256": "28999eff2967afd3fb408b9b3e216bff6c7c0922725ca9b7cc75857366fbe35d",
+      "matches": true
+    },
+    {
+      "path": "/infinity-expedition.js",
+      "sha256": "01cc9d593538598a78891630d93599667628725eb6ac81f77e7853deece658dc",
+      "matches": true
+    },
+    {
+      "path": "/infinity-workshop.css",
+      "sha256": "ce1abb44e0801db70a59c2c3732a269f03a5cf73629ed0b97f46b1b8657d353f",
+      "matches": true
+    },
+    {
+      "path": "/infinity-workshop.js",
+      "sha256": "23dc8f8a3e3f6f8212c506248f3ebafca7fdf221ce643b574a83c2956cd017d2",
+      "matches": true
+    },
+    {
+      "path": "/infinity.css",
+      "sha256": "ba38e70538a1bcebd7eb7a5ed22b57ffb9254f70383c82c5e46ad80c810d855d",
+      "matches": true
+    },
+    {
+      "path": "/infinity.js",
+      "sha256": "8838b4f7aa8ab46b486b5061856b22eb995c01651e14f9cdc737ddaa3867b746",
+      "matches": true
+    },
+    {
+      "path": "/isles-art.js",
+      "sha256": "8f5effd13be3ce0776640706673f3f4ec5bf9b13c9d4131a56fe0ef863262cb4",
+      "matches": true
+    },
+    {
+      "path": "/isles-voyage.js",
+      "sha256": "8b4488e22a35da3f7887c72434924b7ca68d3be278c4833921d025282b8f114d",
+      "matches": true
+    },
+    {
+      "path": "/isles-workshop.css",
+      "sha256": "355e6cbf3035d2e576cd97f6e59d46bbfc75f8897757f8b43a0ece0673003ed6",
+      "matches": true
+    },
+    {
+      "path": "/isles-workshop.js",
+      "sha256": "fe430f7bab274fcd38166e151ce7ca2904ccd5e6671c5caf5ede4625daa5a664",
+      "matches": true
+    },
+    {
+      "path": "/isles.css",
+      "sha256": "6cf59c74a6d5072c317fd041a71e2112f8f1806b919204eac839a80690c50dc3",
+      "matches": true
+    },
+    {
+      "path": "/isles.js",
+      "sha256": "feffcd7359db40249db68e52d3b474382d61fa35c2fc153af6108fa4022f321f",
+      "matches": true
+    },
+    {
+      "path": "/market-ledger.css",
+      "sha256": "59f431300e13c65a397c80b3b5ad4f92c0d383d34e9ba3f50c1b54eed831b5dd",
+      "matches": true
+    },
+    {
+      "path": "/market-ledger.js",
+      "sha256": "d741791334662b7b1efd07651fb44811cab056e894210ca2b53edd01144529ca",
+      "matches": true
+    },
+    {
+      "path": "/mesa-art.js",
+      "sha256": "2db7bf3e08045922d19a09a3941dd327a22ebd57a1673d279dbb9ea73e82ab85",
+      "matches": true
+    },
+    {
+      "path": "/mesa-workshop.js",
+      "sha256": "626bc994f6dea3959ea3a566ef74e5f8f4e3ccc10caf8041258c39d12528d7a9",
+      "matches": true
+    },
+    {
+      "path": "/mesa.css",
+      "sha256": "d5ef21003bf80970817953fb80edf4c10318d1c91a3d56842774c61f9f7b8d93",
+      "matches": true
+    },
+    {
+      "path": "/mesa.js",
+      "sha256": "a618fc17c98602cf633be5122aab9e58cb6e2bae7ca97d00e9b6198f31f168fb",
+      "matches": true
+    },
+    {
+      "path": "/missing-point.css",
+      "sha256": "7f7a7ee0a24470e06a4df04df70498ed46002b4a49c605e05ea39576c73e5808",
+      "matches": true
+    },
+    {
+      "path": "/missing-point.js",
+      "sha256": "d04ab7467e9f5b9a3d6cdbc5eb98908ac5de79a9c683f9268d8ad0a55793579e",
+      "matches": true
+    },
+    {
+      "path": "/models.js",
+      "sha256": "26fb8d71832d8df0214fd6d196b46ff72247f293283caf2a3238a2b960e355b7",
+      "matches": true
+    },
+    {
+      "path": "/numberwood-art.js",
+      "sha256": "1293d3132d2d9965ee73532e50b697b199cc9fe51822fffa39042f4215666298",
+      "matches": true
+    },
+    {
+      "path": "/numberwood-engine.js",
+      "sha256": "5930b7e8b45bb24146c61e2307bb23919006b3c9cea295569bedc64363da87fa",
+      "matches": true
+    },
+    {
+      "path": "/numberwood-quests.js",
+      "sha256": "3cd953f5405ef2462320360ce504971c692cc4f2ba9539fd83894e3badc8efcc",
+      "matches": true
+    },
+    {
+      "path": "/numberwood.css",
+      "sha256": "73dd10b2823b080ca542fd4d5e5399a11ddd271ba479962b66495ee0d7e320f4",
+      "matches": true
+    },
+    {
+      "path": "/numberwood.js",
+      "sha256": "2362d7fde36bcc9b427c387b7e5275eca66d763e638d00a990f80123ae76f1ea",
+      "matches": true
+    },
+    {
+      "path": "/precision-workshop.css",
+      "sha256": "eec1548fcf759cfbefc4a90dc7916b076d949a653dd8d36b77bd4fd3ed7b145a",
+      "matches": true
+    },
+    {
+      "path": "/precision-workshop.js",
+      "sha256": "b020c25af738ce79e5783e2a7beb1153ecd4eb499ce2e404a37dea7bb277357d",
+      "matches": true
+    },
+    {
+      "path": "/primary.js",
+      "sha256": "198d16a176a306c1b6859eef80ba26878d3dc180cd86f6180482dbcbbbaec640",
+      "matches": true
+    },
+    {
+      "path": "/relay-atlas.css",
+      "sha256": "05c81159f86ed2871eecb13efaed2e3de144fbcbf1fc8553548d13b8aab187ec",
+      "matches": true
+    },
+    {
+      "path": "/relay-atlas.js",
+      "sha256": "11a13824e6ceaa2a0a6558999548673b2268bef50aa5d31314f2469263d67f11",
+      "matches": true
+    },
+    {
+      "path": "/relay-encounters.css",
+      "sha256": "c9f6b4d641eb49530fb29b9811ed782b7247cc5e17387719accaeda2dfe94918",
+      "matches": true
+    },
+    {
+      "path": "/relay-encounters.js",
+      "sha256": "9b8e686285d0441d02269a55d57f655bc4c4bff850ce0029643b27d0d9cfe224",
+      "matches": true
+    },
+    {
+      "path": "/repeating-span.css",
+      "sha256": "03fd5fb5895568be745fbd5ddaa809c00228ffcce66084db618c57d0075f69b6",
+      "matches": true
+    },
+    {
+      "path": "/repeating-span.js",
+      "sha256": "996e800fa22581cd58b6d7577bebd83c7bcb317635e9d5d1759769c8dbea8a51",
+      "matches": true
+    },
+    {
+      "path": "/reservoir.css",
+      "sha256": "bc081b16baa5652b60ec6917d99bbd41fe872778c9e7741016119b01f8a6a44e",
+      "matches": true
+    },
+    {
+      "path": "/reservoir.js",
+      "sha256": "a27549611965e6c058feccdfa7b7b56f50e65db232e848f93909a85e24a7c139",
+      "matches": true
+    },
+    {
+      "path": "/secondary.js",
+      "sha256": "60e78832b73b1fbbb7f41d5824cc78fc675434b0c5bab4cdeae158a2955169d3",
+      "matches": true
+    },
+    {
+      "path": "/starlight-relay.js",
+      "sha256": "dcf418100ac50e87c1477f35fa2cc990e31cff39611f33406c38b9f1cb057b7f",
+      "matches": true
+    },
+    {
+      "path": "/style.css",
+      "sha256": "935036b97ba0fc3af7de61cfe8a0be8c95d3af79fc4330a94f12dc266ffda336",
+      "matches": true
+    },
+    {
+      "path": "/summit.css",
+      "sha256": "78c7b9f1d214e69ee1bd1211552c63ea68f3325046a0b0d4db429bce13da52d5",
+      "matches": true
+    },
+    {
+      "path": "/summit.js",
+      "sha256": "0cdf321fd10f6d25ffadb9cf9fb171fa75d80bfa3d328eeb29fc070c0bcd6ba1",
+      "matches": true
+    },
+    {
+      "path": "/trading-post-discounts.css",
+      "sha256": "0e5d44332482dc04f335948f9f6c6d4aa47d9159c9391b9804da4b1d1cde1fe8",
+      "matches": true
+    },
+    {
+      "path": "/trading-post-discounts.js",
+      "sha256": "d6469a6c134a3ecb42519b654fac59847b04626f0c78e5a58955affe42ecd20c",
+      "matches": true
+    },
+    {
+      "path": "/trail-games.js",
+      "sha256": "c203f47ede27e06cb08b0b9da572253f9b68f77a41978b270ffe74ae9a610f80",
+      "matches": true
+    }
+  ],
+  "tests": {
+    "node": {
+      "passed": 154,
+      "failed": 0,
+      "exitCode": 0
+    },
+    "local": {
+      "workers": 1,
+      "passed": 84,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "retries": 0,
+      "exitCode": 0,
+      "durationMs": 148760
+    },
+    "production": {
+      "workers": 1,
+      "passed": 84,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "retries": 0,
+      "exitCode": 0,
+      "durationMs": 204681
+    }
+  },
+  "independentProbe": {
+    "verified": true,
+    "lesson": "https://k12mathgame.vercel.app/#lesson/g12-normal",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "migration": {
+      "from": "66c605c83004c9980c0e9db0f104358276ec08a1",
+      "beforeIndex": 1,
+      "resumedQuestion": "A reading of 86 comes from a population with mean 80 and SD 3. What is its z-score?",
+      "xpBefore": 0,
+      "xpAfter": 50,
+      "xpAfterReload": 50
+    },
+    "independentControl": {
+      "axis": "M36 132H324",
+      "initialModel": "About 2.5% in the upper tail",
+      "summary": [
+        {
+          "size": 2,
+          "label": "Upper tail",
+          "interval": "[72, 88]",
+          "count": 0,
+          "share": 2.5,
+          "values": [],
+          "highLocation": "Center"
+        },
+        {
+          "size": 1,
+          "label": "Upper tail",
+          "interval": "[76, 84]",
+          "count": 1,
+          "share": 16,
+          "values": [
+            88
+          ],
+          "highLocation": "Upper tail"
+        },
+        {
+          "size": 1,
+          "label": "Center",
+          "interval": "[76, 84]",
+          "count": 4,
+          "share": 68,
+          "values": [
+            78,
+            78,
+            78,
+            78
+          ],
+          "highLocation": "Upper tail"
+        },
+        {
+          "size": 2,
+          "label": "Center",
+          "interval": "[72, 88]",
+          "count": 5,
+          "share": 95,
+          "values": [
+            78,
+            78,
+            78,
+            78,
+            88
+          ],
+          "highLocation": "Center"
+        }
+      ],
+      "instrumentReadings": [
+        55,
+        72
+      ],
+      "returnedBand": 2,
+      "returnedRegion": "Center",
+      "graphSelectionsPreserved": true
+    },
+    "explorationPreservedSavedState": true,
+    "nextLabBaseline": {
+      "inferenceLesson": "https://k12mathgame.vercel.app/#lesson/g11-inference",
+      "picture": "Picture the pattern\n\nPool outcomes and reshuffle treatment labels many times under a no-effect model. Compare the observed difference with the reshuffled differences.",
+      "choices": [
+        "5",
+        "50",
+        "300",
+        "Play steps"
+      ],
+      "presets": [
+        {
+          "count": 5,
+          "value": "0.005",
+          "denominator": 1000
+        },
+        {
+          "count": 50,
+          "value": "0.05",
+          "denominator": 1000
+        },
+        {
+          "count": 300,
+          "value": "0.30",
+          "denominator": 1000
+        }
+      ]
+    }
+  },
+  "reviewTrigger": {
+    "source": "scheduled",
+    "checkInAt": "2026-12-04T18:30:06.965Z",
+    "observationAt": "2026-12-04T18:31:59.071Z"
+  },
+  "developmentTrigger": {
+    "source": "scheduled",
+    "startedAt": "2026-12-04T16:11:20.890Z",
+    "finishedAt": "2026-12-04T16:30:27.291Z",
+    "promptVersion": 19,
+    "promptDigest": "c1cb72cb2292bc9e744690d9e0203ae465808d13e22b232bac26aae84f95e306"
+  }
+}
