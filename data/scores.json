@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "5421002324002a6f226d1455b3bac1e7225ef103",
+      "sha": "c9cb0ed72a74edd9e66d1a0ae8baaaab5eb8c4bb",
       "items": [
         10,
         8,
@@ -755,7 +755,7 @@
         4,
         3,
         4,
-        3,
+        2,
         3,
         3,
         4
@@ -765,11 +765,11 @@
         20,
         20,
         15,
-        10,
+        9,
         10
       ],
-      "total": 100,
-      "stage": "整件与连续优化",
+      "total": 99,
+      "stage": "独立装载练习",
       "status": "通过",
       "thisReview": true
     },

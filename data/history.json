@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-04T03:27:15.429Z",
+  "capturedAt": "2026-12-04T06:24:51.558Z",
   "versions": {
     "1": [
+      {
+        "sha": "c9cb0ed72a74edd9e66d1a0ae8baaaab5eb8c4bb",
+        "date": "2026-12-04T04:12:33Z",
+        "title": "Add a fresh whole-kit expedition packing problem",
+        "parents": [
+          "5421002324002a6f226d1455b3bac1e7225ef103"
+        ],
+        "deployments": [
+          "https://k12mathgame-gd8xc3u26-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v15 · 新装载题通过，后续修复修改草稿时的旧反馈",
+        "report": "production-watch-2026-12-04-mathlands-v15"
+      },
       {
         "sha": "5421002324002a6f226d1455b3bac1e7225ef103",
         "date": "2026-12-04T01:15:34Z",

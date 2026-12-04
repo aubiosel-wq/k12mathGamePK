@@ -1,0 +1,32 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+c9cb0ed72a74edd9e66d1a0ae8baaaab5eb8c4bb
+
+Goal
+Keep feedback for the fresh packing problem aligned with the submitted plan and make input errors easy to locate and correct.
+
+Reproduction
+1. At 390 x 844, open /#lesson/g12-optimize and choose Explore, then Fresh packing problem.
+2. Enter water kits 2, food kits 4, and reward 22. Activate Check packing plan. The feedback says Correct and focus moves to the feedback.
+3. Press Shift+Tab twice to reach Reward points. Replace 22 with 23. The field contains 23 while the feedback still says Correct and describes the earlier 22-point submission. Press Enter to submit again. The app correctly explains that this plan earns 22.
+4. Clear only Reward points and submit with the other two fields still filled. The feedback asks for a valid number in all three fields. The empty field has no programmatic error state or associated explanation.
+
+Implementation scope
+Update the existing fresh packing problem form and its browser tests. Keep its math, inputs, worked solution, and placement. Clear the previous verdict or show a concise pending state once a value changes after a submission. Use field-level cues and accessible error relationships when a specific entry is missing or malformed. Keep the existing mathematical feedback for a complete submitted plan. Keep practice free of progress or XP writes.
+
+Acceptance criteria
+1. At 390 x 844, submit (2, 4, 22) by keyboard and by touch. Verify the correct feedback. Independently edit each of the three fields after a submission. The previous verdict must clear or visibly change to a pending message that asks for another check. Keep focus in the field during editing. Repeated keystrokes within an edit should not repeat the same live-region message. Rechecking (2, 4, 23) explains the correct reward of 22. Changing back to 22 and rechecking restores correct feedback. Exercise the same transition from a previous wrong verdict.
+2. Submit (2, 4, blank) and then (bad, 4, 22). Identify the reward field and water kit field respectively, keep the supplied values, and expose each error with a programmatic invalid state and a field-associated description. With multiple missing or malformed entries, identify each affected field so keyboard and touch users can correct them. Clearing or correcting an entry updates its prior error state appropriately. Enter and Check packing plan both submit. At 390 x 844, focus remains visible and no horizontal overflow is introduced.
+3. Recheck the v15 cases. (2.5, 3.5, 23) explains the whole-kit requirement. (3, 3, 24) identifies the weight limit. (2, 3, 19) is feasible but suboptimal. (2, 4, 23) identifies the reward arithmetic. (2, 4, 22) is correct. The worked solution remains hidden until explicitly opened. Changing a worked scenario with an unchanged transfer draft preserves the draft and its valid feedback.
+4. A save made at the second original Challenge question resumes there. The fresh packing form, its errors, and its feedback preserve the save and XP. Fresh completion earns 50 XP once, and replay preserves the same total. Keep all three worked scenarios, Fraction Isles, Starlight Relay, and map and Journal synchronization passing.
+5. Run pnpm test and the full local and production Playwright suites. Record counts, workers, retries and exit status. Run pnpm run verify:release against the reviewed baseline and delivered SHA. Confirm that the public Vercel production alias serves the READY deployment for that SHA.
+
+Delivery
+Provide the full GitHub SHA, Vercel deployment ID and URLs, test counts, and observed editing and error-recovery steps. Record the actual trigger, prompt version and digest, baseline SHA, and delivered SHA in the run log.
