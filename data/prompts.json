@@ -139,6 +139,13 @@
       "publishedDate": "2026-12-05",
       "baselineSha": "d3eff6625697349b6dc3c4016d415dde7ea52b37",
       "sha256": "2112179ef8625afddf0dcc8b11b0ad5c079cadcd984ebc091581b96b34bb5b68"
+    },
+    {
+      "versionNumber": 21,
+      "title": "Compare exact and simulated randomization tails",
+      "publishedDate": "2026-12-05",
+      "baselineSha": "fdb39d0d3d304450c2f10c47719f0e202ca0515b",
+      "sha256": "c2f0831a34286194bcf3f978a206c54ffe8d44637550ff5d8080d2d9cf5dc7d4"
     }
   ],
   "2": [

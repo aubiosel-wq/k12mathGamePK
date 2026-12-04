@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+fdb39d0d3d304450c2f10c47719f0e202ca0515b
+
+Goal
+Connect exact randomization and simulated tail estimates in Grade 11 The Expedition Trial. Let learners draw assignments from the same null model and compare the simulated fraction with the exact fraction.
+
+Reproduction
+At 390 x 844, open /#lesson/g11-inference and choose Explore. The two observed assignments give exact tails of 2/20 and 14/20. Open the 1,000-trial simulation example. Selecting 5 shows 5/1,000 = 0.005. That panel presents preset counts for the arithmetic demonstration. The exact lab already provides the 20 assignments needed to generate a simulation directly.
+
+Implementation scope
+Add a simulation comparison to this lesson's Explore panel. Sample with replacement from the existing 20 equally likely assignments. Give learners 10, 100, and 1,000 draws and a reproducible starting seed or labelled seed presets. Show a small, readable trace of sampled assignments, the simulated count at least as extreme as the observed absolute difference, the estimated fraction, and the exact reference for the selected example. Keep the exact assignment explorer, inclusive tail classifications, original 1,000-trial examples, and two existing Challenge questions.
+
+Acceptance criteria
+1. Each simulated draw uses one of the existing balanced assignments, with equal sampling probability and replacement. Preserve the fixed outcomes within every draw. For a deterministic test use the following ordered ten A groups, with B as each complement: [4,5,6], [1,2,3], [1,2,6], [1,3,6], [2,5,6], [1,4,5], [4,5,6], [3,4,5], [1,2,4], [1,4,6]. At observed absolute difference 3, this gives 3/10 = 0.30. At observed absolute difference 1, the same draws give 7/10 = 0.70. The exact references remain 2/20 = 0.10 and 14/20 = 0.70. Include assignments at the threshold in both simulated counts.
+2. Check 10, 100, and 1,000 draws. The same seed and draw count reproduce the same assignments and count, including after reopening and entering the same settings. With the same seed, the first ten draws agree at every sample size. Changing the observed example reclassifies the existing draws. A second seed gives a distinguishable trace. Label simulated counts and exact proportions clearly. Explain why simulated estimates can vary and why a finite run with zero counted draws can occur even when the exact fraction is positive.
+3. At 390 x 844, run the simulation and switch settings by keyboard and touch. Controls have accessible names and visible keyboard focus. Provide text for the trace, whether a displayed draw counts, and the current estimated and exact fractions. Keep the selected observed example, exact table and simulation synchronized without horizontal overflow.
+4. Verify that Explore and simulation leave the saved Challenge and XP intact. A real save made on the second question at the reviewed baseline resumes it. Fresh completion awards 50 XP once, and replay keeps the same total. Preserve the Grade 12 observatory comparison, the packing form, Fraction Isles, Starlight Relay, and map and Journal synchronization.
+5. Run pnpm test and full local and production Playwright suites. Report counts, workers, retries, and exit status. Run pnpm run verify:release against the reviewed baseline and delivered SHA. Confirm that the public alias serves the matching READY Vercel deployment.
+
+Delivery
+Provide the full GitHub SHA, Vercel deployment ID and URLs, test results, reproducible seed or trace for each reviewed sample size, and the exact and simulated fractions. Record the actual trigger, prompt version and digest, baseline SHA, and delivered SHA in the run log.

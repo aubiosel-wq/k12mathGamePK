@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-04T18:34:09.122Z",
+  "capturedAt": "2026-12-04T21:36:11.228Z",
   "versions": {
     "1": [
+      {
+        "sha": "fdb39d0d3d304450c2f10c47719f0e202ca0515b",
+        "date": "2026-12-04T19:17:06Z",
+        "title": "Show exact label reshuffling in the Expedition Trial",
+        "parents": [
+          "d3eff6625697349b6dc3c4016d415dde7ea52b37"
+        ],
+        "deployments": [
+          "https://k12mathgame-ghib1jd8c-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v20 · 20 种重排、双侧精确计数和真实旧档通过",
+        "report": "production-watch-2026-12-05-mathlands-v20"
+      },
       {
         "sha": "d3eff6625697349b6dc3c4016d415dde7ea52b37",
         "date": "2026-12-04T16:20:08Z",
