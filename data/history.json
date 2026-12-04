@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-04T12:30:15.343Z",
+  "capturedAt": "2026-12-04T15:28:52.246Z",
   "versions": {
     "1": [
+      {
+        "sha": "66c605c83004c9980c0e9db0f104358276ec08a1",
+        "date": "2026-12-04T13:17:38Z",
+        "title": "Compare normal coverage and tail alerts in the observatory",
+        "parents": [
+          "7ebab00ab78e4e2376bfc44a0f2da073dbf8b760"
+        ],
+        "deployments": [
+          "https://k12mathgame-8se3a6gfv-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v18 · 正态中心、两尾、单尾和阈值切换通过",
+        "report": "production-watch-2026-12-05-mathlands-v18"
+      },
       {
         "sha": "7ebab00ab78e4e2376bfc44a0f2da073dbf8b760",
         "date": "2026-12-04T10:13:34Z",

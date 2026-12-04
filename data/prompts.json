@@ -125,6 +125,13 @@
       "publishedDate": "2026-12-04",
       "baselineSha": "7ebab00ab78e4e2376bfc44a0f2da073dbf8b760",
       "sha256": "da2333f06c76a11abc86c153013dbadbd75f406994b443c97f938a679346e2cd"
+    },
+    {
+      "versionNumber": 19,
+      "title": "Compare normal predictions with observed reading counts",
+      "publishedDate": "2026-12-05",
+      "baselineSha": "66c605c83004c9980c0e9db0f104358276ec08a1",
+      "sha256": "c1cb72cb2292bc9e744690d9e0203ae465808d13e22b232bac26aae84f95e306"
     }
   ],
   "2": [

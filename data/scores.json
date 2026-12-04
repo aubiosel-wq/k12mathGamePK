@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "7ebab00ab78e4e2376bfc44a0f2da073dbf8b760",
+      "sha": "66c605c83004c9980c0e9db0f104358276ec08a1",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "正态分布仪器对照",
+      "stage": "正态分布尾部",
       "status": "通过",
       "thisReview": true
     },

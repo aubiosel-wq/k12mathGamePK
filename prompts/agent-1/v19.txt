@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+66c605c83004c9980c0e9db0f104358276ec08a1
+
+Goal
+Help learners decide when a normal-model percentage applies. Use the same mean, standard deviation, and cutoffs to compare predicted coverage with the observed fraction in a small set of readings.
+
+Reproduction
+At 390 x 844, open /#lesson/g12-normal, then Explore. Choose one standard deviation and Both tails. The normal model shows Instrument B cutoffs 76 and 84, about 16% in each tail, and about 32% outside. The controls choose readings, a band, and a shaded region. The lesson has no recorded dataset to count against those predictions.
+
+Implementation scope
+Extend this lesson's Explore panel with a clearly labelled recorded-readings comparison. Use the five example readings 78, 78, 78, 78, and 88. Show all five on a readable graphic or list, with the four repeated observations identifiable. Use the existing band and region concepts and show the selected raw cutoffs. Keep the default normal view, both instrument markers, readouts, alert example, and existing Challenge questions. Distinguish approximate model percentages from observed counts in the five readings.
+
+Acceptance criteria
+1. Show that the mean of these five readings is 80. Use the population standard deviation of these five values, dividing the sum of squared deviations by five. The deviations are -2, -2, -2, -2, and +8. The variance is 16 and the standard deviation is 4. The standardized values are four copies of -0.5 and one +2. Explain that equal mean and standard deviation give identical cutoffs here while the shape determines expected coverage.
+2. At one standard deviation, the recorded interval is [76, 84]. Show center 4/5 (80%), below 76 0/5 (0%), above 84 1/5 (20%), and outside 1/5 (20%). Compare these with normal-model approximations 68%, 16%, 16%, and 32%, respectively, with source labels on both numbers. Explain that the five observations give counts for this example.
+3. At two standard deviations, the recorded interval is [72, 88]. Count the reading of 88 inside the inclusive center and exclude it from the strictly above-88 alert. The center contains 5/5 and all outside counts are zero. At three standard deviations, [68, 92] also contains 5/5 and the tail counts are zero. Keep the normal-model percentages and thresholds at both bands. Label the boundaries and explain why 88 changes classification between the one- and two-standard-deviation bands.
+4. At 390 x 844, switch between recorded readings and the normal view and choose each region with keyboard and touch. Keep the selected band and region when comparing views. Verify clear labels, visible keyboard focus, synchronized thresholds and counts, and a text equivalent for any marks or shading. Keep the normal graph's axis, instrument selections, and alert example available when returning to it. Verify no horizontal overflow. A save made at the second original Challenge question resumes there. Explore leaves the save and XP intact, fresh completion gives 50 XP once, and replay keeps the same total. Keep packing feedback, Fraction Isles, Starlight Relay, and map and Journal synchronization passing.
+5. Run pnpm test and the full local and production Playwright suites. Record counts, workers, retries, and exits. Run pnpm run verify:release with the reviewed baseline and delivered SHA. Confirm that the public alias serves the matching READY deployment.
+
+Delivery
+Provide the full GitHub SHA, Vercel deployment ID and URLs, test results, the observed counts and approximate normal comparison, and the behavior at exactly 88. Record the actual trigger, prompt version and digest, baseline SHA, and delivered SHA in the run log.
