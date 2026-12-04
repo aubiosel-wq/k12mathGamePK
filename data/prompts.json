@@ -111,6 +111,13 @@
       "publishedDate": "2026-12-04",
       "baselineSha": "c9cb0ed72a74edd9e66d1a0ae8baaaab5eb8c4bb",
       "sha256": "f29c1ca9596ede6e880312fc23d12aa976e3d334a3072660f72dfda6ec1bf4cc"
+    },
+    {
+      "versionNumber": 17,
+      "title": "Compare instrument readings on a shared normal scale",
+      "publishedDate": "2026-12-04",
+      "baselineSha": "16b1a5cc7c0b25065db8eeb0f021b62df803b46a",
+      "sha256": "51b1d2647e5e3ef180cbc0716011ab2e8b5d72a24d41fbc2a9602a60aeb73e14"
     }
   ],
   "2": [

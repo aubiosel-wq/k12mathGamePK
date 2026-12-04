@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-04T06:24:51.558Z",
+  "capturedAt": "2026-12-04T09:29:07.612Z",
   "versions": {
     "1": [
+      {
+        "sha": "16b1a5cc7c0b25065db8eeb0f021b62df803b46a",
+        "date": "2026-12-04T07:15:08Z",
+        "title": "Keep packing feedback aligned with the current entry",
+        "parents": [
+          "c9cb0ed72a74edd9e66d1a0ae8baaaab5eb8c4bb"
+        ],
+        "deployments": [
+          "https://k12mathgame-pcyep2w84-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v16 · 草稿反馈与错误字段通过，易用恢复 10/10",
+        "report": "production-watch-2026-12-04-mathlands-v16"
+      },
       {
         "sha": "c9cb0ed72a74edd9e66d1a0ae8baaaab5eb8c4bb",
         "date": "2026-12-04T04:12:33Z",

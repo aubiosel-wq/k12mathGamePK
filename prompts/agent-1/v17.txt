@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+16b1a5cc7c0b25065db8eeb0f021b62df803b46a
+
+Goal
+Make the normal-distribution model in Grade 12 Calibrate the Observatory interactive. Give learners a shared standardized scale on which they can compare two instruments and see how standard-deviation bands translate back to raw readings.
+
+Reproduction
+At 390 x 844, open /#lesson/g12-normal. In Learn, choose Picture it and Math rule. The lesson describes a bell curve and approximate 68%, 95%, and 99.7% intervals. In Explore, choose Reading 40 and then 60. The correct z-scores are -2 and +2. Each selection draws a number line with a different domain and zero position. The model shows one instrument with mean 50 and standard deviation 5, and its four readings do not provide an instrument or coverage-band comparison.
+
+Implementation scope
+Extend this lesson's Explore panel and connect its Learn text to the controls. Use a stable signed z-axis across the readings and instruments. Show the selected readings on a bell curve, provide a readable calculation of their signed z-scores, and distinguish their distance from the mean. Use Instrument A with mean 50 and standard deviation 5 and Instrument B with mean 80 and standard deviation 4. Offer the one-, two-, and three-standard-deviation bands. Keep the existing Challenge questions in their current order and the quest's one-time 50 XP behavior.
+
+Acceptance criteria
+1. Instrument A readings 40, 50, 55, and 60 produce z-scores -2, 0, +1, and +2. Show raw values, mean, standard deviation and the substitution into z = (x - mean) / SD. Make it possible to compare A = 60 and B = 88 on the same standardized scale. They coincide at z = +2 and both remain identifiable. Compare A = 55 and B = 72. They land at +1 and -2, respectively. Explain that B is farther from its mean in standard-deviation units in this normal model. Keep the zero position and the scale consistent as readings change.
+2. For one, two and three standard deviations, show A's raw intervals [45, 55], [40, 60], and [35, 65] and B's [76, 84], [72, 88], and [68, 92]. On the standardized graph these are [-1, 1], [-2, 2], and [-3, 3]. Show about 68%, 95%, and 99.7% inside the respective bands for an approximately normal distribution. Keep graph shading, labels and text synchronized when the band changes.
+3. At 390 x 844, change readings and bands by keyboard and touch. Verify visible focus, labelled controls, and a textual description that identifies values and band endpoints without relying on color. The model fits without horizontal overflow. Verify that changing either instrument and reopening the lesson leave the controls and readouts usable.
+4. A save made at question two on the reviewed baseline resumes at question two. A fresh completion earns 50 XP once, and replay preserves that total. Keep Stock the Expedition's form feedback and field error relationships, Fraction Isles, Starlight Relay, and map and Journal synchronization passing.
+5. Run pnpm test and the full local and production Playwright suites. Record counts, workers, retries, and exits. Run pnpm run verify:release against the reviewed baseline and delivered SHA. Confirm the public alias serves that SHA's READY deployment.
+
+Delivery
+Provide the full GitHub SHA, Vercel deployment ID and URLs, test results, and observed comparison and coverage values. Record the actual trigger, pinned prompt version and digest, baseline SHA, and delivered SHA in the run log.

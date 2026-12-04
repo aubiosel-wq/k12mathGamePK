@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "c9cb0ed72a74edd9e66d1a0ae8baaaab5eb8c4bb",
+      "sha": "16b1a5cc7c0b25065db8eeb0f021b62df803b46a",
       "items": [
         10,
         8,
@@ -755,7 +755,7 @@
         4,
         3,
         4,
-        2,
+        3,
         3,
         3,
         4
@@ -765,11 +765,11 @@
         20,
         20,
         15,
-        9,
+        10,
         10
       ],
-      "total": 99,
-      "stage": "独立装载练习",
+      "total": 100,
+      "stage": "装载题反馈与错误定位",
       "status": "通过",
       "thisReview": true
     },
