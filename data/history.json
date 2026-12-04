@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-04T00:24:34.629Z",
+  "capturedAt": "2026-12-04T03:27:15.429Z",
   "versions": {
     "1": [
+      {
+        "sha": "5421002324002a6f226d1455b3bac1e7225ef103",
+        "date": "2026-12-04T01:15:34Z",
+        "title": "Compare continuous and whole-kit expedition optima",
+        "parents": [
+          "3ec02b790c3ccd640cf6d8c5820f0f2ef3a28339"
+        ],
+        "deployments": [
+          "https://k12mathgame-bwe4c0gd0-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v14 · 最优差值、真实旧档迁移和整件反馈通过",
+        "report": "production-watch-2026-12-04-mathlands-v14"
+      },
       {
         "sha": "3ec02b790c3ccd640cf6d8c5820f0f2ef3a28339",
         "date": "2026-12-03T22:12:51Z",

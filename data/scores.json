@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "3ec02b790c3ccd640cf6d8c5820f0f2ef3a28339",
+      "sha": "5421002324002a6f226d1455b3bac1e7225ef103",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "优化课目标直线",
+      "stage": "整件与连续优化",
       "status": "通过",
       "thisReview": true
     },

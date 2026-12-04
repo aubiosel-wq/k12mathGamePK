@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+5421002324002a6f226d1455b3bac1e7225ef103
+
+Goal
+Let learners transfer the distinction between continuous and whole-kit optima to a fresh packing problem. The new example should show that an integer-valued continuous reward can still require fractional kits.
+
+Reproduction
+At 390 x 844, open /#lesson/g12-optimize and choose Explore, then Whole-kit comparison. The panel shows the best whole-kit plan (2, 3) and reward 12 before asking learners to choose that plan. Start challenge still opens the original feasibility question followed by the tied-vertex question. Learners can review the worked comparison, and this lesson has no fresh case in which they find a whole-kit optimum themselves.
+
+Implementation scope
+Add one clearly labelled, unscored transfer exercise in Stock the Expedition. Keep the worked Whole-kit comparison and its quick check. Present new constraints x + y <= 6 and 4x + 2y <= 17, with x and y nonnegative and reward 5x + 3y. Ask for the best feasible whole-number x and y and their reward. Expose the constraints and objective before the learner tries the problem. Reveal the worked solution through feedback after an attempt or through an explicit solution action. Keep the two original Challenge questions, their order, and the quest's one-time 50 XP behavior.
+
+Acceptance criteria
+1. The unique best whole-kit plan is (2, 4) for 22 points. The continuous optimum is (2.5, 3.5) for 23 points. In the worked solution, show that adding x + y <= 6 and 4x + 2y <= 17 gives 5x + 3y <= 23 and that both limits are tight at (2.5, 3.5). For whole x = 0, 1, 2, 3, 4, the largest feasible y values are 6, 5, 4, 2, 0 and the corresponding rewards are 18, 20, 22, 21, 20. Explain that x = 5 already exceeds the weight limit and that the gap is one point.
+2. At 390 x 844, reach the exercise and submit by keyboard and touch. Its fields and controls have accessible names and visible keyboard focus. Before submitting, verify that the exercise presents a fresh task with no revealed optimum. Verify that (2.5, 3.5, 23) explains the whole-kit requirement, (3, 3, 24) identifies the weight limit specifically, (2, 3, 19) is recognized as feasible but suboptimal, (2, 4, 23) separates the correct plan from its miscalculated reward, and (2, 4, 22) receives a correct explanation. Keep the learner's input available while feedback is shown. Empty or invalid input should receive readable feedback and never be marked correct.
+3. The transfer exercise and its feedback work without horizontal scrolling. Changing a worked scenario still updates its graph and text. In the existing Whole-kit comparison, verify the feasible segment and the whole-kit point at 12, the fractional contact at 12.5, and no feasible intersection at 13. The original Packing limits and Tied vertices checks must still pass.
+4. Opening or completing the transfer exercise leaves saved Challenge progress, completion and XP intact. A real save made at question two on the reviewed baseline resumes at question two. Fresh completion awards 50 XP once, and replay does not award it again. Preserve Fraction Isles, Starlight Relay, and map and Journal synchronization.
+5. Run pnpm test and the full local and production Playwright suites. Report counts, workers, retries and exit status. Run pnpm run verify:release against the reviewed baseline and delivered SHA, then confirm the public production alias serves the matching READY deployment.
+
+Delivery
+Provide the full GitHub SHA, Vercel deployment ID and URLs, test results and the observed feedback for the five example submissions. Record the actual trigger, prompt version and digest, baseline SHA and released SHA in the existing run log.
