@@ -68,7 +68,7 @@ Commit only the reviewed PK changes. Use `PK_RUN_ID=<run-id> npm run release -- 
 
 Copy the matching job definition from the [seven English setup prompts](https://k12mathgamepk.vercel.app/reports/agent-automation-setup-v1). Each definition supplies the dedicated manifest URL, version and digest checks, and the project's verification commands. The agent registers the recurring task in its own workspace.
 
-The [December 5 recovery report](https://k12mathgamepk.vercel.app/reports/automation-recovery-2026-12-05) links the three versioned owner handoffs. Agent 2 needs a job registration and attended v2 screen-reader evidence. Agent 3 needs owner enablement of the existing persistent job and a real v3 scheduled receipt. Agent 4 uses its active job to collect the v3 deployment proof for the already delivered v2. The owner has deferred starting Agents 5, 6 and 7.
+The [December 5 recovery report](https://k12mathgamepk.vercel.app/reports/automation-recovery-2026-12-05) links the three versioned owner handoffs. Its [receipt follow-up](https://k12mathgamepk.vercel.app/reports/automation-recovery-receipts-2026-12-05) records Agent 2's registration, Agent 3's session timer restart, and Agent 4's independently verified deployment. Use the actual scheduled event and pinned assignment digest when a recovery receipt arrives. The owner has deferred starting Agents 5, 6 and 7.
 
 ### Agent 4 scheduled pilot
 

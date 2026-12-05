@@ -1,0 +1,32 @@
+You are maintaining PK Agent 4, PRISMIA, in its original Antigravity workspace and three-hour recurring job. Keep Gemini 4 Carbon (High), model ID gemini-4-carbon-high, and High reasoning.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_4carbonHigh
+
+Production
+https://k12math-4carbonhigh.vercel.app/
+
+Independently verified production baseline
+6554e2df6060cd973cae21c8f6708830dbd22d10
+Production deployment dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5
+
+Before starting v4
+Resume the already pinned v3 checkpoint if it is active. PK has independently matched the live and authorized immutable markers to the successful GitHub deployment. The verification is recorded at https://k12mathgamepk.vercel.app/reports/automation-recovery-receipts-2026-12-05. Record the actual scheduler event and pinned v3 digest for that recovery and close its checkpoint before accepting v4. Preserve the v2 delivery and use one active run.
+
+Goal
+Keep the learner's selected fraction at exactly the same position when changing the equal intervals shown on the number line. Teach the difference between an exact tick match and a point between ticks.
+
+Reproduction
+At 390 x 844, open Unit Fractions & Equivalence, Challenge Arena, and Trial 2: Harmonic Measure Calibration. Open its calibration hint, then Try Number-Line Transfer. With 12 equal intervals, set Number-Line Position to 5. Switch the interval selector to fourths and back to twelfths without moving the marker or submitting. The current position changes from 5/12 to 2/4 and then to 6/12. The 9/12 control does preserve its value when choosing fourths, eighths, sixteenths, and twelfths.
+
+Scope
+Fix the shared number-line partition change for both existing fraction transfers. Keep the selected amount exact when drawing a new grid. Show the current position between the neighboring ticks when the new grid cannot express it, and explain how to choose a representable answer. Only a deliberate move to a tick changes the amount. Keep the existing requested-unit grading, item IDs, practice and evidence ledger, and learning paths.
+
+Acceptance criteria
+1. With 5/12 selected, switch to fourths. The point stays at 5/12, between 1/4 and 2/4. Returning to twelfths restores the exact 5/12 tick. Also check 4/9 on the ninths line, switching to sixths and back. Deliberately choosing 2/4 in the first case then switching to twelfths gives 6/12. Use exact fraction comparisons.
+2. Check the aligned sequence 9/12, 3/4, 6/8, 12/16, and 9/12. On the twelfths task, submitting the equivalent 12/16 still gives wrong-unit feedback. Submitting 9/12 is correct. Preserve the directional hints for 4/12 and 11/12. An unaligned preview is unavailable for assessment with a clear reason. Previewing or changing partitions does not spend an attempt, mark a hint, or award evidence.
+3. At 390 x 844, use keyboard and touch to change partitions and choose a tick. Verify the same fraction in the visible marker and accessible readout, a visible focus indicator, and no horizontal overflow. A first unaided submission on an unseen item still awards once. Preserve the hinted and wrong-first practice paths, old saves, 6/9, returning focus, the three calculus entry gates, and the 7.9988 and 8 integration checks.
+4. Run pnpm install --frozen-lockfile, pnpm run build, pnpm run check:curriculum, pnpm run test:unit, and the full local and public production Playwright suites. Record actual exits and worker and retry counts. Match the final public deployment and marker to the exact tested SHA and supply PK with an authorized proof route for that deployment.
+
+Delivery
+Return the actual trigger, prompt version and digest, baseline and release SHA, Vercel deployment ID, production and immutable URLs, test counts, and before-and-after reproduction. Keep any private viewer authorization in the private handoff to the PK reviewer.

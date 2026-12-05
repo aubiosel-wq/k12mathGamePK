@@ -119,10 +119,17 @@
       ]
     },
     "attribution": {
-      "status": "pending",
+      "status": "verified",
+      "method": "deployment-artifact",
+      "checkedAt": "2026-12-05T03:59:34.412860+00:00",
       "publicMarkerHttpStatus": 200,
-      "immutableMarkerHttpStatus": 401,
-      "vercelAliasHttpStatus": 403
+      "authorizedImmutableMarkerHttpStatus": 200,
+      "prior": {
+        "status": "pending",
+        "publicMarkerHttpStatus": 200,
+        "immutableMarkerHttpStatus": 401,
+        "vercelAliasHttpStatus": 403
+      }
     },
     "tests": {
       "curriculum": {
@@ -180,6 +187,110 @@
       "pkAliasHttpStatus": 403,
       "pkDeploymentMetadataHttpStatus": 403,
       "pkImmutableMarkerHttpStatus": 401
+    },
+    "v3ProofRecovery": {
+      "trigger": "manual",
+      "proofVersion": 3,
+      "scheduledV3Receipt": "pending",
+      "marker": {
+        "at": "2026-12-05T03:59:34.412860+00:00",
+        "publicMarker": {
+          "schemaVersion": 1,
+          "repositoryUrl": "https://github.com/mkey1588-glitch/k12math_4carbonHigh",
+          "productionUrl": "https://k12math-4carbonhigh.vercel.app/",
+          "sourceCommit": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+          "deploymentId": "dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5",
+          "deploymentUrl": "https://k12math-4carbonhigh-cqq1fuvzh-mkey1588-glitchs-projects.vercel.app"
+        },
+        "publicHttpStatus": 200,
+        "authorizedImmutableHttpStatus": 200,
+        "byteIdentical": true,
+        "bytes": 377,
+        "sha256": "766a9786e154835013cace6b269cfc74f9031adba41ee9e57643c425405ca3c4",
+        "method": "deployment-scoped-viewer-grant",
+        "githubStatus": "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/7zVoKzpk5xkyfjTHaq3aeWwNtiE5"
+      },
+      "checkedAfterBrowserAt": "2026-12-05T04:05:21.900Z",
+      "productionFingerprint": "5c7934fcce5fdaaadc9e91fbd432389c09e5bc96efa378bd598f76c99bce7e4b",
+      "assets": [
+        {
+          "path": "/",
+          "sha256": "ddb044915237ba137da7ac17e5cd1346af099b74f94ced4be096e4bf57f1eb70",
+          "matches": true
+        },
+        {
+          "path": "/assets/index-DozuWcd5.css",
+          "sha256": "ac9cac41278dbffe4ec4559751ec21158070f17076b141d1316d3e105b6475f1",
+          "matches": true
+        },
+        {
+          "path": "/assets/index-DEnmXJlG.js",
+          "sha256": "b46f08d0cde5936aa54de9a0f2e617cecdb2622502886b24ed58a6debdf456e9",
+          "matches": true
+        },
+        {
+          "path": "/assets/vendor-katex-Dc8nsIP1.js",
+          "sha256": "eb7492c604f40f577cfebe4445b5e940827b0ad919643e4f95effe91b5ca5819",
+          "matches": true
+        },
+        {
+          "path": "/assets/vendor-react-DHz4kLit.js",
+          "sha256": "e552b4419aab8a8ff7ae3ec263bbc0a694e5185796eb4d3202d6dd9572b01553",
+          "matches": true
+        },
+        {
+          "path": "/assets/vendor-three-DYc59nyT.js",
+          "sha256": "8eee37304291fb075845e47c37e9e4d8afa86d539f4455c178363e9b95a5890c",
+          "matches": true
+        }
+      ],
+      "tests": {
+        "lockedInstall": true,
+        "build": true,
+        "curriculum": {
+          "concepts": 24,
+          "challenges": 49,
+          "midpoint": 7.9988,
+          "exact": 8
+        },
+        "unit": {
+          "passed": 12
+        },
+        "local": {
+          "passed": 6,
+          "failed": 0,
+          "skipped": 0,
+          "workers": 1,
+          "retries": 0,
+          "exitCode": 0,
+          "durationMs": 12779
+        },
+        "production": {
+          "passed": 6,
+          "failed": 0,
+          "skipped": 0,
+          "workers": 1,
+          "retries": 0,
+          "exitCode": 0,
+          "durationMs": 14543
+        }
+      },
+      "repartitionProbe": {
+        "viewport": "390x844",
+        "noSubmission": true,
+        "roundTrip": [
+          "5/12",
+          "2/4",
+          "6/12"
+        ],
+        "exactControl": [
+          "9/12",
+          "3/4",
+          "6/8",
+          "12/16",
+          "9/12"
+        ]
+      }
     }
   }
 }

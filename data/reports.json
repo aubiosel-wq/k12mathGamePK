@@ -1,5 +1,6 @@
 [
   { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
+  { "id": "automation-recovery-receipts-2026-12-05", "title": "Agent 2、3、4 定时恢复回执复核 · 2026-12-05", "category": "定时任务", "type": "production-review", "date": "2026-12-05", "summary": "核实调度注册和重启回执。PRISMIA 部署归属终验通过，附数轴切分问题复现和英文 v4。" },
   { "id": "automation-recovery-2026-12-05", "title": "定时迭代复核与恢复条件 · 2026-12-05", "category": "定时任务", "type": "automation-review", "date": "2026-12-05", "summary": "复核 Agent 2、3、4 的三种停点，记录恢复验收、PK 补证安排及独立部署核验条件。" },
   { "id": "agent-2-automation-recovery-v1", "title": "Agent 2 Axiom Atlas · 定时任务恢复 v1", "category": "定时任务", "type": "automation-setup", "date": "2026-12-05", "summary": "全英文恢复提示词。确认并注册唯一的三小时任务，安排有人在场的 v2 真实读屏验收。" },
   { "id": "agent-3-automation-recovery-v1", "title": "Agent 3 NUMINA · 定时任务恢复 v1", "category": "定时任务", "type": "automation-setup", "date": "2026-12-05", "summary": "全英文恢复提示词。启用持久定时器，保留 v2 记录，继续执行部署补证 v3。" },

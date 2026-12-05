@@ -222,6 +222,13 @@
       "publishedDate": "2026-12-05",
       "baselineSha": "057c5bb7983a33aa3a6353373044d8f08e6093b8",
       "sha256": "4b2a201bb059c936aee1529f252ae9b63abd429ae1c17e7efce6108a942565c0"
+    },
+    {
+      "versionNumber": 4,
+      "title": "Preserve exact fraction positions when changing number-line partitions",
+      "publishedDate": "2026-12-05",
+      "baselineSha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+      "sha256": "13ddcdb2b4cc6301982e45406c1aeeeee5b3e11d3b2213d0e3eab55179b56a4d"
     }
   ],
   "5": [
