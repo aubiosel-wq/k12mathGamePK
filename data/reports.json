@@ -2,6 +2,7 @@
   { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
   { "id": "agent-4-antigravity-schedule-v1", "title": "Agent 4 PRISMIA · Antigravity 定时试跑 v1", "category": "定时任务", "type": "automation-setup", "date": "2026-12-03", "summary": "可直接复制到原开发会话的英文配置。每 3 小时读订阅，固定 Gemini 4 Carbon High，记录真实触发和部署证据。" },
   { "id": "agent-automation-setup-v1", "title": "七个 Agent 的英文定时任务配置 · v1", "category": "定时任务", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份独立的定时任务配置，含固定订阅、版本校验、复测与发布规则。" },
+  {"id":"production-watch-2026-12-05-mathlands-v21","title":"Mathlands 11 年级可复现模拟 v21 生产复验","category":"生产复验","type":"production-review","date":"2026-12-05","summary":"两个种子的模拟与精确参照通过。附单侧与双侧英文 v22。"},
   {"id":"production-watch-2026-12-05-mathlands-v20","title":"Mathlands 11 年级精确随机化 v20 生产复验","category":"生产复验","type":"production-review","date":"2026-12-05","summary":"20 种平衡分配和双侧边界通过。附模拟对照英文 v21。"},
   {"id":"production-watch-2026-12-05-mathlands-v19","title":"Mathlands 12 年级观测计数 v19 生产复验","category":"生产复验","type":"production-review","date":"2026-12-05","summary":"五条读数的计数与 88 边界通过。附随机化尾部实验英文 v20。"},
   {"id":"production-watch-2026-12-05-mathlands-v18","title":"Mathlands 12 年级正态分布尾部 v18 生产复验","category":"生产复验","type":"production-review","date":"2026-12-05","summary":"中心、双尾与单尾验收通过。英文 v19 加入观察计数对照。"},

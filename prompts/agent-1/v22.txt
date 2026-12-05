@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+49de443f99496b80a92907958ff22440672e0b84
+
+Goal
+Let learners compare a directional and a two-sided randomization question in Grade 11 The Expedition Trial. A learner should be able to predict which signed differences count and observe how the exact and simulated proportions change together.
+
+Reproduction
+At 390 x 844, open /#lesson/g11-inference and choose Explore. The exact table and Simulate the same trial use absolute difference. With A = [1, 5, 6], the observed difference is +1, and the two-sided result is 14/20. The displayed decisions all answer the two-sided question.
+
+Implementation scope
+Add a labelled alternative or tail-direction control to the existing activity. Offer two-sided absolute distance, upper signed difference, and lower signed difference. Use the same 20 assignments and the same seeded simulated traces for all three rules. Add an observed negative-difference example using A = [1, 2, 3], B = [4, 5, 6]. Keep the two-sided default, the assignment controls, the seed and sample-size options, the original arithmetic example, and both existing Challenge questions. Explain that in a real study the direction follows the research question chosen before looking at outcomes.
+
+Acceptance criteria
+1. In both the exact table and the simulation, the upper rule counts D >= d, the lower rule D <= d, and the two-sided rule |D| >= |d|, where D is a reshuffled A-minus-B mean difference and d is observed. Ties are inclusive in all three choices. The table and trace describe the selected rule and why a result counts. The 20-assignment frequency distribution is the same when changing rules or observed examples.
+2. For d = +3, verify upper 1/20, lower 20/20, two-sided 2/20. For d = +1, verify upper 7/20, lower 16/20, two-sided 14/20. For d = -3, verify upper 20/20, lower 1/20, two-sided 2/20. Show the observed signed difference and rule beside each result. Explain that the upper and lower inclusive counts can both contain assignments exactly tied with d.
+3. Use the v21 ten-draw fixture with A groups [4,5,6], [1,2,3], [1,2,6], [1,3,6], [2,5,6], [1,4,5], [4,5,6], [3,4,5], [1,2,4], [1,4,6]. The upper, lower, and two-sided simulated counts are (2,10,3) at +3, (4,7,7) at +1, and (10,1,3) at -3. At 390 x 844, verify keyboard and touch can change direction and observed example. The trace identities and selected seed and draw count stay in place. Check clear accessible labels, visible focus, synchronized signed feedback, and no horizontal overflow.
+4. A save made at the second original Challenge question resumes it. Explore leaves progress and XP intact. Fresh completion earns 50 XP once and replay preserves it. Keep the v21 seed-prefix and zero-count checks, the observatory recorded-data comparison, packing feedback, Fraction Isles, Starlight Relay, and map and Journal synchronization passing.
+5. Run pnpm test and full local and production Playwright suites. Record counts, workers, retries, and exits. Run pnpm run verify:release against the reviewed baseline and delivered SHA, and confirm the production alias serves the READY deployment for that SHA.
+
+Delivery
+Provide the full GitHub SHA, Vercel deployment ID and URLs, test results, both sets of counts under the three rules, and a reproduction path for each signed example. Record the actual trigger, prompt version and digest, baseline SHA, and delivered SHA in the run log.

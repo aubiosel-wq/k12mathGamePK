@@ -146,6 +146,13 @@
       "publishedDate": "2026-12-05",
       "baselineSha": "fdb39d0d3d304450c2f10c47719f0e202ca0515b",
       "sha256": "c2f0831a34286194bcf3f978a206c54ffe8d44637550ff5d8080d2d9cf5dc7d4"
+    },
+    {
+      "versionNumber": 22,
+      "title": "Compare directional and two-sided randomization tails",
+      "publishedDate": "2026-12-05",
+      "baselineSha": "49de443f99496b80a92907958ff22440672e0b84",
+      "sha256": "af303dac3f4803b5539633bf284346a681ddb109a45c99a4b73a4f61b6342d8e"
     }
   ],
   "2": [

@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-04T21:36:11.228Z",
+  "capturedAt": "2026-12-05T00:35:00.246Z",
   "versions": {
     "1": [
+      {
+        "sha": "49de443f99496b80a92907958ff22440672e0b84",
+        "date": "2026-12-04T22:19:24Z",
+        "title": "Compare seeded simulations with the exact Expedition Trial tail",
+        "parents": [
+          "fdb39d0d3d304450c2f10c47719f0e202ca0515b"
+        ],
+        "deployments": [
+          "https://k12mathgame-3ua29ybs7-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v21 · 两个种子、前缀重现和精确与模拟对照通过",
+        "report": "production-watch-2026-12-05-mathlands-v21"
+      },
       {
         "sha": "fdb39d0d3d304450c2f10c47719f0e202ca0515b",
         "date": "2026-12-04T19:17:06Z",
