@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-05T00:35:00.246Z",
+  "capturedAt": "2026-12-05T03:40:16.650Z",
   "versions": {
     "1": [
+      {
+        "sha": "60bae18728cf9defa31d8fca48436c66766e053f",
+        "date": "2026-12-05T01:16:41Z",
+        "title": "Compare directional tails in the Expedition Trial",
+        "parents": [
+          "49de443f99496b80a92907958ff22440672e0b84"
+        ],
+        "deployments": [
+          "https://k12mathgame-ano4umqam-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v22 · 三个有符号观察值、三种尾部规则与真实旧档通过",
+        "report": "production-watch-2026-12-05-mathlands-v22"
+      },
       {
         "sha": "49de443f99496b80a92907958ff22440672e0b84",
         "date": "2026-12-04T22:19:24Z",
@@ -1040,6 +1054,30 @@
       }
     ],
     "3": [
+      {
+        "sha": "6a6ac9e7fe8c93566ca5964051fbc4f277313a03",
+        "date": "2026-12-05T02:52:27Z",
+        "title": "feat(release): emit /.well-known/pk-release.json from Vercel production metadata",
+        "parents": [
+          "bfe329648efd6f5ca964fbef8bac43388f1ff317"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/2stXSNCtTAcDjEbVngW7YYCafERF"
+        ],
+        "pending": true,
+        "stage": "生产待核验",
+        "note": "提示词 v3 · 手动恢复发布构建标记，本地与公开生产均 13/13，待部署归属和实际定时触发",
+        "report": "production-watch-2026-12-05-numina-v3",
+        "sourceReview": {
+          "status": "passed",
+          "lockedInstall": true,
+          "graphCheck": true,
+          "build": true,
+          "markerGeneration": true,
+          "fullLocalBrowserPassed": 13,
+          "fullLocalBrowserTotal": 13
+        }
+      },
       {
         "sha": "bfe329648efd6f5ca964fbef8bac43388f1ff317",
         "date": "2026-12-01T21:44:53Z",

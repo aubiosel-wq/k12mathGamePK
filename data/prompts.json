@@ -153,6 +153,13 @@
       "publishedDate": "2026-12-05",
       "baselineSha": "49de443f99496b80a92907958ff22440672e0b84",
       "sha256": "af303dac3f4803b5539633bf284346a681ddb109a45c99a4b73a4f61b6342d8e"
+    },
+    {
+      "versionNumber": 23,
+      "title": "Visualize signed randomization tails and shared threshold ties",
+      "publishedDate": "2026-12-05",
+      "baselineSha": "60bae18728cf9defa31d8fca48436c66766e053f",
+      "sha256": "5dca44940158b9decc480f883cd5af0855cba4bd2ab59bb7e6e8e6300a0fd5dd"
     }
   ],
   "2": [

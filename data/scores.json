@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "49de443f99496b80a92907958ff22440672e0b84",
+      "sha": "60bae18728cf9defa31d8fca48436c66766e053f",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "可复现随机化模拟",
+      "stage": "方向性随机化比较",
       "status": "通过",
       "thisReview": true
     },

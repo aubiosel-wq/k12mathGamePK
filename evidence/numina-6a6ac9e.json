@@ -1,0 +1,82 @@
+{
+  "publicMarker": {
+    "schemaVersion": 1,
+    "repositoryUrl": "https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh",
+    "productionUrl": "https://k12math-orchcarbonhigh.vercel.app/",
+    "sourceCommit": "6a6ac9e7fe8c93566ca5964051fbc4f277313a03",
+    "deploymentId": "dpl_2stXSNCtTAcDjEbVngW7YYCafERF",
+    "deploymentUrl": "https://k12math-orchcarbonhigh-hohy6sueq-mkey1588-glitchs-projects.vercel.app"
+  },
+  "markerSha256": "897f6d905c74942f5dc165444f85d28dfa40d4fcb94d4a4a68c04a631ac5841f",
+  "markerHttpStatus": 200,
+  "previewMarkerAbsent": true,
+  "files": [
+    {
+      "path": "/",
+      "sha256": "34bdb2d12d3742acf5f5cbdb92e59cf4300d1ea58a0de41215bdc8529775140f",
+      "matches": true
+    },
+    {
+      "path": "/assets/index-8BRUj-2N.css",
+      "sha256": "cf5829e587312bbd086d948abd81f20fbd9e4852660798a4eaba9fbc2dca6d2a",
+      "matches": true
+    },
+    {
+      "path": "/assets/index-DPYXYUCJ.js",
+      "sha256": "18d6c78ed2001c73171011cc923eb9090978a1731993013ab9427e1f250372a6",
+      "matches": true
+    }
+  ],
+  "fingerprint": "2cb8287f99d1f7b5d2debbe49557f2d9916caa5f1f5fc6650bb9e827753a1b88",
+  "entryAssets": 2,
+  "checkedAt": "2026-12-05T03:41:05.467Z",
+  "sourceSha": "6a6ac9e7fe8c93566ca5964051fbc4f277313a03",
+  "digestMatchesLockedGeneration": true,
+  "lockedInstall": true,
+  "graphCheck": {
+    "nodes": 24,
+    "edges": 52,
+    "exactIntegral0to3": 4.65,
+    "exitCode": 0
+  },
+  "build": {
+    "exitCode": 0
+  },
+  "productionFingerprintAfter": "2cb8287f99d1f7b5d2debbe49557f2d9916caa5f1f5fc6650bb9e827753a1b88",
+  "tests": {
+    "local": {
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "workers": 1,
+      "retries": 0,
+      "exitCode": 0,
+      "durationMs": 32069
+    },
+    "production": {
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "workers": 1,
+      "retries": 0,
+      "exitCode": 0,
+      "durationMs": 37700
+    }
+  },
+  "attribution": {
+    "status": "pending",
+    "aliasError": "authorization",
+    "immutableMarkerHttpStatus": 401,
+    "githubStatus": "https://vercel.com/mkey1588-glitchs-projects/k12math-orchcarbonhigh/2stXSNCtTAcDjEbVngW7YYCafERF"
+  },
+  "delivery": {
+    "trigger": "manual",
+    "startedAt": "2026-12-05T11:43:47+09:00",
+    "promptVersion": 3,
+    "promptDigest": "cc8d5bce3633fa35d767842ac383c8a23a7d2e1eef8546e702009da6ae9adb38",
+    "receipt": "https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh/commit/6a6ac9e7fe8c93566ca5964051fbc4f277313a03#commitcomment-213509897",
+    "actualScheduledRecoveryReceipt": "pending"
+  }
+}

@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands in the original development workspace and recurring job.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+60bae18728cf9defa31d8fca48436c66766e053f
+
+Goal
+Add a signed dot plot to Grade 11 The Expedition Trial so a learner can see which of the 20 assignments count under the selected rule and identify the assignments exactly on its boundary.
+
+Reproduction
+At 390 x 844, open /#lesson/g11-inference and select Explore. Pick A = [1, 5, 6] and switch between Upper, Lower and Two-sided. The table and simulation correctly show exact counts of 7/20, 16/20 and 14/20. The current explanation says that both one-sided rules count ties at d = +1. Locate those ties in the table and compare them with the two boundary values in the two-sided rule.
+
+Implementation scope
+Render a compact signed plot from the existing frequency rows. Each dot represents one equally likely assignment, stacked at its signed difference D. Place zero between the negative and positive values and identify the selected boundary or boundaries. Distinguish counted assignments and threshold ties with a visible cue beyond color and a concise accessible description. Keep the exact table and seeded simulation linked to the existing rule, observed assignment and count calculation. Explain the overlap of inclusive one-sided counts using the currently selected comparison. Keep the two-sided default, original arithmetic example, both Challenge questions, seed and draw options, and saved progress behavior.
+
+Acceptance criteria
+1. The plot always has 20 assignments at the existing ten signed difference values. Its count agrees with the exact table and simulation reference. Upper uses D >= d, lower uses D <= d, and two-sided uses |D| >= |d|. Report the signed boundaries and label included ties. Keep correspondence between the plotted points and the table frequencies when switching the rule or observed example.
+2. At d = +1, verify 7/20 upper, 16/20 lower and 14/20 two-sided. Show that the three assignments with D = +1 are in both inclusive one-sided counts, so 7 + 16 = 20 + 3. In two-sided mode identify both D = -1 and D = +1 as boundary values, with three assignments each. At d = +3, verify 1/20 upper, 20/20 lower and 2/20 two-sided. At d = -3, verify 20/20 upper, 1/20 lower and 2/20 two-sided.
+3. At 390 x 844, use keyboard and touch to change all three rules and observed examples. Check visible focus, stable controls, accessible labels and summary, and no horizontal overflow. Switching the plot state keeps the selected reshuffle, seed, draw count and draw identities. The fixed v22 ten-draw fixture and the Seed 2 negative lower case of 0/10 with exact 1/20 remain correct.
+4. Open a real pre-release save at Challenge question two. Explore, return to the challenge, and finish and replay. Check the original challenge and XP history, with 50 XP attributed once for a fresh completion. Keep the normal curve, packing, Fraction Isles, Starlight Relay, Map and Journal regressions passing.
+5. Run pnpm install --frozen-lockfile, pnpm test, and the full local and production Playwright suites. Report worker count, retries, totals and exits. Run pnpm run verify:release with this baseline and the delivered SHA and confirm the READY production alias matches that SHA.
+
+Delivery
+Record the actual trigger, pinned prompt version and digest, full GitHub SHA, production URL, immutable deployment URL and deployment ID. Give the nine exact counts, the tie explanation, a mobile keyboard and touch reproduction, and test results. Mark the version complete after the public release and required checks pass.
