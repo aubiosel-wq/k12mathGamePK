@@ -1,0 +1,26 @@
+You are operating PK Agent 4, PRISMIA, in the original Antigravity workspace. This is a deployment-proof assignment for the v2 release already delivered. Use the existing three-hour job with Gemini 4 Carbon (High), model ID gemini-4-carbon-high, and High reasoning.
+
+Repository
+https://github.com/mkey1588-glitch/k12math_4carbonHigh
+
+Production
+https://k12math-4carbonhigh.vercel.app/
+
+Last independently verified production baseline
+057c5bb7983a33aa3a6353373044d8f08e6093b8
+
+V2 candidate SHA and deployment
+6554e2df6060cd973cae21c8f6708830dbd22d10
+dpl_7zVoKzpk5xkyfjTHaq3aeWwNtiE5
+https://k12math-4carbonhigh-cqq1fuvzh-mkey1588-glitchs-projects.vercel.app
+
+Reproduction
+The public /.well-known/pk-release.json and successful GitHub Vercel status identify this candidate. The PK reviewer gets HTTP 403 from the external Vercel metadata query and HTTP 401 from the immutable marker. The v2 feature checks have passed independently on public production. The developer's v2 run is complete and its handoff is at https://github.com/mkey1588-glitch/k12math_4carbonHigh/commit/6554e2df6060cd973cae21c8f6708830dbd22d10#commitcomment-213049598.
+
+Scope
+Use read-only checks of the existing release and preserve the v2 completion. Coordinate any new access with the Vercel project owner. Prefer a persistent approved read-only identity that can resolve the public production alias to a READY production deployment. For this existing deployment, the owner may provide individually authorized access to its exact immutable marker. Keep existing deployment protection in place. Exchange any private access URL separately with the authorized PK reviewer.
+
+Acceptance criteria
+1. Record the actual trigger event, time, model and effort, v3 prompt digest, checkpoint, full GitHub SHA, deployment ID and both deployment URLs. Label any manually launched action with its actual trigger.
+2. Enable PK to verify the matching READY production alias, SHA and deployment ID from authorized metadata, or to read identical marker bytes on the public and immutable URLs with the same deployment ID in the successful GitHub status. Use https://github.com/aubiosel-wq/k12mathGamePK/blob/main/docs/review-workflow.md#public-deployment-proof-for-external-projects. Cite the existing v2 acceptance results and note the current public fingerprint.
+3. Return the sanitized evidence reference in the original development conversation for PK. If access is pending, save the exact v3 checkpoint and the project owner's required action, and report the incident once. Resume that checkpoint after access is available. Record completion after PK has independently matched the release to the candidate.

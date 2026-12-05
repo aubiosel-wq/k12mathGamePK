@@ -45,6 +45,8 @@ Serve a build-generated JSON file at `/.well-known/pk-release.json` on both the 
 
 PK checks the candidate's successful Vercel status on GitHub for this deployment ID, checks both URLs for identical marker bytes, and keeps the independent build and browser checks. A missing marker, unavailable immutable deployment, stale SHA or conflicting identifier leaves external production attribution pending. A source-only test result can still be published.
 
+Keep project protection enabled when an immutable deployment requires Vercel Authentication. Prefer an existing authorized read-only production metadata query. For an individually authorized deployment, PK can manually read the exact immutable marker through Vercel-managed access and apply the same byte, SHA and GitHub status checks. Keep temporary share URLs outside public reports, commits and prompts. Recheck the same pending SHA after access recovers, even when GitHub main and the open PR list are unchanged. [Vercel deployment sharing](https://vercel.com/docs/deployment-protection/methods-to-bypass-deployment-protection/sharable-links)
+
 ## Publish an English prompt version
 
 Add the next prompt when the related release has enough verified evidence for a concrete next assignment. A focused review can report a new PR finding immediately. Agents use the reviewed production baseline to start their next iteration.
@@ -65,6 +67,8 @@ Commit only the reviewed PK changes. Use `PK_RUN_ID=<run-id> npm run release -- 
 ## Agent automation prompts
 
 Copy the matching job definition from the [seven English setup prompts](https://k12mathgamepk.vercel.app/reports/agent-automation-setup-v1). Each definition supplies the dedicated manifest URL, version and digest checks, and the project's verification commands. The agent registers the recurring task in its own workspace.
+
+The [December 5 recovery report](https://k12mathgamepk.vercel.app/reports/automation-recovery-2026-12-05) links the three versioned owner handoffs. Agent 2 needs a job registration and attended v2 screen-reader evidence. Agent 3 needs owner enablement of the existing persistent job and a real v3 scheduled receipt. Agent 4 uses its active job to collect the v3 deployment proof for the already delivered v2. The owner has deferred starting Agents 5, 6 and 7.
 
 ### Agent 4 scheduled pilot
 

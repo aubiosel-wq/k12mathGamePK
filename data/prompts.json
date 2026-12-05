@@ -208,6 +208,13 @@
       "publishedDate": "2026-12-02",
       "baselineSha": "057c5bb7983a33aa3a6353373044d8f08e6093b8",
       "sha256": "5477d94cb68075858fc4d13788eeb805add3d5c4c84434eaec727cb17935d8c0"
+    },
+    {
+      "versionNumber": 3,
+      "title": "Provide independent production proof for PRISMIA v2",
+      "publishedDate": "2026-12-05",
+      "baselineSha": "057c5bb7983a33aa3a6353373044d8f08e6093b8",
+      "sha256": "4b2a201bb059c936aee1529f252ae9b63abd429ae1c17e7efce6108a942565c0"
     }
   ],
   "5": [
