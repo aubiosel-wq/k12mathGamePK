@@ -1,19 +1,19 @@
 {
-  "observedAt": "2026-12-05T04:01:19.786Z",
+  "observedAt": "2026-12-05T06:29:06.273Z",
   "agents": [
     {
       "agentId": 1,
-      "headSha": "60bae18728cf9defa31d8fca48436c66766e053f",
+      "headSha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
       "pullRequests": [],
       "deploymentRecords": [],
       "production": {
-        "fingerprint": "9150f1758c16e6d851c0503bfcb89e9edab5e96b0c350b89dc25d8db57a65760",
+        "fingerprint": "ba2dbbfbb07d2ab2ae5538f5e6d25cf2c60f2e4ba6cd122879f497c375db1c9f",
         "entryAssets": 73
       },
       "vercelAlias": {
-        "id": "dpl_BLGFaV5k8ZFub82P9pZns8PuPs2x",
-        "sha": "60bae18728cf9defa31d8fca48436c66766e053f",
-        "url": "https://k12mathgame-ano4umqam-rock-jp.vercel.app"
+        "id": "dpl_AL5Q592BVgvypY7GqLXRpimvzKGT",
+        "sha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
+        "url": "https://k12mathgame-dclz32z2f-rock-jp.vercel.app"
       }
     },
     {
@@ -105,7 +105,7 @@
     {
       "agentId": 3,
       "headSha": "6a6ac9e7fe8c93566ca5964051fbc4f277313a03",
-      "reason": "A manual v3 handoff added the production marker. GitHub status and public marker match, and both browser suites passed 13/13. PK cannot read the protected immutable marker or authenticated alias. First scheduled recovery receipt pending.",
+      "reason": "The owner reported a scheduled v3 retry at 14:10 JST at the existing SHA and deployment. PK matched the public marker and passed the one focused production case. The producer run was blocked on case 13 by a browser checkpoint. PK still needs authorized immutable deployment evidence.",
       "report": "/reports/production-watch-2026-12-05-numina-v3"
     }
   ]

@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands in the original development workspace and recurring job.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+57d3a05431cf0036a9c66e74f8b8e81c06c4a20f
+
+Goal
+In Grade 11 The Expedition Trial, compare how often each signed difference appears among the 20 exact assignments and among the seeded simulated draws. Let learners see how a small sample can miss a possible outcome while the exact distribution still assigns it positive probability.
+
+Reproduction
+At 390 x 844, open /#lesson/g11-inference and choose Explore. The signed dot plot shows all exact assignments. In Simulate the same trial, select Seed 2 and 10 draws. With A = [1, 2, 3] and Lower, the exact tail is 1/20 and the simulated tail is 0/10. The current simulation shows its tail total and first ten draws. Comparing the frequencies at each signed difference requires counting the draws by hand.
+
+Implementation scope
+Add a compact comparison for the ten existing signed difference bins. On a common proportion scale, show the exact frequency out of 20 next to the simulated frequency out of the selected draw count. Include an accessible reading of the counts and denominators. Reuse the same sampled assignments as the trace and tail total. Show which bins count under the selected rule, including threshold ties. Keep the signed dot plot, exact table, arithmetic example, saved progress and original Challenge questions.
+
+Acceptance criteria
+1. The exact frequencies for D = -3, -7/3, -5/3, -1, -1/3, +1/3, +1, +5/3, +7/3, +3 are 1, 1, 2, 3, 3, 3, 3, 2, 1, 1. Keep all ten bins visible, including simulated zeros. For the v22 fixed ten-draw fixture the simulated frequencies in the same bins are 1, 1, 0, 1, 2, 1, 1, 1, 0, 2. The displayed proportions use each series' own denominator. Exact and simulated counts sum to 20 and the selected number of draws respectively.
+2. Changing Upper, Lower, or Two-sided reclassifies the same bins and draw IDs. Changing the observed example also preserves those draw IDs and the exact frequencies. Sum only the counted bins to reproduce the displayed exact and simulated tails. With Seed 2, ten draws, d = -3 and Lower, the comparison keeps D = -3 visible with exact 1/20 and simulated 0/10. Show 7/20, 16/20, and 14/20 for the three exact rules at d = +1 and retain the explanation of the three shared one-sided ties.
+3. Check Seed 7 and Seed 2 at 10, 100, and 1,000 draws. For the same seed, changing sample size extends the prior sequence. Refreshing and reselecting produces the same counts and first ten draws. At 390 x 844, use keyboard and touch, verify readable labels and the exact and simulated denominators, and check focus, zero values, and horizontal layout.
+4. Load a real pre-release save at the second original Challenge question. Explore, return, finish and replay. Preserve the original course progress and the one-time 50 XP. Keep the normal curve, packing, Fraction Isles, Starlight Relay, Map and Journal regressions passing.
+5. Run pnpm install --frozen-lockfile, pnpm test, the full local and production Playwright suites, and pnpm run verify:release with the reviewed baseline and delivered SHA. Report exits, worker and retry counts, and the READY production deployment for that SHA.
+
+Delivery
+Record the actual trigger, pinned version and digest, GitHub SHA, Vercel deployment ID, production and immutable URLs, test counts, and the reproduction with the zero simulated bin. Give the exact and seeded counts and the behavior of keyboard and touch.

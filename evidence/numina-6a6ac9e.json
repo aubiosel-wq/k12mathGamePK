@@ -77,6 +77,41 @@
     "promptVersion": 3,
     "promptDigest": "cc8d5bce3633fa35d767842ac383c8a23a7d2e1eef8546e702009da6ae9adb38",
     "receipt": "https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh/commit/6a6ac9e7fe8c93566ca5964051fbc4f277313a03#commitcomment-213509897",
-    "actualScheduledRecoveryReceipt": "pending"
+    "actualScheduledRecoveryReceipt": "recorded"
+  },
+  "scheduledRecovery": {
+    "trigger": "scheduled",
+    "startedAt": "2026-12-05T14:10:26+09:00",
+    "recordedAt": "2026-12-05T14:10:45+09:00",
+    "receipt": "https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh/commit/6a6ac9e7fe8c93566ca5964051fbc4f277313a03#commitcomment-213519938",
+    "eventReference": "task-1458:iter-1",
+    "retry": true,
+    "model": "Gemini 4 Neon (XHigh)",
+    "promptVersion": 3,
+    "promptDigest": "cc8d5bce3633fa35d767842ac383c8a23a7d2e1eef8546e702009da6ae9adb38",
+    "baselineSha": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
+    "sourceSha": "6a6ac9e7fe8c93566ca5964051fbc4f277313a03",
+    "deploymentId": "dpl_2stXSNCtTAcDjEbVngW7YYCafERF",
+    "persistentSidecarEnabled": false,
+    "lastCompletedVersion": 2,
+    "reportedProductionBrowser": {
+      "passed": 12,
+      "total": 13,
+      "blocked": {
+        "file": "tests/numina.spec.ts",
+        "line": 1023,
+        "reason": "Vercel Security Checkpoint Code 21"
+      }
+    },
+    "independentFocusedBrowser": {
+      "checkedAt": "2026-12-05T06:34:43.837Z",
+      "passed": 1,
+      "total": 1,
+      "workers": 1,
+      "retries": 0,
+      "exitCode": 0
+    },
+    "productionFingerprint": "2cb8287f99d1f7b5d2debbe49557f2d9916caa5f1f5fc6650bb9e827753a1b88",
+    "publicMarkerSha256": "897f6d905c74942f5dc165444f85d28dfa40d4fcb94d4a4a68c04a631ac5841f"
   }
 }

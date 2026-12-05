@@ -160,6 +160,13 @@
       "publishedDate": "2026-12-05",
       "baselineSha": "60bae18728cf9defa31d8fca48436c66766e053f",
       "sha256": "5dca44940158b9decc480f883cd5af0855cba4bd2ab59bb7e6e8e6300a0fd5dd"
+    },
+    {
+      "versionNumber": 24,
+      "title": "Compare the exact and simulated signed-difference distributions",
+      "publishedDate": "2026-12-05",
+      "baselineSha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
+      "sha256": "c85eda4cc81a5ed1556c6d32fb7fa57506ba0344e9bce82fb77680b175dba8e3"
     }
   ],
   "2": [

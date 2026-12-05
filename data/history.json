@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-05T03:40:16.650Z",
+  "capturedAt": "2026-12-05T06:32:28.144Z",
   "versions": {
     "1": [
+      {
+        "sha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
+        "date": "2026-12-05T04:23:00Z",
+        "title": "Plot signed Expedition Trial assignments and boundary ties",
+        "parents": [
+          "60bae18728cf9defa31d8fca48436c66766e053f"
+        ],
+        "deployments": [
+          "https://k12mathgame-dclz32z2f-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "report": "production-watch-2026-12-05-mathlands-v23",
+        "note": "提示词 v23 · 有符号点图、九组尾部计数与真实旧档通过"
+      },
       {
         "sha": "60bae18728cf9defa31d8fca48436c66766e053f",
         "date": "2026-12-05T01:16:41Z",
@@ -1066,7 +1080,7 @@
         ],
         "pending": true,
         "stage": "生产待核验",
-        "note": "提示词 v3 · 手动恢复发布构建标记，本地与公开生产均 13/13，待部署归属和实际定时触发",
+        "note": "提示词 v3 · 手动交付构建标记并收到 14:10 JST 定时重试回执，待授权确认固定部署。",
         "report": "production-watch-2026-12-05-numina-v3",
         "sourceReview": {
           "status": "passed",

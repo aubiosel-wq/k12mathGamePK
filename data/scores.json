@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "60bae18728cf9defa31d8fca48436c66766e053f",
+      "sha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "方向性随机化比较",
+      "stage": "有符号随机化点图",
       "status": "通过",
       "thisReview": true
     },
