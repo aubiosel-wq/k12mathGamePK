@@ -113,5 +113,31 @@
     },
     "productionFingerprint": "2cb8287f99d1f7b5d2debbe49557f2d9916caa5f1f5fc6650bb9e827753a1b88",
     "publicMarkerSha256": "897f6d905c74942f5dc165444f85d28dfa40d4fcb94d4a4a68c04a631ac5841f"
+  },
+  "laterScheduledVerification": {
+    "trigger": "scheduled",
+    "startedAt": "2026-12-06T13:06:00+09:00",
+    "eventReference": "task-1488:iter-8",
+    "receipt": "https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh/commit/6a6ac9e7fe8c93566ca5964051fbc4f277313a03#commitcomment-213519938",
+    "receiptUpdatedAt": "2026-12-06T04:09:09Z",
+    "promptVersion": 3,
+    "promptDigest": "cc8d5bce3633fa35d767842ac383c8a23a7d2e1eef8546e702009da6ae9adb38",
+    "sourceSha": "6a6ac9e7fe8c93566ca5964051fbc4f277313a03",
+    "deploymentId": "dpl_2stXSNCtTAcDjEbVngW7YYCafERF",
+    "reportedProductionBrowser": {
+      "passed": 13,
+      "total": 13
+    },
+    "persistentSidecarEnabled": false,
+    "lastCompletedVersion": 2,
+    "pkPublicRecheck": {
+      "at": "2026-12-10T10:27:59.336Z",
+      "productionFingerprint": "2cb8287f99d1f7b5d2debbe49557f2d9916caa5f1f5fc6650bb9e827753a1b88",
+      "markerSha256": "897f6d905c74942f5dc165444f85d28dfa40d4fcb94d4a4a68c04a631ac5841f",
+      "sourceSha": "6a6ac9e7fe8c93566ca5964051fbc4f277313a03",
+      "deploymentId": "dpl_2stXSNCtTAcDjEbVngW7YYCafERF",
+      "promptVersion": 3,
+      "promptDigest": "cc8d5bce3633fa35d767842ac383c8a23a7d2e1eef8546e702009da6ae9adb38"
+    }
   }
 }

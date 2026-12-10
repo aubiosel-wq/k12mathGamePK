@@ -167,6 +167,13 @@
       "publishedDate": "2026-12-05",
       "baselineSha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
       "sha256": "c85eda4cc81a5ed1556c6d32fb7fa57506ba0344e9bce82fb77680b175dba8e3"
+    },
+    {
+      "versionNumber": 25,
+      "title": "Compare two simulated tail estimates and their signed errors",
+      "publishedDate": "2026-12-10",
+      "baselineSha": "faf1bf7675457b62b00f296d64fc8e9a80ff4ea5",
+      "sha256": "ffce73e4916153203d928e7c628ab9af543c44ac20d9eac1926740c9424c0547"
     }
   ],
   "2": [

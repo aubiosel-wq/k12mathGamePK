@@ -1,19 +1,19 @@
 {
-  "observedAt": "2026-12-05T06:29:06.273Z",
+  "observedAt": "2026-12-10T10:18:30.360Z",
   "agents": [
     {
       "agentId": 1,
-      "headSha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
+      "headSha": "faf1bf7675457b62b00f296d64fc8e9a80ff4ea5",
       "pullRequests": [],
       "deploymentRecords": [],
       "production": {
-        "fingerprint": "ba2dbbfbb07d2ab2ae5538f5e6d25cf2c60f2e4ba6cd122879f497c375db1c9f",
+        "fingerprint": "71b54c6883a0dcca6d6959e17a2ce9dce3b79e98a84287b26fe0042d61919d35",
         "entryAssets": 73
       },
       "vercelAlias": {
-        "id": "dpl_AL5Q592BVgvypY7GqLXRpimvzKGT",
-        "sha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
-        "url": "https://k12mathgame-dclz32z2f-rock-jp.vercel.app"
+        "id": "dpl_9rWuJuHa3MvG65pdVq2fTrbXCXWB",
+        "sha": "faf1bf7675457b62b00f296d64fc8e9a80ff4ea5",
+        "url": "https://k12mathgame-e4d4gdz7v-rock-jp.vercel.app"
       }
     },
     {
@@ -42,13 +42,13 @@
     },
     {
       "agentId": 4,
-      "headSha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+      "headSha": "b7d1190c767e189741cfbaf1fbaa94c4a54b3c63",
       "pullRequests": [],
       "deploymentRecords": [
-        "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/7zVoKzpk5xkyfjTHaq3aeWwNtiE5"
+        "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/9ydpkWDxp4WxtbsPXG944PJeSXqo"
       ],
       "production": {
-        "fingerprint": "5c7934fcce5fdaaadc9e91fbd432389c09e5bc96efa378bd598f76c99bce7e4b",
+        "fingerprint": "620fefb50326fd08f41954da5436652f01f5f4012e0ae85004be3bad8ad910b5",
         "entryAssets": 5
       },
       "productionProof": {
@@ -105,8 +105,14 @@
     {
       "agentId": 3,
       "headSha": "6a6ac9e7fe8c93566ca5964051fbc4f277313a03",
-      "reason": "The owner reported a scheduled v3 retry at 14:10 JST at the existing SHA and deployment. PK matched the public marker and passed the one focused production case. The producer run was blocked on case 13 by a browser checkpoint. PK still needs authorized immutable deployment evidence.",
+      "reason": "Owner receipt updated December 6. The scheduled v3 retry passed all 13 public production browser tests at the same SHA and deployment. PK reconfirmed the public marker and stable fingerprint December 10. Immutable deployment authorization and owner enablement of the persistent task are pending.",
       "report": "/reports/production-watch-2026-12-05-numina-v3"
+    },
+    {
+      "agentId": 4,
+      "headSha": "b7d1190c767e189741cfbaf1fbaa94c4a54b3c63",
+      "reason": "Scheduled v4 at the expected model and effort. Locked source and public browser suites passed 7/7 each. The GitHub status and public marker agree, with immutable deployment HTTP 401 and external metadata HTTP 403.",
+      "report": "/reports/production-watch-2026-12-10-prismia-v4"
     }
   ]
 }

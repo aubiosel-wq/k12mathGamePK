@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-05T06:32:28.144Z",
+  "capturedAt": "2026-12-10T10:25:24.638Z",
   "versions": {
     "1": [
+      {
+        "sha": "faf1bf7675457b62b00f296d64fc8e9a80ff4ea5",
+        "date": "2026-12-05T07:25:34Z",
+        "title": "Compare exact and simulated Expedition Trial frequencies",
+        "parents": [
+          "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f"
+        ],
+        "deployments": [
+          "https://k12mathgame-e4d4gdz7v-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v24 · 两种种子三档抽样、十种有符号频数及真实旧档通过",
+        "report": "production-watch-2026-12-10-mathlands-v24"
+      },
       {
         "sha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
         "date": "2026-12-05T04:23:00Z",
@@ -1080,7 +1094,7 @@
         ],
         "pending": true,
         "stage": "生产待核验",
-        "note": "提示词 v3 · 手动交付构建标记并收到 14:10 JST 定时重试回执，待授权确认固定部署。",
+        "note": "提示词 v3 · 12 月 6 日定时回执的公开生产 13/13 通过，固定部署与持久任务待核对。",
         "report": "production-watch-2026-12-05-numina-v3",
         "sourceReview": {
           "status": "passed",
@@ -1247,6 +1261,29 @@
       }
     ],
     "4": [
+      {
+        "sha": "b7d1190c767e189741cfbaf1fbaa94c4a54b3c63",
+        "date": "2026-12-05T08:21:39Z",
+        "title": "feat: preserve exact fraction positions across number-line partitions (v4)",
+        "parents": [
+          "6554e2df6060cd973cae21c8f6708830dbd22d10"
+        ],
+        "deployments": [
+          "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/9ydpkWDxp4WxtbsPXG944PJeSXqo"
+        ],
+        "pending": true,
+        "stage": "生产待核验",
+        "report": "production-watch-2026-12-10-prismia-v4",
+        "note": "提示词 v4 · 原模型定时交付，数轴切分与公开回归通过，固定部署待只读授权。",
+        "sourceReview": {
+          "status": "passed",
+          "lockedInstall": true,
+          "curriculumCheck": true,
+          "build": true,
+          "localBrowserPassed": 7,
+          "unitPassed": 13
+        }
+      },
       {
         "sha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
         "date": "2026-12-03T12:33:26Z",

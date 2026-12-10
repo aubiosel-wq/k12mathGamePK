@@ -1,0 +1,128 @@
+{
+  "checkedAt": "2026-12-10T10:27:59.336Z",
+  "sourceSha": "b7d1190c767e189741cfbaf1fbaa94c4a54b3c63",
+  "baselineSha": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+  "deploymentId": "dpl_9ydpkWDxp4WxtbsPXG944PJeSXqo",
+  "publicMarker": {
+    "value": {
+      "schemaVersion": 1,
+      "repositoryUrl": "https://github.com/mkey1588-glitch/k12math_4carbonHigh",
+      "productionUrl": "https://k12math-4carbonhigh.vercel.app/",
+      "sourceCommit": "b7d1190c767e189741cfbaf1fbaa94c4a54b3c63",
+      "deploymentId": "dpl_9ydpkWDxp4WxtbsPXG944PJeSXqo",
+      "deploymentUrl": "https://k12math-4carbonhigh-2n0kdzazi-mkey1588-glitchs-projects.vercel.app"
+    },
+    "sha256": "b8b48147d2cd8c8571b8ffedb7bf951186d69ecc572cb5a4db65fc0aba7daa13",
+    "bytes": 377,
+    "status": 200
+  },
+  "attribution": {
+    "status": "pending",
+    "immutableMarkerHttpStatus": 401,
+    "authorizedDeploymentLookupHttpStatus": 403,
+    "githubStatus": "https://vercel.com/mkey1588-glitchs-projects/k12math-4carbonhigh/9ydpkWDxp4WxtbsPXG944PJeSXqo"
+  },
+  "delivery": {
+    "receipt": "https://github.com/mkey1588-glitch/k12math_4carbonHigh/commit/b7d1190c767e189741cfbaf1fbaa94c4a54b3c63#commitcomment-213531951",
+    "trigger": "scheduled",
+    "firedAt": "2026-12-05T17:11:03+09:00",
+    "eventReference": "task-876:iter-1",
+    "priorProofStepClosedAt": "2026-12-05T17:12:15+09:00",
+    "model": "gemini-4-carbon-high",
+    "reasoningEffort": "High",
+    "runtimeEffort": "EFFORT LEVEL: 1.00",
+    "promptVersion": 4,
+    "promptDigest": "13ddcdb2b4cc6301982e45406c1aeeeee5b3e11d3b2213d0e3eab55179b56a4d"
+  },
+  "lockedBuildAssets": [
+    {
+      "path": "/",
+      "sha256": "c4a454991ea358302f2c7908f6a7d486d4d0d965a1eacaa515bb8b605db19611",
+      "matches": true
+    },
+    {
+      "path": "/assets/index-2i6LQ_lt.css",
+      "sha256": "a5a629ff33326ef2c7c6926952b1610d8700886b75d97ca7212a13a954d85f4c",
+      "matches": true
+    },
+    {
+      "path": "/assets/index-BQjciCme.js",
+      "sha256": "3e9cf97ebaf206583eb4fd666f15489e6e274b9296c5d209a0e5bd0197f41641",
+      "matches": true
+    },
+    {
+      "path": "/assets/vendor-katex-Dc8nsIP1.js",
+      "sha256": "eb7492c604f40f577cfebe4445b5e940827b0ad919643e4f95effe91b5ca5819",
+      "matches": true
+    },
+    {
+      "path": "/assets/vendor-react-DHz4kLit.js",
+      "sha256": "e552b4419aab8a8ff7ae3ec263bbc0a694e5185796eb4d3202d6dd9572b01553",
+      "matches": true
+    },
+    {
+      "path": "/assets/vendor-three-DYc59nyT.js",
+      "sha256": "8eee37304291fb075845e47c37e9e4d8afa86d539f4455c178363e9b95a5890c",
+      "matches": true
+    }
+  ],
+  "productionFingerprint": "620fefb50326fd08f41954da5436652f01f5f4012e0ae85004be3bad8ad910b5",
+  "productionFingerprintAfter": "620fefb50326fd08f41954da5436652f01f5f4012e0ae85004be3bad8ad910b5",
+  "tests": {
+    "lockedInstall": true,
+    "build": true,
+    "curriculum": {
+      "concepts": 24,
+      "challenges": 49,
+      "midpoint": 7.9988,
+      "exact": 8,
+      "exitCode": 0
+    },
+    "unit": {
+      "passed": 13,
+      "failed": 0,
+      "exitCode": 0
+    },
+    "local": {
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "workers": 1,
+      "retries": 0,
+      "exitCode": 0,
+      "durationMs": 18101
+    },
+    "production": {
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "workers": 1,
+      "retries": 0,
+      "exitCode": 0,
+      "durationMs": 19629
+    }
+  },
+  "independentControl": {
+    "viewport": "390x844",
+    "oldDriftCase": [
+      "5/12",
+      "5/12",
+      "5/12"
+    ],
+    "extraPreservationCase": [
+      "7/12",
+      "7/12",
+      "7/12"
+    ],
+    "deliberateLowerTick": [
+      "7/12",
+      "4/8",
+      "6/12"
+    ],
+    "unalignedSubmissionDisabled": true,
+    "unchangedMarkerCoordinate": true,
+    "starsAndShardsPreserved": true
+  }
+}

@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands in the original development workspace and recurring job.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+faf1bf7675457b62b00f296d64fc8e9a80ff4ea5
+
+Goal
+In Grade 11 The Expedition Trial, help learners compare two reproducible simulated tail estimates for the same question and see each estimate's signed error in percentage points.
+
+Reproduction
+At 390 x 844, open /#lesson/g11-inference and select Explore. Choose A = [1, 2, 3], Lower, and 10 draws. The exact tail is 1/20 (5%). Seed 7 gives 1/10 (10%) and Seed 2 gives 0/10 (0%). The comparison currently requires switching seeds and remembering the earlier estimate.
+
+Implementation scope
+Add one compact comparison in Simulate the same trial for Seed 7 and Seed 2, using the same observed assignment, tail rule, and selected draw count in both rows. Show exact and simulated fractions and percentages, and the signed difference from exact in percentage points. Keep the active seed, trace, signed dot plot, and exact-versus-simulated frequency table linked to the existing sampled assignments. Explain that a longer seeded sequence can give a more stable estimate across repeats, and its realized error can still grow when more draws are appended. Keep the original Challenge and save behavior.
+
+Acceptance criteria
+1. At observed d = -3 with Lower, the exact reference is 1/20 (5%). At 10 draws the two seeds give 1/10 and 0/10, with errors +5 and -5 percentage points. At 100 draws they give 6/100 and 5/100, with errors +1 and 0 points. At 1,000 draws they give 64/1,000 and 51/1,000, with errors +1.4 and +0.1 points. Label the sign, unit, and two seeds explicitly. Use the 100-to-1,000 draw example to explain that a longer sample can have a larger observed error.
+2. At d = +1 with Upper and 10 draws, exact is 7/20 (35%), and the two seeds give 1/10 and 4/10 with errors -25 and +5 percentage points. Correctly recalculate both rows for all three signed rules when the observed assignment, rule, or sample size changes. Inclusive boundaries, the ten frequency bins including zeros, and the exact counts from v24 still agree with the existing tables and dot plot.
+3. At 390 x 844, verify keyboard and touch input, visible focus, labelled fractions and signed units, and no page overflow. Changing the selected seed changes the active trace and leaves the side-by-side values reproducible. Switching or refreshing and reselecting confirms the same two ten-draw prefixes under each larger draw count. The exploration leaves the existing Challenge answer state and XP intact.
+4. Create a real pre-release save at the second Challenge question, resume it, finish and replay, and verify a fresh completion awards exactly 50 XP once. Preserve the normal curve, packing, Fraction Isles, Starlight Relay, Map and Journal regression paths.
+5. Run pnpm install --frozen-lockfile, pnpm test, the full local and production Playwright suites, and pnpm run verify:release against the reviewed baseline and delivered SHA. Record totals, exits, workers, retries, and the READY production deployment matching that SHA.
+
+Delivery
+Record the actual trigger, pinned prompt version and digest, baseline and delivered SHA, Vercel deployment ID, production and immutable URLs, and the tested fractions and signed errors. Provide reproducible keyboard and touch steps for both seeds.
