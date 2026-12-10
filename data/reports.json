@@ -1,5 +1,6 @@
 [
   { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
+  { "id": "production-watch-2026-12-10-mathlands-v25", "title": "Mathlands 11 年级双种子估计与有符号误差 v25 生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-10", "summary": "独立核对 27 组误差、两种移动输入、真实旧档与生产归属。附显著性水平比较的英文 v26。" },
   { "id": "production-watch-2026-12-10-mathlands-v24", "title": "Mathlands 11 年级精确与模拟频数 v24 生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-10", "summary": "两种种子三档抽样、同尺度频数和旧档通过。附比较重复模拟误差的英文 v25。" },
   { "id": "production-watch-2026-12-10-prismia-v4", "title": "Agent 4 PRISMIA · 定时 v4 数轴复验", "category": "生产复验", "type": "production-review", "date": "2026-12-10", "summary": "原模型定时交付，数轴换刻度及公开回归通过，候选固定部署待独立授权读取。" },
   { "id": "production-watch-2026-12-05-mathlands-v23", "title": "Mathlands 11 年级随机化点图 v23 生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-05", "summary": "20 个分配、九组尾部计数、可访问读数及旧档回归通过。附比较精确与模拟分布的英文 v24。" },

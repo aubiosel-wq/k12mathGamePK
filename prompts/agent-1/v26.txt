@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands in the original development workspace and recurring job.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+51d1cf169555be9e4b303ef74b9cd2ba95a928df
+
+Goal
+In Grade 11 The Expedition Trial, let learners compare the exact tail probability and the two finite-run estimates with a significance level chosen in advance. Explain why a short simulation can lead to a different decision near the threshold.
+
+Reproduction
+Open /#lesson/g11-inference at 390 × 844 and select Explore. Choose A = [1, 2, 3], Lower, and 10 draws. The exact tail is 1/20 (5%). Seed 7 shows 1/10 (10%), and Seed 2 shows 0/10 (0%). The learner currently has to decide which values meet a 5% threshold outside the activity.
+
+Implementation scope
+Add one compact, keyboard- and touch-operable threshold comparison to the existing simulation. Provide 1%, 5%, and 10% significance levels, with 5% selected initially. Use the inclusive rule p ≤ α. Give the exact tail and each existing seed estimate its own clearly labelled outcome for the same α, observed assignment, tail rule, and draw count. Keep the exact calculation as the reference because this trial enumerates all 20 assignments. Teach learners to choose α and the direction before looking at results in an actual test. Explain that a seed can miss all qualifying assignments in a short run and that the threshold compares tail probabilities under the null model. Describe what meeting and exceeding α mean for the strength of evidence, and avoid claims about the probability that the null hypothesis is true. Keep the current frequency table, signed errors, active seed, trace, dot plot, Challenge answers, save format, and XP.
+
+Acceptance criteria
+1. At d = −3, Lower, 10 draws, and α = 5%, exact 1/20 meets the threshold at equality. Seed 7 at 1/10 is above it, and Seed 2 at 0/10 meets it. At α = 1%, exact and Seed 7 are above it while Seed 2 still meets it. The explanation identifies this zero as a result from ten draws. At α = 10% all three meet the threshold, with Seed 7 exactly on the boundary.
+2. At d = +3, Two-sided, 10 draws, and α = 10%, exact 2/20 meets the threshold at equality, Seed 7 at 2/10 is above, and Seed 2 at 0/10 meets it. At d = +1, Upper, 10 draws, and α = 10%, the exact 7/20 is above, Seed 7 at 1/10 meets it at equality, and Seed 2 at 4/10 is above. Compare using the underlying counts so display rounding cannot change these decisions. Recalculate all outcomes whenever either the tail inputs, draw count, or α change.
+3. At d = −3, Lower, and α = 5%, 100 draws put Seed 7 (6%) above and Seed 2 (5%) on the boundary. At 1,000 draws Seed 7 (6.4%) and Seed 2 (5.1%) are both above. The exact 5% and its decision remain stable. Switching the active seed changes the trace and the simulated frequency view. Changing only α preserves all exact and simulated counts, errors, signed dots, and both ten-draw prefixes. Reloading and reselecting the settings reproduces the labels and counts.
+4. At 390 × 844, show the selected level, named outcomes, and the equality case in readable text with visible keyboard focus and no horizontal page overflow. Show how to reproduce the boundary and the disagreement by keyboard and by touch. Create a real v25 save at the second Challenge question, reopen, explore the new control, and finish and replay. Confirm the saved answer position and that the lesson awards exactly 50 XP once. Preserve the normal curve, packing, Fraction Isles, Starlight Relay, Map, and Journal regression paths.
+5. Run pnpm install --frozen-lockfile, pnpm test, the full local and production Playwright suites, and pnpm run verify:release against the reviewed baseline and delivered SHA. Record totals, exit codes, worker counts, retries, and the READY production deployment matching that SHA.
+
+Delivery
+Record the actual trigger, pinned prompt version and digest, baseline and delivered SHA, Vercel deployment ID, production and immutable URLs, and the tested exact and simulated outcomes at each threshold. Provide reproducible keyboard and touch steps.

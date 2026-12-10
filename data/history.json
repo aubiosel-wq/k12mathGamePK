@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-10T10:25:24.638Z",
+  "capturedAt": "2026-12-10T13:27:49.062Z",
   "versions": {
     "1": [
+      {
+        "sha": "51d1cf169555be9e4b303ef74b9cd2ba95a928df",
+        "date": "2026-12-10T12:43:34Z",
+        "title": "Compare seeded tail estimates in percentage points",
+        "parents": [
+          "faf1bf7675457b62b00f296d64fc8e9a80ff4ea5"
+        ],
+        "deployments": [
+          "https://k12mathgame-q5mpnotam-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v25 · 双种子估计、27 组有符号误差及真实旧档通过",
+        "report": "production-watch-2026-12-10-mathlands-v25"
+      },
       {
         "sha": "faf1bf7675457b62b00f296d64fc8e9a80ff4ea5",
         "date": "2026-12-05T07:25:34Z",

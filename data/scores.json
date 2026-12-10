@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "faf1bf7675457b62b00f296d64fc8e9a80ff4ea5",
+      "sha": "51d1cf169555be9e4b303ef74b9cd2ba95a928df",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "精确与模拟频数比较",
+      "stage": "双种子估计与有符号误差",
       "status": "通过",
       "thisReview": true
     },
