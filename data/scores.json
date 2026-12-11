@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "51d1cf169555be9e4b303ef74b9cd2ba95a928df",
+      "sha": "7627b238e8336acbde18d89daef12a7ab7521643",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "双种子估计与有符号误差",
+      "stage": "显著性水平与双种子判定",
       "status": "通过",
       "thisReview": true
     },

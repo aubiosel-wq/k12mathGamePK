@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands in the original development workspace and recurring job.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+7627b238e8336acbde18d89daef12a7ab7521643
+
+Goal
+Add a short Grade 11 Expedition Trial activity in which the learner chooses the research question and significance level before revealing the observed result. Use the same observations to show why a directional question and a two-sided question can lead to different conclusions.
+
+Reproduction
+Open /#lesson/g11-inference at 390 × 844 and select Explore. Choose A = [4, 5, 6] and a 5% significance level. Upper gives an exact tail of 1/20 and meets the threshold at equality. Two-sided gives 2/20 and is above 5%. The current comparison shows the observations as soon as the exploration opens. The explanatory copy asks learners to choose the tail and level in advance.
+
+Implementation scope
+Add one optional Plan a test activity in the existing Explore flow. Present a fixed practice example with six randomly assigned scores. Offer a question about whether A scores higher, which uses Upper, and a question about whether the groups differ in either direction, which uses Two-sided. Offer 1%, 5%, and 10%. Ask the learner to select both choices and lock the plan. Then offer a separate reveal. Show the observed assignment and exact evidence only after reveal. Reuse the existing exact assignment model and inclusive threshold comparison. State the locked question, direction, level, observed difference, exact fraction and percentage, and the interpretation under the no-effect model. Provide a way to start a new plan and a way back to the existing simulation. Keep the existing free exploration, seed comparison, Challenge questions and XP.
+
+Acceptance criteria
+1. With a new plan, show the two questions and the three named levels. Requiring both choices prevents the learner from locking an incomplete plan and gives clear guidance. At this point the activity contains no visible or screen-reader-accessible observed assignment, difference, exact tail, or test decision. After locking, both choices stay fixed and the result remains hidden until the separate reveal. Starting a new plan clears both selections and hides the result again.
+2. For the higher-scores question at 5%, revealing A = [4, 5, 6] and B = [1, 2, 3] gives d = +3, the inclusive Upper tail 1/20 (5%), and a decision that meets α at equality. With the same scores and the either-direction question at 5%, count both boundary extremes to get 2/20 (10%), above α. Start another plan at 10% with the either-direction question and verify that 2/20 meets α at equality. For the higher-scores question at 1%, the exact 5% is above α. Derive all four outcomes from counts and the selected plan.
+3. Explain that each exact tail counts assignments at least as extreme under the selected direction and a no-effect model. The level and question are selected before examining the observed scores. Explain what meeting or exceeding the threshold says about the evidence against no effect and avoid statements about the probability that the no-effect hypothesis is true. The original simulation still reproduces the v26 exact and seeded threshold outcomes.
+4. At 390 × 844, complete the plan, lock, reveal, reset, and return to the existing exploration by keyboard and touch. Verify visible focus, accessible names and selection state, clear feedback after reveal, and no horizontal page overflow. Use a real v26 save at the second Challenge question, run the plan activity, finish, and replay. Verify the saved answer position and that this lesson awards exactly 50 XP once. Preserve the normal curve, packing, Fraction Isles, Starlight Relay, Map, and Journal regression paths.
+5. Run pnpm install --frozen-lockfile, pnpm test, the full local and production Playwright suites, and pnpm run verify:release against the reviewed baseline and delivered SHA. Record totals, exit codes, workers and retries, and the READY production deployment matching that SHA.
+
+Delivery
+Record the actual trigger, pinned prompt version and digest, baseline and delivered SHA, Vercel deployment ID, production and immutable URLs, and the four tested plan outcomes. Provide reproducible keyboard and touch steps from a new plan through reveal.

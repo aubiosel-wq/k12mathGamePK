@@ -181,6 +181,13 @@
       "publishedDate": "2026-12-10",
       "baselineSha": "51d1cf169555be9e4b303ef74b9cd2ba95a928df",
       "sha256": "528eb0cc4136ded2d76a3171a4618c9688670136d770ee34332d37380584673d"
+    },
+    {
+      "versionNumber": 27,
+      "title": "Plan the test before revealing the Expedition Trial result",
+      "publishedDate": "2026-12-11",
+      "baselineSha": "7627b238e8336acbde18d89daef12a7ab7521643",
+      "sha256": "abea3d2ac8a5b739887e95386bada3e670ac9e0633422f0f3ee3fc869e4528d1"
     }
   ],
   "2": [

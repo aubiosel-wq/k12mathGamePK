@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-10T13:27:49.062Z",
+  "capturedAt": "2026-12-11T01:26:35.883Z",
   "versions": {
     "1": [
+      {
+        "sha": "7627b238e8336acbde18d89daef12a7ab7521643",
+        "date": "2026-12-10T17:48:51Z",
+        "title": "Compare significance thresholds in the Expedition Trial",
+        "parents": [
+          "51d1cf169555be9e4b303ef74b9cd2ba95a928df"
+        ],
+        "deployments": [
+          "https://k12mathgame-g1rtzxyj2-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v26 · 81 组显著性水平判定、双种子对照与真实旧档通过",
+        "report": "production-watch-2026-12-11-mathlands-v26"
+      },
       {
         "sha": "51d1cf169555be9e4b303ef74b9cd2ba95a928df",
         "date": "2026-12-10T12:43:34Z",
