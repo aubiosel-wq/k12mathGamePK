@@ -1,5 +1,6 @@
 [
   { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
+  { "id": "production-watch-2026-12-12-mathlands-v29", "title": "Mathlands 11 年级显著性判断练习 v29 生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-12", "summary": "独立核对 36 次判断、空答与误答反馈、4 次直接揭示以及旧档。附尾部计数的英文 v30。" },
   { "id": "production-watch-2026-12-11-mathlands-v28", "title": "Mathlands 11 年级负差值与下侧检验 v28 生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-11", "summary": "独立核对两个案例、36 次揭示、模拟回退和真实旧档。附自行判断阈值的英文 v29。" },
   { "id": "production-watch-2026-12-11-mathlands-v27", "title": "Mathlands 11 年级先制定检验方案 v27 生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-11", "summary": "独立核对锁定前的隐藏状态、12 次揭示、模拟回退和真实旧档。附负差值与下侧问题的英文 v28。" },
   { "id": "production-watch-2026-12-11-mathlands-v26", "title": "Mathlands 11 年级显著性水平与双种子判定 v26 生产复验", "category": "生产复验", "type": "production-review", "date": "2026-12-11", "summary": "独立核对 81 组阈值判定、移动操作、真实旧档与生产归属。附先定方案再揭示证据的英文 v27。" },

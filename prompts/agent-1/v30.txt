@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands in the original development workspace and recurring job.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+5d6a840e1d986fd7bc99a0b076108cbd4a70201e
+
+Goal
+Help Grade 11 learners use a signed frequency table to count at least as extreme assignments, turn that count into an exact tail probability, and make the significance decision themselves.
+
+Reproduction
+At 390 × 844 open /#lesson/g11-inference and choose Explore and Plan a test. Lock Case 2, the lower-scores question, and 5%. Practice the decision supplies d = −3 and p = 1/20 (5%), then lets the learner compare p with the locked level. The learner currently receives the exact tail count without having to derive it.
+
+Implementation scope
+Add one optional Count the tail action to the locked plan. Show the observed scores and difference, the locked tail rule and level, and a labelled frequency table showing how many of the 20 possible assignments give each signed difference D. Keep the qualifying count and exact p from the learner until they enter the correct number of assignments. Use the distribution already used by the existing simulation and plans. After a correct count, show which rows qualify, explain the inclusive boundary, express the count as a fraction over 20 and a percentage, and let the learner continue to the existing significance comparison for the same locked plan. Keep Reveal result and direct Practice the decision available. Keep the activity outside earned XP.
+
+Acceptance criteria
+1. In Case 2, Lower, and α = 5%, Count the tail shows d = −3, D ≤ −3, and the ten signed frequency rows with total 20. Before a correct count, the qualifying count, p-value and decision are absent from the visible and accessibility trees. Check an empty response, a decimal such as 1.5, and an out-of-range response such as 21. Give clear feedback requesting a whole number from 0 to 20. Enter 0 to exercise an incorrect but valid response. Ask the learner to consider the inclusive boundary and keep the same locked values available for retry.
+2. Enter 1 for Case 2, Lower, α = 5%. The −3 row is counted and the activity shows 1/20 (5%). Continue into significance practice with the same case, direction and α. “Equal” gives the inclusive evidence decision under the no-effect model. Case 2, Two-sided, α = 10%, counts both −3 and +3 and gives 2/20 (10%) at equality. Submitting 1 first in this case prompts a check of both signs. Case 2, Upper, α = 5%, qualifies all 20 assignments and gives 20/20 (100%), above α. Case 1, Upper, α = 5%, qualifies only +3 and gives 1/20 (5%) at equality.
+3. The signed frequency rows, inclusive comparison and qualifying total come from the existing exact enumeration. Explain the difference between D for a possible assignment and d for the observation. After revealing the count, identify qualifying rows in text. Start a new plan to clear the count, feedback, and significance response. Return to the simulation and verify its existing seed, level, frequencies and trace are preserved. Verify that both shorter v29 paths still work.
+4. At 390 × 844, complete the count and significance decision with keyboard and touch. Verify focus, field name, accessible table and feedback, and page width. Generate a genuine v29 save at the second Challenge question. Resume it, use the new activity, return, finish and replay. Verify the original question position and one 50 XP reward. Preserve the normal curve, packing, Fraction Isles, Starlight Relay, Map and Journal regression paths.
+5. Run pnpm install --frozen-lockfile, pnpm test, both full Playwright suites, and pnpm run verify:release against the reviewed baseline and delivered SHA. Record totals, exit codes, worker counts, retries, and the READY production deployment matching the delivered SHA.
+
+Delivery
+Record the actual trigger, pinned prompt version and digest, baseline and delivered SHA, Vercel deployment ID, production and immutable URLs, and the four count and decision outcomes. Include reproducible keyboard and touch steps from locking a plan to correcting a count and interpreting the result.

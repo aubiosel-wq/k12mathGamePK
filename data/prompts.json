@@ -202,6 +202,13 @@
       "publishedDate": "2026-12-11",
       "baselineSha": "5b849f0299391615f1632dc86513f2daad9e3865",
       "sha256": "2110dcaed59cce6e54f59c6dad85115407914ce6758f9d04b9c9ce9aefac8eb6"
+    },
+    {
+      "versionNumber": 30,
+      "title": "Count qualifying assignments before making a significance decision",
+      "publishedDate": "2026-12-12",
+      "baselineSha": "5d6a840e1d986fd7bc99a0b076108cbd4a70201e",
+      "sha256": "93ae14aa2d9d029dc4393ec9fdb16d4d9a923f3fb8c627363124b9f903aed5e9"
     }
   ],
   "2": [

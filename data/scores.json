@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "5b849f0299391615f1632dc86513f2daad9e3865",
+      "sha": "5d6a840e1d986fd7bc99a0b076108cbd4a70201e",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "负差值与下侧检验",
+      "stage": "显著性判断练习",
       "status": "通过",
       "thisReview": true
     },
