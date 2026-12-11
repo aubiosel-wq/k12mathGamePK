@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands in the original development workspace and recurring job.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+5b849f0299391615f1632dc86513f2daad9e3865
+
+Goal
+Let Grade 11 learners make and check their own significance decision using the exact tail probability and the level they chose before seeing the result.
+
+Reproduction
+Open /#lesson/g11-inference at 390 × 844, then choose Explore and Plan a test. Select Case 2, the lower-scores question, and 5%. Lock the plan and use Reveal result. The page reveals d = −3 and p = 1/20 (5%) together with the conclusion that p meets α at equality.
+
+Implementation scope
+Offer one optional Practice the decision action after Lock plan, alongside the existing worked reveal. In practice, display the locked case, question, level, observed scores and difference, exact fraction, and percentage. Ask the learner to compare p with α by choosing below, equal, or above, and submitting. Show the worked comparison and interpretation after a correct response. Give useful feedback on an incorrect or empty response while keeping the same case, counts and level available for another try. Use the existing exact tail and inclusive threshold logic in both paths. Keep the original Reveal result path, simulation, Challenge, and XP.
+
+Acceptance criteria
+1. After entering practice for Case 2, Lower, and α = 5%, show d = −3, p = 1/20 (5%), and the locked α = 5%. The conclusion and its explanation are absent from the visible and accessibility trees before a correct submission. Submitting an empty response prompts a choice. “Above” gives feedback and another try with the same values. “Equal” gives a correct result, shows p ≤ α, and explains that the evidence meets the threshold at equality under the no-effect model.
+2. For Case 2, Lower, and α = 10%, the same p = 1/20 (5%) accepts “Below” and meets the threshold. At α = 1% it accepts “Above” and falls short of the threshold. For Case 2, Upper, and α = 5%, p = 20/20 (100%) accepts “Above” and falls short of the threshold. Derive the comparison from the locked count, denominator, and level. State conclusions in terms of evidence against no effect.
+3. The worked reveal continues to show the v28 cases and explanations. At 390 × 844, complete practice by keyboard and touch. Check named controls, selection and focus, announced feedback, and no horizontal page overflow. Start a new plan to clear the practice response and feedback and conceal the evidence again. Return to the simulation and verify that its previous seed, level, frequency table, and trace remain available.
+4. Generate a real v28 save at the second Challenge question. Resume it, complete practice, return, finish and replay. Verify that the second question resumes and the lesson awards 50 XP once. Keep the practice activity outside earned XP. Preserve the normal curve, packing, Fraction Isles, Starlight Relay, Map and Journal regression paths.
+5. Run pnpm install --frozen-lockfile, pnpm test, both full Playwright suites, and pnpm run verify:release against the reviewed baseline and delivered SHA. Record totals, exits, worker counts, retries, and the READY production deployment matching the delivered SHA.
+
+Delivery
+Record the actual trigger, pinned prompt version and digest, baseline and delivered SHA, Vercel deployment ID, production and immutable URLs, and the four practice outcomes. Include reproducible keyboard and touch steps for an empty response, an incorrect response, and a subsequent correct response.

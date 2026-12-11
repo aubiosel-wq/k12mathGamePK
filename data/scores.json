@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "65c17dbc722b3c6e55973c958bfdc9a2663a37b3",
+      "sha": "5b849f0299391615f1632dc86513f2daad9e3865",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "先制定检验方案",
+      "stage": "负差值与下侧检验",
       "status": "通过",
       "thisReview": true
     },

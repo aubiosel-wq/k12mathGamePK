@@ -1,19 +1,19 @@
 {
-  "observedAt": "2026-12-11T04:28:43.194Z",
+  "observedAt": "2026-12-11T10:31:09.409Z",
   "agents": [
     {
       "agentId": 1,
-      "headSha": "65c17dbc722b3c6e55973c958bfdc9a2663a37b3",
+      "headSha": "5b849f0299391615f1632dc86513f2daad9e3865",
       "pullRequests": [],
       "deploymentRecords": [],
       "production": {
-        "fingerprint": "764f9f6b366e11eb612bc07f18eb8aecb026c644deb60772c49d7284ca9c6f02",
+        "fingerprint": "468bbc745dba884e83a91e52ecfd0ffb9e922b6d0a9cf2d34b6e0e85fe86626e",
         "entryAssets": 73
       },
       "vercelAlias": {
-        "id": "dpl_8pz179ZaCmYiPLUbYQCKBv9Uyaap",
-        "sha": "65c17dbc722b3c6e55973c958bfdc9a2663a37b3",
-        "url": "https://k12mathgame-f9fj5g27f-rock-jp.vercel.app"
+        "id": "dpl_EGB2cpDoDxpRaLd1qG1jjLVjJoGZ",
+        "sha": "5b849f0299391615f1632dc86513f2daad9e3865",
+        "url": "https://k12mathgame-9jfmf0hfj-rock-jp.vercel.app"
       }
     },
     {
