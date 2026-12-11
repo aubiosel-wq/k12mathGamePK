@@ -188,6 +188,13 @@
       "publishedDate": "2026-12-11",
       "baselineSha": "7627b238e8336acbde18d89daef12a7ab7521643",
       "sha256": "abea3d2ac8a5b739887e95386bada3e670ac9e0633422f0f3ee3fc869e4528d1"
+    },
+    {
+      "versionNumber": 28,
+      "title": "Plan a lower-tail test with a negative observed difference",
+      "publishedDate": "2026-12-11",
+      "baselineSha": "65c17dbc722b3c6e55973c958bfdc9a2663a37b3",
+      "sha256": "ccfcd6e3fc63127925d277fd937a879de3d7fb56098e58d7177602e1c0ffe06b"
     }
   ],
   "2": [

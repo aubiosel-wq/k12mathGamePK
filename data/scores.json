@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "7627b238e8336acbde18d89daef12a7ab7521643",
+      "sha": "65c17dbc722b3c6e55973c958bfdc9a2663a37b3",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "显著性水平与双种子判定",
+      "stage": "先制定检验方案",
       "status": "通过",
       "thisReview": true
     },

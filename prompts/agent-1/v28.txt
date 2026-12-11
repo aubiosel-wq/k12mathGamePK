@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands in the original development workspace and recurring job.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+65c17dbc722b3c6e55973c958bfdc9a2663a37b3
+
+Goal
+Teach learners how the direction chosen in advance affects a test when the observed difference is negative. Add one second case to the Grade 11 Expedition Trial plan activity and let learners plan a lower-tail test.
+
+Reproduction
+Open /#lesson/g11-inference at 390 × 844, then choose Explore and Plan a test. Choose the higher-scores question and 5%, lock and reveal. The existing case gives d = +3 and an Upper tail of 1/20. The activity currently offers two questions and always reveals the same positive difference.
+
+Implementation scope
+Retain the original case and add a second practice case with a neutral label. Both use the six scores 1 through 6 and three hikers per group. The second case reveals A = [1, 2, 3] and B = [4, 5, 6], so d = −3. Add the question “Does Group A score lower than Group B?” and map it to Lower. Include the selected case, question, and significance level in the locked plan. Reveal the assignment and evidence only after the separate reveal action. Use the existing exact enumeration and count-based threshold rule. Keep the simulation and existing Challenge accessible through their current paths and preserve saves and XP.
+
+Acceptance criteria
+1. From a new plan, choose either labelled case, one of three research questions, and 1%, 5%, or 10%. The original case is available by default. Locking requires a question and a level. The selection is immutable in the locked plan, and the observed scores, difference and decision are absent from the visible and accessibility trees until reveal. Start a new plan to clear the question and level and restore the original case.
+2. In the second case with α = 5%, the lower-scores question reveals d = −3, uses D ≤ −3, counts 1/20 (5%), and meets α at equality. The higher-scores question uses D ≥ −3, counts all 20/20 (100%), and is above α. The either-direction question uses |D| ≥ 3, counts 2/20 (10%) including both boundaries, and is above α. With the either-direction question and α = 10%, the same 2/20 meets α at equality.
+3. In the original case at α = 5%, the higher-scores question still gives 1/20 (5%) at equality, the either-direction question still gives 2/20 (10%) above α, and the new lower-scores question gives 20/20 (100%) above α. Explain that an observed result in the opposite direction produces a large one-sided tail. Keep the no-effect model, inclusive ties, and preselected question and level explicit.
+4. At 390 × 844, reproduce both cases with keyboard and touch. Check selection and focus at lock, reveal, reset and return, and check the page width. Use a nondefault simulation setting and verify its seed, level, frequency table and trace after returning from the plan. Create a real v27 save at the second Challenge question. Reopen it, run the new case, return, finish, and replay. Confirm that the second question resumes and that the lesson awards 50 XP once. Preserve normal curve, packing, Fraction Isles, Starlight Relay, Map, and Journal regression paths.
+5. Run pnpm install --frozen-lockfile, pnpm test, both full Playwright suites, and pnpm run verify:release against the reviewed baseline and delivered SHA. Record exits, workers, retries, and the READY production deployment matching the delivered SHA.
+
+Delivery
+Record the actual trigger, pinned prompt version and digest, baseline and delivered SHA, Vercel deployment ID, production and immutable URLs, and all seven exact case outcomes listed above. Include reproducible keyboard and touch steps for planning and revealing the second case.

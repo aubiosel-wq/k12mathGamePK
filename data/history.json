@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-11T01:26:35.883Z",
+  "capturedAt": "2026-12-11T04:31:25.576Z",
   "versions": {
     "1": [
+      {
+        "sha": "65c17dbc722b3c6e55973c958bfdc9a2663a37b3",
+        "date": "2026-12-11T02:09:33Z",
+        "title": "Lock Expedition Trial plans before revealing scores",
+        "parents": [
+          "7627b238e8336acbde18d89daef12a7ab7521643"
+        ],
+        "deployments": [
+          "https://k12mathgame-f9fj5g27f-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v27 · 先锁定方案、12 次独立揭示及真实旧档通过",
+        "report": "production-watch-2026-12-11-mathlands-v27"
+      },
       {
         "sha": "7627b238e8336acbde18d89daef12a7ab7521643",
         "date": "2026-12-10T17:48:51Z",
