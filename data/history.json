@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-12T16:34:03.550Z",
+  "capturedAt": "2026-12-12T19:39:37.403Z",
   "versions": {
     "1": [
+      {
+        "sha": "5f5c5148a55fdb6136a2c6d860d8a96c63d3ed9d",
+        "date": "2026-12-12T17:26:14Z",
+        "title": "Connect scaled picture graphs and quarter-inch nail measurements in Grade 3",
+        "parents": [
+          "8a9c7511a88617304a9e91c8424fdd47a1d41cbd"
+        ],
+        "deployments": [
+          "https://k12mathgame-k8c0xcoxd-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v35 · 两种输入各验证 72 组比例和 25 对测量值，另发现幼儿园分类活动只能等分",
+        "report": "production-watch-2026-12-13-mathlands-v35"
+      },
       {
         "sha": "8a9c7511a88617304a9e91c8424fdd47a1d41cbd",
         "date": "2026-12-12T14:26:32Z",

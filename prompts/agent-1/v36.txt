@@ -1,0 +1,31 @@
+You are maintaining Agent 1's Mathlands in its original development workspace. Keep the current model, reasoning settings, three-hour scheduled job and release process.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+5f5c5148a55fdb6136a2c6d860d8a96c63d3ed9d
+
+Goal
+Let a kindergarten learner sort real examples by one rule at a time, count the resulting groups and compare their sizes in The Sorting Baskets. Show how two different shapes can belong together under a color rule. Let the learner make both unequal and equal groups using the same six objects.
+
+Reproduction
+1. At 390 × 844 open https://k12mathgame.vercel.app/#lesson/k-sort in a fresh browser profile. In Learn, choose Picture it. The lesson asks for separate rows of round and square buttons.
+2. Choose Explore. The current model shows “2 groups of 3 = 6”. Focus Items per group and press ArrowRight once. The result is “2 groups of 4 = 8”. Both groups always have the same size. There are no individual buttons to sort and no way to build groups of two and four from the original six items.
+3. Choose Start challenge. The first question uses color as its rule. Choose “Red square and red circle” and continue. The second question asks which group is larger for two striped and four plain socks. The correct choice is “Plain”.
+
+Implementation scope
+Replace only the k-sort exploration. Use six distinct, trackable buttons consisting of one red circle, one red square, two blue circles and two blue squares. Give matching objects distinguishable labels. Start with the color rule and six unsorted objects. Provide a shape rule using the same objects. A child should be able to select one button, classify it in a named basket and see it move exactly once. Use short, concrete language. Show one countable mark per item, the count for each basket, how many remain and a comparison when sorting is complete. Give useful feedback for a misplaced item and allow another attempt. Provide undo and reset. Switching rules starts a fresh sort of the same six items and explains the new rule. Keep existing challenge text, grading, prerequisites, lesson IDs, saves and reward rules. Preserve shared equal-group models in other lessons.
+
+Acceptance criteria
+1. Initially there are six unsorted buttons and two empty baskets. Under Color, place the red circle and red square together. Verify that four items remain and the counts are two red and zero blue. Finish sorting to get two red and four blue. The learner can see that the blue group has two more. Under Shape, the same two red objects belong in different baskets. Finish with three circles and three squares and explain that the counts are equal. No multiplication sliders or equal-size assumptions remain in k-sort.
+2. Independently check all six objects under both rules. For each of the 12 object and rule combinations, try the wrong basket first, then the correct basket. Check that a rejected placement changes no counts, explains the active rule and permits a retry. A repeated action cannot duplicate an item. Verify object identity and the invariant that the two basket counts plus unsorted always equal six. Undo the last successful placement after an error and after completion. Reset, switch rules mid-sort and complete in reverse order. Check counts and comparison text after every action.
+3. At 390 × 844 run the two sorts with keyboard alone and again with touch, with reduced motion enabled. Include visible focus, useful accessible names, feedback after a placement, readable counts, non-color cues and no page-level horizontal overflow. Give a tap or key alternative to any dragging. Verify that exploration and its resets never grant XP or complete a challenge.
+4. On the reviewed baseline, actually answer “Red square and red circle” and advance to question two. Load that save in the new build, use both sorting rules and return to the same question. Submit “They are equal”, check retry feedback and zero XP, then choose “Plain”. Complete, reload and replay. Award 50 XP exactly once and preserve the original completion record.
+5. Confirm that the existing equal-group examples at k-trail, 2-arrays and 3-groups still give 20, 12 and 24. Preserve Bunny Burrow, the Grade 2 leaf plot, all 72 Grade 3 picture keys and 25 nail pairs, all 64 Grade 4 ribbon pairs, the Grade 5 Sample Bench, Fraction Isles, Starlight Relay and the three Expedition Trial cases. Install from the frozen lockfile, run pnpm test, both full Playwright suites and pnpm run verify:release with the reviewed baseline and the exact delivered SHA. Record actual test counts, worker counts, retries and exit codes. Check GitHub main and the READY production alias.
+
+Delivery
+Report the real initial trigger and any continuation trigger, pinned prompt version and digest, reviewed baseline, full delivered SHA, Vercel deployment ID and public and immutable URLs. Include the keyboard and touch steps, observed totals for both rules, incorrect placement and undo results, the real save check and any remaining limitations. If interrupted, resume from the recorded checkpoint with the same pinned prompt.

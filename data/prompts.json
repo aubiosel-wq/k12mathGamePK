@@ -244,6 +244,13 @@
       "publishedDate": "2026-12-13",
       "baselineSha": "8a9c7511a88617304a9e91c8424fdd47a1d41cbd",
       "sha256": "e2fb836f6742114c78071ffa3a631f13d3f6dcbc088741b06f4ee7266ff6911b"
+    },
+    {
+      "versionNumber": 36,
+      "title": "Sort the same six buttons by color and shape in The Sorting Baskets",
+      "publishedDate": "2026-12-13",
+      "baselineSha": "5f5c5148a55fdb6136a2c6d860d8a96c63d3ed9d",
+      "sha256": "ebd4c96cbe47c39eb8372d048f8b159a1b00c602877428fbb429aa6b0d8beba2"
     }
   ],
   "2": [
