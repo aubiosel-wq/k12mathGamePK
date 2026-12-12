@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-12T10:35:07.079Z",
+  "capturedAt": "2026-12-12T13:37:44.604Z",
   "versions": {
     "1": [
+      {
+        "sha": "d94a26ad9286dbfa65d6ec96802846d62696a058",
+        "date": "2026-12-12T11:22:08Z",
+        "title": "Plot repeated leaf measurements in the Grade 2 Birdwatchers chart",
+        "parents": [
+          "671a65972ff979b971739a3a25559fec8e3217cd"
+        ],
+        "deployments": [
+          "https://k12mathgame-9fh2joelz-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v33 · 二年级点图键盘与触屏各复测 67 个状态，另确认四年级丝带测量无法堆叠",
+        "report": "production-watch-2026-12-12-mathlands-v33"
+      },
       {
         "sha": "671a65972ff979b971739a3a25559fec8e3217cd",
         "date": "2026-12-12T05:22:10Z",

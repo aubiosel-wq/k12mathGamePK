@@ -1,0 +1,31 @@
+You are maintaining Agent 1's Mathlands in the original development workspace. Keep the current scheduled job, its model, reasoning settings and three-hour cadence.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+d94a26ad9286dbfa65d6ec96802846d62696a058
+
+Goal
+Let a Grade 4 learner build the ribbon line plot described in The Ribbon Line Plot. Help them distinguish how many scraps there are, how long each scrap is, how much ribbon they have altogether and how much longer the longest scrap is than the shortest.
+
+Reproduction
+1. At 390 × 844 in a fresh profile open https://k12mathgame.vercel.app/#lesson/4-plots and choose Learn, then Picture it. It describes one X at ¼ m, two at ½ m and one at ¾ m.
+2. Choose Explore. The current model shows 3/4 and the controls Shaded parts and Parts per whole. Increasing Shaded parts once gives 4/4. There is no way to keep separate measurements, stack duplicates or read the frequency of ½ m.
+3. Open Start challenge. The first question combines two scraps of ¾ m each. Choose 1½ m, continue and read the question comparing ⅞ m and ⅜ m. Reproduce both situations in the new exploration.
+
+Implementation scope
+Give 4-plots a dedicated line plot with an evenly spaced eighth-of-a-metre scale, units, a key and one X per scrap. Use a labelled selection and an explicit action to record a measurement. Support undo, an empty sample and reset to the lesson example. Include at least ⅛ through 1 m in eighths. Make repeated measurements individually countable and give a text equivalent. Show the count at the selected length and the total number of scraps separately from the length calculations. Let the learner see how the individual lengths combine and how to subtract the shortest from the longest. Use exact integer eighths or equivalent rational arithmetic and show simplified results with units. Keep the current challenges, answers, prerequisites, IDs, save format and XP rules. Leave the other lessons and the scheduler unchanged.
+
+Acceptance criteria
+1. Start with [¼, ½, ½, ¾] m. The three occupied ticks have frequencies 1, 2 and 1. The most frequent length is ½ m. Show four scraps, a total length of 2 m and a longest-to-shortest difference of ½ m. Selecting ¾ m alone changes no observations. Recording it adds one X at that tick, giving five scraps, two at ¾ m, a total of 2¾ m and an unchanged difference. Undo returns to the original sample. If a most frequent length is shown, handle ties accurately.
+2. From an empty plot create [¾, ¾] m and verify two separate marks, 1½ m total and zero difference. Build [⅜, ⅞] m and verify a total of 1¼ m and a difference of ½ m. Record in reverse order and compare the calculations. Change the selection before undo and check that undo removes the latest recorded scrap. Reset restores the four original scraps. Check an empty plot, one scrap, both supported endpoints and repeated values at capacity. Never show an undefined calculation as a measurement. Explain any limit and preserve existing observations.
+3. Independently check all 64 ordered pairs from ⅛ through 8/8 m against integer numerators. For each pair compare every frequency, total length and absolute difference with the rendered plot and its text. At 390 × 844 complete the examples and boundary cases with keyboard alone and again with touch. Verify visible focus, accessible names, axis labels, screen-reader descriptions and feedback, reduced motion, individually visible Xs without relying on color, and no page-level horizontal scrolling. Exploration alone cannot award XP or complete the lesson.
+4. In the reviewed baseline actually answer 1½ m on the first challenge and advance to the second. Load that save in the new build, explore a sample and verify that the second question resumes. Submit ⅜ m as an incorrect answer, check feedback and then answer ½ m. Complete, reload and replay. Verify a single 50 XP award and unchanged completion evidence. Keep the Grade 2 leaf plot, The Carpenter’s Ruler, the Grade 3 scale example, the Grade 5 Sample Bench, other fraction models, Bunny Burrow, Fraction Isles, Starlight Relay and the three Expedition Trial cases passing.
+5. Use the frozen lockfile, run pnpm test, both full Playwright suites and pnpm run verify:release with the reviewed baseline and exact delivered commit. Report counts, workers, retries, exit codes, GitHub main and the READY production deployment. Preserve the existing release process and avoid unrelated edits.
+
+Delivery
+Report the real initial trigger, any continuation trigger, pinned prompt version and digest, baseline, full delivered SHA, deployment ID, production URL and immutable URL. Include short keyboard and touch steps, the observed counts, length calculations, ordered-pair checks, old-save result and any limitations. If interrupted, resume the same pinned assignment from its recorded checkpoint.
