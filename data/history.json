@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-12T01:36:35.535Z",
+  "capturedAt": "2026-12-12T04:24:13.820Z",
   "versions": {
     "1": [
+      {
+        "sha": "da5d298d1b7fc32043e518bdbc17e0b78ce16255",
+        "date": "2026-12-12T04:19:40Z",
+        "title": "Add a multi-row Expedition Trial case and explain tied assignments",
+        "parents": [
+          "35d7cf5fc12edd14c428a03abffaaca3e27a1d40"
+        ],
+        "deployments": [
+          "https://k12mathgame-mbhmu0v1e-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v31 · 54 次计数与判断通过，另发现幼儿园加法情境错配",
+        "report": "production-watch-2026-12-12-mathlands-v31"
+      },
       {
         "sha": "35d7cf5fc12edd14c428a03abffaaca3e27a1d40",
         "date": "2026-12-11T23:18:34Z",

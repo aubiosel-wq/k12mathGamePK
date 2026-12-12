@@ -1,0 +1,383 @@
+{
+  "window": {
+    "start": "2026-12-05T04:10:58Z",
+    "end": "2026-12-12T04:10:58Z",
+    "timezone": "Asia/Tokyo",
+    "interval": "[start,end)"
+  },
+  "pkArchiveAtStart": "4f6577b65e0e84e9376fefd691efd0435b5edd30",
+  "pkArchiveAtCutoff": "5f4048e10a5b2d1712d800bbc8e44ef6fad02367",
+  "publicChecksAt": "2026-12-12T04:15:39.562Z",
+  "agents": [
+    {
+      "agentId": 1,
+      "repository": "aubiosel-wq/k12mathGame",
+      "mainAtCutoff": "35d7cf5fc12edd14c428a03abffaaca3e27a1d40",
+      "latestCommitAt": "2026-12-11T23:18:34Z",
+      "commits": 8,
+      "prChanges": 0,
+      "subscription": {
+        "from": 23,
+        "to": 31,
+        "sha256": "7c7479ad815fac178338a624a36cde8903c151d7ec4dcb97b7d0326cbc8f6af0",
+        "verified": true
+      },
+      "acceptedFrom": "60bae18728cf9defa31d8fca48436c66766e053f",
+      "acceptedTo": "35d7cf5fc12edd14c428a03abffaaca3e27a1d40",
+      "scoreBefore": 100,
+      "scoreAfter": 100,
+      "siteFingerprint": "9869d93d0ff3231ead7d408c0e2229f8c6eba38c682c94124ff6135562188aba"
+    },
+    {
+      "agentId": 2,
+      "repository": "mkey1588-glitch/k12math",
+      "mainAtCutoff": "c2ea61e4c7a83ed1f2a1e0df0aa19dd5a849f442",
+      "latestCommitAt": "2026-12-01T08:21:48Z",
+      "commits": 0,
+      "prChanges": 0,
+      "subscription": {
+        "from": 2,
+        "to": 2,
+        "sha256": "42927678a64e0687cd08ab923c313b950776a69b5f7542eeeab942b04caff181",
+        "verified": true
+      },
+      "acceptedFrom": "c2ea61e4c7a83ed1f2a1e0df0aa19dd5a849f442",
+      "acceptedTo": "c2ea61e4c7a83ed1f2a1e0df0aa19dd5a849f442",
+      "scoreBefore": 98,
+      "scoreAfter": 98,
+      "siteFingerprint": "cfc2db7567b8ce83217bf68936b998d053fd107b1bec4dfda7ddd1ee5d7d83f2"
+    },
+    {
+      "agentId": 3,
+      "repository": "mkey1588-glitch/k12math_OrchCarbonHigh",
+      "mainAtCutoff": "6a6ac9e7fe8c93566ca5964051fbc4f277313a03",
+      "latestCommitAt": "2026-12-05T02:52:27Z",
+      "commits": 0,
+      "prChanges": 0,
+      "subscription": {
+        "from": 3,
+        "to": 3,
+        "sha256": "cc8d5bce3633fa35d767842ac383c8a23a7d2e1eef8546e702009da6ae9adb38",
+        "verified": true
+      },
+      "acceptedFrom": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
+      "acceptedTo": "064582a0ab0b06cfd291a7d515a80bd1c1fc9d63",
+      "scoreBefore": 94,
+      "scoreAfter": 94,
+      "siteFingerprint": "2cb8287f99d1f7b5d2debbe49557f2d9916caa5f1f5fc6650bb9e827753a1b88",
+      "candidate": {
+        "deploymentId": "dpl_2stXSNCtTAcDjEbVngW7YYCafERF",
+        "markerSha256": "897f6d905c74942f5dc165444f85d28dfa40d4fcb94d4a4a68c04a631ac5841f",
+        "immutableMarkerStatus": 401,
+        "aliasMetadataStatus": 403,
+        "productionAttribution": "pending",
+        "scheduledReceipt": "https://github.com/mkey1588-glitch/k12math_OrchCarbonHigh/commit/6a6ac9e7fe8c93566ca5964051fbc4f277313a03#commitcomment-213519938",
+        "latestDocumentedEvent": "2026-12-06T13:06:00+09:00",
+        "review": "/evidence/numina-6a6ac9e.json"
+      }
+    },
+    {
+      "agentId": 4,
+      "repository": "mkey1588-glitch/k12math_4carbonHigh",
+      "mainAtCutoff": "b7d1190c767e189741cfbaf1fbaa94c4a54b3c63",
+      "latestCommitAt": "2026-12-05T08:21:39Z",
+      "commits": 1,
+      "prChanges": 0,
+      "subscription": {
+        "from": 4,
+        "to": 4,
+        "sha256": "13ddcdb2b4cc6301982e45406c1aeeeee5b3e11d3b2213d0e3eab55179b56a4d",
+        "verified": true
+      },
+      "acceptedFrom": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+      "acceptedTo": "6554e2df6060cd973cae21c8f6708830dbd22d10",
+      "scoreBefore": 97,
+      "scoreAfter": 97,
+      "siteFingerprint": "620fefb50326fd08f41954da5436652f01f5f4012e0ae85004be3bad8ad910b5",
+      "candidate": {
+        "deploymentId": "dpl_9ydpkWDxp4WxtbsPXG944PJeSXqo",
+        "markerSha256": "b8b48147d2cd8c8571b8ffedb7bf951186d69ecc572cb5a4db65fc0aba7daa13",
+        "immutableMarkerStatus": 401,
+        "aliasMetadataStatus": 403,
+        "productionAttribution": "pending",
+        "scheduledReceipt": "https://github.com/mkey1588-glitch/k12math_4carbonHigh/commit/b7d1190c767e189741cfbaf1fbaa94c4a54b3c63#commitcomment-213531951",
+        "latestDocumentedEvent": "2026-12-05T17:11:03+09:00",
+        "review": "/evidence/prismia-b7d1190.json"
+      }
+    },
+    {
+      "agentId": 5,
+      "repository": "mkey1588-glitch/k12math_OrchCarbonHigh2",
+      "mainAtCutoff": "6c00084dac563e3e35e27f0db27a6c5cb6170c4b",
+      "latestCommitAt": "2026-12-01T08:32:56Z",
+      "commits": 0,
+      "prChanges": 0,
+      "subscription": {
+        "from": 2,
+        "to": 2,
+        "sha256": "e311bb8e6180e9c4aa00be4bfa5c91d339af261c23a87a9416a3e604288a4213",
+        "verified": true
+      },
+      "acceptedFrom": "6c00084dac563e3e35e27f0db27a6c5cb6170c4b",
+      "acceptedTo": "6c00084dac563e3e35e27f0db27a6c5cb6170c4b",
+      "scoreBefore": 97,
+      "scoreAfter": 97,
+      "siteFingerprint": "1731266911f969ca1a4134a11d0b70d2b064d9dfd429fa8c7b6e0b6e690e9dc6"
+    },
+    {
+      "agentId": 6,
+      "repository": "mkey1588-glitch/k12math_OrchNeonExtra",
+      "mainAtCutoff": "8c4a29fb1cb5a88acbb3fb611bb8123daffc26a1",
+      "latestCommitAt": "2026-12-01T08:31:29Z",
+      "commits": 0,
+      "prChanges": 0,
+      "subscription": {
+        "from": 2,
+        "to": 2,
+        "sha256": "db705f2fa31c6e90d619a3c83a249eb850ad224732087aa9b8598abd5b3537b6",
+        "verified": true
+      },
+      "acceptedFrom": "8c4a29fb1cb5a88acbb3fb611bb8123daffc26a1",
+      "acceptedTo": "8c4a29fb1cb5a88acbb3fb611bb8123daffc26a1",
+      "scoreBefore": 95,
+      "scoreAfter": 95,
+      "siteFingerprint": "218806d10f42e2301ee91838927c34d5b94a1d524ac162a491c74ab8f36bb41e"
+    },
+    {
+      "agentId": 7,
+      "repository": "mkey1588-glitch/k12math_4NeonExtra",
+      "mainAtCutoff": "5b11002c40483a59f4a706e1c180509248ece89a",
+      "latestCommitAt": "2026-12-01T08:35:27Z",
+      "commits": 0,
+      "prChanges": 0,
+      "subscription": {
+        "from": 2,
+        "to": 2,
+        "sha256": "337fc28d793788e7e58b24c7d85fee5a96b08b96676e9e6244d39e94ea409418",
+        "verified": true
+      },
+      "acceptedFrom": "5b11002c40483a59f4a706e1c180509248ece89a",
+      "acceptedTo": "5b11002c40483a59f4a706e1c180509248ece89a",
+      "scoreBefore": 95,
+      "scoreAfter": 95,
+      "siteFingerprint": "33d1e15d02617bfc6775aa37e75de34ed3b0a7d0c17f9ba241a421e869ca8a68"
+    }
+  ],
+  "mathlands": [
+    {
+      "version": 23,
+      "trigger": "scheduled",
+      "startedAt": "2026-12-05T04:14:28.235Z",
+      "manualContinuation": true,
+      "creditInterruption": "beforeRecordedCompletion",
+      "promptDigest": "5dca44940158b9decc480f883cd5af0855cba4bd2ab59bb7e6e8e6300a0fd5dd",
+      "sha": "57d3a05431cf0036a9c66e74f8b8e81c06c4a20f",
+      "deploymentId": "dpl_AL5Q592BVgvypY7GqLXRpimvzKGT",
+      "readyAt": "2026-12-05T04:27:12.429Z",
+      "devVerifiedAt": "2026-12-05T06:17:08.171Z",
+      "passed": {
+        "node": 160,
+        "local": 91,
+        "production": 91
+      },
+      "pkSha": "dc9829a558de56a3069e02a37e6d21ba1080da0b",
+      "pkDeploymentId": "dpl_8XQwD2gFTTGJgXvkPTn31eeqcmFH",
+      "pkReadyAt": "2026-12-05T06:37:56.461Z",
+      "readyToPkReadySeconds": 7844.032,
+      "report": "/reports/production-watch-2026-12-05-mathlands-v23",
+      "evidence": "/evidence/mathlands-57d3a05.json"
+    },
+    {
+      "version": 24,
+      "trigger": "scheduled",
+      "startedAt": "2026-12-05T07:18:50.719Z",
+      "manualContinuation": false,
+      "creditInterruption": "afterRecordedCompletion",
+      "promptDigest": "c85eda4cc81a5ed1556c6d32fb7fa57506ba0344e9bce82fb77680b175dba8e3",
+      "sha": "faf1bf7675457b62b00f296d64fc8e9a80ff4ea5",
+      "deploymentId": "dpl_9rWuJuHa3MvG65pdVq2fTrbXCXWB",
+      "readyAt": "2026-12-05T07:29:45.574Z",
+      "devVerifiedAt": "2026-12-05T07:37:00.566Z",
+      "passed": {
+        "node": 161,
+        "local": 93,
+        "production": 93
+      },
+      "pkSha": "c3e436596db4dcd680d7512ba6579b91bda207c8",
+      "pkDeploymentId": "dpl_5uPAAwmEux9sH9H8MmGAKEn8i4Lp",
+      "pkReadyAt": "2026-12-10T10:31:55.896Z",
+      "readyToPkReadySeconds": 442930.322,
+      "report": "/reports/production-watch-2026-12-10-mathlands-v24",
+      "evidence": "/evidence/mathlands-faf1bf7.json"
+    },
+    {
+      "version": 25,
+      "trigger": "scheduled",
+      "startedAt": "2026-12-10T11:01:52.670Z",
+      "manualContinuation": true,
+      "creditInterruption": "beforeRecordedCompletion",
+      "promptDigest": "ffce73e4916153203d928e7c628ab9af543c44ac20d9eac1926740c9424c0547",
+      "sha": "51d1cf169555be9e4b303ef74b9cd2ba95a928df",
+      "deploymentId": "dpl_9V7rh139YgNe7eYoDDR2F17Nh4Cc",
+      "readyAt": "2026-12-10T12:47:57.342Z",
+      "devVerifiedAt": "2026-12-10T13:10:11.941Z",
+      "passed": {
+        "node": 162,
+        "local": 95,
+        "production": 95
+      },
+      "pkSha": "bf79bb0bcc06102dfdb2f0dddca53d4f2b46a5ae",
+      "pkDeploymentId": "dpl_HBvWS2xtSWMJBjNNHmXs6aM3YaCV",
+      "pkReadyAt": "2026-12-10T13:34:33.945Z",
+      "readyToPkReadySeconds": 2796.603,
+      "report": "/reports/production-watch-2026-12-10-mathlands-v25",
+      "evidence": "/evidence/mathlands-51d1cf1.json"
+    },
+    {
+      "version": 26,
+      "trigger": "scheduled",
+      "startedAt": "2026-12-10T13:59:36.890Z",
+      "manualContinuation": true,
+      "creditInterruption": "beforeRecordedCompletion",
+      "promptDigest": "528eb0cc4136ded2d76a3171a4618c9688670136d770ee34332d37380584673d",
+      "sha": "7627b238e8336acbde18d89daef12a7ab7521643",
+      "deploymentId": "dpl_25arxS5R6oz4FZNmCEpdmmB7YsAQ",
+      "readyAt": "2026-12-10T17:50:16.619Z",
+      "devVerifiedAt": "2026-12-10T17:59:42.478Z",
+      "passed": {
+        "node": 163,
+        "local": 97,
+        "production": 97
+      },
+      "pkSha": "b95f05ccc0589e54fc7399e828307aa57ff47461",
+      "pkDeploymentId": "dpl_7m1NJ67ED14RZHFxVgfdXhorZQ8R",
+      "pkReadyAt": "2026-12-11T01:30:38.440Z",
+      "readyToPkReadySeconds": 27621.821,
+      "report": "/reports/production-watch-2026-12-11-mathlands-v26",
+      "evidence": "/evidence/mathlands-7627b23.json"
+    },
+    {
+      "version": 27,
+      "trigger": "scheduled",
+      "startedAt": "2026-12-11T01:57:24.960Z",
+      "manualContinuation": false,
+      "creditInterruption": "none",
+      "promptDigest": "abea3d2ac8a5b739887e95386bada3e670ac9e0633422f0f3ee3fc869e4528d1",
+      "sha": "65c17dbc722b3c6e55973c958bfdc9a2663a37b3",
+      "deploymentId": "dpl_8pz179ZaCmYiPLUbYQCKBv9Uyaap",
+      "readyAt": "2026-12-11T02:09:47.156Z",
+      "devVerifiedAt": "2026-12-11T02:14:00.198Z",
+      "passed": {
+        "node": 164,
+        "local": 99,
+        "production": 99
+      },
+      "pkSha": "ab74f741b863379596b3ad704d8d7dfd981cabf1",
+      "pkDeploymentId": "dpl_EVJzD1uu6VawfVMh9uGyuitkFF6d",
+      "pkReadyAt": "2026-12-11T04:37:28.777Z",
+      "readyToPkReadySeconds": 8861.621,
+      "report": "/reports/production-watch-2026-12-11-mathlands-v27",
+      "evidence": "/evidence/mathlands-65c17db.json"
+    },
+    {
+      "version": 28,
+      "trigger": "scheduled",
+      "startedAt": "2026-12-11T05:02:15.420Z",
+      "manualContinuation": true,
+      "creditInterruption": "beforeRecordedCompletion",
+      "promptDigest": "ccfcd6e3fc63127925d277fd937a879de3d7fb56098e58d7177602e1c0ffe06b",
+      "sha": "5b849f0299391615f1632dc86513f2daad9e3865",
+      "deploymentId": "dpl_EGB2cpDoDxpRaLd1qG1jjLVjJoGZ",
+      "readyAt": "2026-12-11T09:18:00.230Z",
+      "devVerifiedAt": "2026-12-11T09:23:58.755Z",
+      "passed": {
+        "node": 165,
+        "local": 99,
+        "production": 99
+      },
+      "pkSha": "d1132843f4d304113266599fa44a900e13426f40",
+      "pkDeploymentId": "dpl_CsDxGV52KLEwRr5piAAUQh3Jk21j",
+      "pkReadyAt": "2026-12-11T10:40:49.696Z",
+      "readyToPkReadySeconds": 4969.466,
+      "report": "/reports/production-watch-2026-12-11-mathlands-v28",
+      "evidence": "/evidence/mathlands-5b849f0.json"
+    },
+    {
+      "version": 29,
+      "trigger": "scheduled",
+      "startedAt": "2026-12-11T17:02:09.403Z",
+      "manualContinuation": false,
+      "creditInterruption": "beforeRecordedCompletion",
+      "promptDigest": "2110dcaed59cce6e54f59c6dad85115407914ce6758f9d04b9c9ce9aefac8eb6",
+      "sha": "5d6a840e1d986fd7bc99a0b076108cbd4a70201e",
+      "deploymentId": "dpl_37NEctjs752rqjd4uPDLmoNKY5vE",
+      "readyAt": "2026-12-11T17:12:48.943Z",
+      "devVerifiedAt": "2026-12-11T20:02:55.114Z",
+      "passed": {
+        "node": 165,
+        "local": 101,
+        "production": 101
+      },
+      "pkSha": "8cbf13a015dee56f0ab0579874ac5b243ef4e0f1",
+      "pkDeploymentId": "dpl_LpfjDaH9i9mBqrpqjtKKR7sN3vzM",
+      "pkReadyAt": "2026-12-11T22:41:28.742Z",
+      "readyToPkReadySeconds": 19719.799,
+      "report": "/reports/production-watch-2026-12-12-mathlands-v29",
+      "evidence": "/evidence/mathlands-5d6a840.json"
+    },
+    {
+      "version": 30,
+      "trigger": "scheduled",
+      "startedAt": "2026-12-11T23:06:59.470Z",
+      "manualContinuation": false,
+      "creditInterruption": "none",
+      "promptDigest": "93ae14aa2d9d029dc4393ec9fdb16d4d9a923f3fb8c627363124b9f903aed5e9",
+      "sha": "35d7cf5fc12edd14c428a03abffaaca3e27a1d40",
+      "deploymentId": "dpl_8J6Hkw9r2oTj4dyYuGXfxz56ycgk",
+      "readyAt": "2026-12-11T23:18:50.188Z",
+      "devVerifiedAt": "2026-12-11T23:23:29.834Z",
+      "passed": {
+        "node": 166,
+        "local": 103,
+        "production": 103
+      },
+      "pkSha": "5f4048e10a5b2d1712d800bbc8e44ef6fad02367",
+      "pkDeploymentId": "dpl_9iBdgMAckevfWzMHYJtcDzjeaqgP",
+      "pkReadyAt": "2026-12-12T01:49:37.293Z",
+      "readyToPkReadySeconds": 9047.105,
+      "report": "/reports/production-watch-2026-12-12-mathlands-v30",
+      "evidence": "/evidence/mathlands-35d7cf5.json"
+    }
+  ],
+  "pk": {
+    "scheduleHours": 3,
+    "nominalSlots": 56,
+    "observedReviewStarts": [
+      "2026-12-05T06:27:59.000Z",
+      "2026-12-10T10:17:20.000Z",
+      "2026-12-10T13:21:23.000Z",
+      "2026-12-11T01:22:31.000Z",
+      "2026-12-11T04:27:32.000Z",
+      "2026-12-11T10:30:07.000Z",
+      "2026-12-11T16:25:42.000Z",
+      "2026-12-11T22:33:16.000Z",
+      "2026-12-12T01:33:20.000Z"
+    ],
+    "maxGapSeconds": 445761,
+    "unchanged": 1,
+    "publishRetries": 1,
+    "uniqueProductionReleases": 8,
+    "readyToPkReadyMedianSeconds": 8954.363,
+    "readyToPkReadyOverThreeHours": 3,
+    "gapsOverFourHours": 5
+  },
+  "developmentSummary": {
+    "initialScheduledRuns": 12,
+    "pinned": 9,
+    "unchanged": 2,
+    "busy": 1,
+    "quotaFailedTurns": 8,
+    "completed": 8,
+    "manualContinuationsOfCompleted": 4
+  }
+}

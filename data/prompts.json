@@ -216,6 +216,13 @@
       "publishedDate": "2026-12-12",
       "baselineSha": "35d7cf5fc12edd14c428a03abffaaca3e27a1d40",
       "sha256": "7c7479ad815fac178338a624a36cde8903c151d7ec4dcb97b7d0326cbc8f6af0"
+    },
+    {
+      "versionNumber": 32,
+      "title": "Model the Bunny Burrow story as joining two sets",
+      "publishedDate": "2026-12-12",
+      "baselineSha": "da5d298d1b7fc32043e518bdbc17e0b78ce16255",
+      "sha256": "3aeefc428a9ca7720d3a6b7e08c5d4724043e475e26bf5637cf245cc9c582c90"
     }
   ],
   "2": [

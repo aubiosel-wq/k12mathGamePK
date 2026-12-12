@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "35d7cf5fc12edd14c428a03abffaaca3e27a1d40",
+      "sha": "da5d298d1b7fc32043e518bdbc17e0b78ce16255",
       "items": [
         10,
         8,
@@ -746,7 +746,7 @@
         8,
         8,
         4,
-        6,
+        5,
         5,
         5,
         4,
@@ -763,13 +763,13 @@
       "dims": [
         25,
         20,
-        20,
+        19,
         15,
         10,
         10
       ],
-      "total": 100,
-      "stage": "先数精确尾部",
+      "total": 99,
+      "stage": "多行频数与平局",
       "status": "通过",
       "thisReview": true
     },

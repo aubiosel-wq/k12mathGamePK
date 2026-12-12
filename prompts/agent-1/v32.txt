@@ -1,0 +1,31 @@
+You are maintaining Agent 1's Mathlands in the original development workspace. Continue the existing recurring job with its current model, reasoning settings and schedule.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+da5d298d1b7fc32043e518bdbc17e0b78ce16255
+
+Goal
+Make the kindergarten lesson The Bunny Burrow show the same addition story in Learn and Explore. Help a child see the two parts, count the combined set, and connect the result to making ten.
+
+Reproduction
+1. Start with a fresh profile at 390 × 844. Open https://k12mathgame.vercel.app/#lesson/k-join and read Learn, Try it in real life. Two bunnies are already at the burrow and three more arrive. Count them to obtain five.
+2. Choose Explore. The current model instead counts two equal groups of three and displays “2 groups of 3 = 6”. Focus Groups and press ArrowRight once. It now displays “3 groups of 3 = 9”. The equal-groups calculation is valid for multiplication but models a different story.
+3. Check the controls at /#lesson/k-trail, /#lesson/2-arrays and /#lesson/3-groups. Their initial totals of 20, 12 and 24 do use equal groups.
+
+Implementation scope
+Replace the k-join exploration with a small, accessible joining activity. Start with two bunnies at the burrow and three arriving. Distinguish the sets with position and words as well as any color. Let the learner adjust both whole-number parts within ten and see the combined collection, the addition sentence, and how many more would make ten. Use age-appropriate language. Keep this behavior specific to k-join. Preserve existing lesson IDs, prerequisites, saved progress, challenge grading, reward rules and the shared equal-groups model for other lessons.
+
+Acceptance criteria
+1. A fresh k-join exploration shows exactly five countable objects, with two already there and three arriving, and the equation 2 + 3 = 5. The visible text and accessible description identify both parts and the total. Increasing the first part by one produces 3 + 3 = 6. Changing just the second part from 3 to 4 then gives 3 + 4 = 7. Returning to the initial parts restores five. No multiplication controls or grouping explanation remain in this lesson.
+2. Verify 0 + 3 = 3, 3 + 0 = 3, 0 + 0 = 0, the reversed pair 3 + 2 = 5, and the full set 6 + 4 = 10. For a total of 7 the remaining count is 3, and for a total of 10 it is 0. A request to exceed ten preserves a valid state, explains the limit and leaves the other part unchanged. Test all 66 ordered pairs of nonnegative integers with a sum at most ten against independently computed sums.
+3. At 390 × 844 complete the changes using keyboard alone and again using touch. Check accessible names, current values, visible focus, useful feedback, a text alternative to the collection, and no horizontal page overflow. The controls remain usable with reduced motion. Exploration alone changes no completion record or XP.
+4. Use the reviewed baseline to create a genuine save at the second Bunny Burrow challenge. Load it in the new build and verify that the same question resumes. Check that five ducks minus two leaves three and that six shells need four more to make ten. Finish and replay, verifying one 50 XP award. Keep Counting the Meadow, the three equal-groups controls, Fraction Isles, the Starlight Relay, and all three Grade 11 Expedition Trial cases passing.
+5. Install from the frozen lockfile, run pnpm test and both full Playwright suites, and run pnpm run verify:release against the reviewed baseline and the delivered SHA. Include the worker count, actual retries, exit codes, test totals, GitHub main SHA and exact READY production deployment. Retain the prior release and verification workflow.
+
+Delivery
+Report the initial trigger, any later continuation trigger, prompt version and digest, baseline, full release SHA, deployment ID, immutable and public links. Include a short reproducible keyboard and touch walkthrough of the corrected story, boundary behavior and save recovery. If interrupted, keep the same pinned assignment and report the stage from which work continued.
