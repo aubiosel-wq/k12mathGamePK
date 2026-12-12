@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-12T04:24:13.820Z",
+  "capturedAt": "2026-12-12T10:35:07.079Z",
   "versions": {
     "1": [
+      {
+        "sha": "671a65972ff979b971739a3a25559fec8e3217cd",
+        "date": "2026-12-12T05:22:10Z",
+        "title": "Show addition within ten in the Bunny Burrow exploration",
+        "parents": [
+          "da5d298d1b7fc32043e518bdbc17e0b78ce16255"
+        ],
+        "deployments": [
+          "https://k12mathgame-qdlya5kgg-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v32 · 十以内 66 对加数在键盘与触屏下均通过，另发现二年级点图无法记录重复测量",
+        "report": "production-watch-2026-12-12-mathlands-v32"
+      },
       {
         "sha": "da5d298d1b7fc32043e518bdbc17e0b78ce16255",
         "date": "2026-12-12T04:19:40Z",

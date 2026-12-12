@@ -1,0 +1,31 @@
+You are maintaining Agent 1's Mathlands in its original development workspace. Keep the existing recurring job, model, reasoning settings and three-hour cadence.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+671a65972ff979b971739a3a25559fec8e3217cd
+
+Goal
+Let Grade 2 learners create and read a line plot in The Birdwatchers’ Chart. Make one X stand for one measured leaf, with equal lengths stacked above the same tick. Give the learner a way to produce the situation described in the second challenge.
+
+Reproduction
+1. Open https://k12mathgame.vercel.app/#lesson/2-graphs at 390 × 844 in a new browser profile. In Learn, choose Picture it. The instructions describe putting an X above each leaf length and stacking matching observations.
+2. Choose Explore. The current view compares two marks at 4 and 6 and reports a distance of 2. Move First mark one step right and Second mark one step left. At 5 and 5 the result is “5 = 5” and “The two marks are 0 units apart.” The learner cannot add a third observation or read a frequency of three at 5 cm.
+3. Choose Start challenge, answer 6 to the owl question and continue. The second question asks what three Xs above 5 cm mean. Check /#lesson/2-rulers as a control. Its model does need a distance between two marks.
+
+Implementation scope
+Give 2-graphs a dedicated whole-centimetre line plot with a labelled axis, a key, a way to select and record a length, undo and reset. Start with two observations at 4 cm and 6 cm. Count every observation, including repeated lengths. Keep the chart, text equivalent and controls synchronized. Use simple instructions that connect the plot to the lesson. Keep the shared number-line comparison for other lessons. Preserve the existing question order, grading, prerequisites, progress, and XP rules. Leave other lessons and the scheduler unchanged.
+
+Acceptance criteria
+1. The initial plot shows one X at 4 cm and one at 6 cm. Selecting 5 cm alone changes no counts. Record 5 cm three times and check that the stack grows from one to three separate Xs at 5. The other two marks remain, the total is five and the frequency at 5 cm is three. The accessible description and visible text explain that three leaves are each 5 cm long. Verify the frequencies and total separately.
+2. Undo once to obtain two at 5 cm and four overall. Add 4 cm to obtain frequencies of 2, 2 and 1 at 4, 5 and 6 cm. Undo the most recent observation and verify that the correct stack changes. Reset to the initial two observations. Check the smallest and largest supported lengths, at least one empty tick and an all-equal sample. If a capacity is reached, explain it without losing observations. Compare every rendered stack and text count against an independent tally.
+3. At 390 × 844 complete the sequence with keyboard alone and again with touch. Check control names, visible focus, feedback for recorded lengths, axis labels, text alternatives, and no page-level horizontal overflow. The marks remain countable and distinguishable without color. With reduced motion enabled, adding, undoing and resetting remain usable. Exploration awards no XP and does not complete a challenge.
+4. On the reviewed baseline create a real save after answering 6 correctly on the first question. Reopen it in the new build, use the plot and resume the second question. Verify the incorrect answer feedback and that “Three leaves are 5 cm long” is accepted. Complete, reload and replay with one 50 XP award. Keep The Carpenter’s Ruler at 2 and 9 with distance 7, Bunny Burrow with all 66 addition pairs, Fraction Isles, Starlight Relay and the Expedition Trial regression paths passing.
+5. Use the frozen lockfile, run pnpm test and both whole Playwright suites, and run pnpm run verify:release against the reviewed baseline and the exact delivered SHA. Record test totals, exits, workers, retries, GitHub main and the READY Vercel production deployment. Keep the established release process.
+
+Delivery
+Report the actual initial trigger and any continuation trigger, prompt version and digest, baseline, full delivered SHA, deployment ID, production and immutable URLs. Include keyboard and touch reproduction steps, the observed stack counts before and after undo, the save result, and any remaining limitations. Keep the pinned version if interrupted and resume from the existing checkpoint.

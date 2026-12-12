@@ -223,6 +223,13 @@
       "publishedDate": "2026-12-12",
       "baselineSha": "da5d298d1b7fc32043e518bdbc17e0b78ce16255",
       "sha256": "3aeefc428a9ca7720d3a6b7e08c5d4724043e475e26bf5637cf245cc9c582c90"
+    },
+    {
+      "versionNumber": 33,
+      "title": "Stack repeated leaf measurements in the Grade 2 line plot",
+      "publishedDate": "2026-12-12",
+      "baselineSha": "671a65972ff979b971739a3a25559fec8e3217cd",
+      "sha256": "66966929f86540aa7c8eb84534530680c7b4d5fee313c8bca8e1c8094371116a"
     }
   ],
   "2": [
