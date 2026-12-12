@@ -1,5 +1,6 @@
 [
   { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
+  { "id": "production-watch-2026-12-13-mathlands-v34", "title": "Mathlands v34 丝带点图复验与三年级图例抽查", "category": "生产复验", "type": "production-review", "date": "2026-12-13", "summary": "键盘与触屏各验证 64 对长度的频数、总长与长度差。三年级说明未随操作更新，另缺测量点图，附英文 v35。" },
   { "id": "production-watch-2026-12-12-mathlands-v33", "title": "Mathlands v33 叶长点图复验与分数测量抽查", "category": "生产复验", "type": "production-review", "date": "2026-12-12", "summary": "键盘与触屏共核对 134 个状态，旧档恢复及一次性奖励通过。四年级无法在点图上合并或比较丝带长度，附英文 v34。" },
   { "id": "production-watch-2026-12-12-mathlands-v32", "title": "Mathlands v32 兔子加法复验与二年级点图抽查", "category": "生产复验", "type": "production-review", "date": "2026-12-12", "summary": "键盘和触屏各验证 66 对加数，旧档仅奖励一次。二年级点图无法堆叠同一长度的记录，附英文 v33。" },
   { "id": "automation-weekly-2026-12-12", "title": "七个 Agent 的自动迭代周报 · 2026 年 12 月 12 日", "category": "定时任务", "type": "automation-review", "date": "2026-12-12", "summary": "三方有定时执行证据，两方交付新代码。核对 8 轮独立验收、4 轮人工续跑、PK 复核空档和两个待确认部署。" },

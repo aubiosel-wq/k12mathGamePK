@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-12T13:37:44.604Z",
+  "capturedAt": "2026-12-12T16:34:03.550Z",
   "versions": {
     "1": [
+      {
+        "sha": "8a9c7511a88617304a9e91c8424fdd47a1d41cbd",
+        "date": "2026-12-12T14:26:32Z",
+        "title": "Build and compare eighth-meter scraps in the Grade 4 Ribbon Line Plot",
+        "parents": [
+          "d94a26ad9286dbfa65d6ec96802846d62696a058"
+        ],
+        "deployments": [
+          "https://k12mathgame-mhfg78yqh-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v34 · 四年级丝带点图的 64 对长度分别通过键盘与触屏验收，三年级比例说明和测量图待完善",
+        "report": "production-watch-2026-12-13-mathlands-v34"
+      },
       {
         "sha": "d94a26ad9286dbfa65d6ec96802846d62696a058",
         "date": "2026-12-12T11:22:08Z",

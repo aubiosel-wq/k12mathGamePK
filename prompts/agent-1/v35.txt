@@ -1,0 +1,31 @@
+You are maintaining Agent 1's Mathlands in its original development workspace. Keep the existing three-hour job, its model, reasoning settings and release process.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+8a9c7511a88617304a9e91c8424fdd47a1d41cbd
+
+Goal
+Help Grade 3 learners tell when one picture represents several items and when one X represents one measurement. In The Scaled Map Key, let them build both examples from the challenges and switch between them without losing their work.
+
+Reproduction
+1. Open https://k12mathgame.vercel.app/#lesson/3-data at 390 × 844 in a fresh profile. Choose Learn, then Picture it. The explanation asks the learner to place one X above each measured length on a line marked in halves or quarters of an inch.
+2. Choose Explore. The initial model shows 4 groups of 5 = 20. Press ArrowRight twice on Groups and ArrowLeft once on Items per group. The result changes to 6 groups of 4 = 24 while the caption still says “Four symbols worth five each represent twenty observations.” There is no way to place three Xs at 2½ inches.
+3. Choose Start challenge. Answer 24 for six stars representing four books each and continue. The second question asks what three Xs above 2½ inches mean. The correct answer is “Three nails measure 2½ inches”.
+
+Implementation scope
+Keep the existing scale example and its adjustable group and scale controls. Give 3-data an accessible switch between a scaled picture example and a measurement line plot. Make the key and explanation agree with the current values. Label what one symbol represents in each view. In the measurement view, allow selection and recording on a uniformly spaced quarter-inch axis covering at least 2, 2¼, 2½, 2¾ and 3 inches. Provide undo, clear and reset. Start with an empty measurement plot. Count repeated lengths, keep measurements exact and make each X individually visible. Preserve both views during switches within the same exploration. Keep the current IDs, question order, grading, prerequisites, save format and XP rules. Limit changes to this lesson and narrowly shared components. Preserve the other lessons and their controls.
+
+Acceptance criteria
+1. The scale view starts with four symbols worth five each and a total of 20. Setting six symbols worth four each shows 24. The caption, visual key, visible counts and text alternative all agree after each edit. Cover one symbol, a scale of one and both controls at their supported limits. A learner can count the symbols and identify the value of one picture. Keep the original product calculation available.
+2. After setting six symbols worth four, open the line plot. One X stands for one nail. Selecting 2½ inches alone adds nothing. Record that length three times. The stack grows to three distinct Xs and the text explains that three nails each measure 2½ inches. The total is three. The scale value of four must never multiply the number of observations. Add one at 2¼ and one at 2¾. Expect five nails overall and frequencies of 1, 3 and 1 at the three occupied ticks. Switch back to see 6 × 4 = 24, change the scale and return. Verify the plot and selected length have not changed.
+3. Change the selected length before undo. Confirm that undo removes the last recorded nail. Verify empty, single, all-equal and mixed samples, the endpoint ticks, any capacity message and recovery, clear and reset. Reset the active view without erasing the other view. Independently tally the frequencies for all 25 ordered pairs of the five required quarter-inch ticks. Compare individual X positions, every count, units, accessible descriptions and total. Verify zero counts at empty ticks.
+4. At 390 × 844 with reduced motion, complete both sample sequences and switch views with keyboard alone and again with touch. Check visible focus, control names, feedback after edits, legible tick labels, non-color cues and no horizontal page overflow. Exploration does not earn XP or complete a challenge. Use the reviewed release to create a real save after answering 24 and advancing to question two. Load it in the new build, use both views and resume the same question. Check feedback for “Two nails measure 3 inches”, then choose “Three nails measure 2½ inches”. Complete, reload and replay with one 50 XP award.
+5. Keep the Grade 2 leaf plot, the Grade 4 ribbon plot and all 64 length pairs, the Grade 5 Sample Bench, shared equal-group lessons, Bunny Burrow, Fraction Isles, Starlight Relay and all three Expedition Trial cases passing. Install from the frozen lockfile. Run pnpm test, the full local and production Playwright suites and pnpm run verify:release with the reviewed baseline and the exact delivered commit. Record actual worker counts, retries, totals and exit codes. Verify GitHub main and the READY production alias.
+
+Delivery
+Report the actual initial trigger and any continuation, the pinned prompt version and digest, baseline, full delivered SHA, deployment ID, public and immutable URLs. Include the two input walkthroughs, observed values before and after switching views, ordered-pair results, the real save test and any limitations. If interrupted, keep the same pinned assignment and resume from the recorded checkpoint.

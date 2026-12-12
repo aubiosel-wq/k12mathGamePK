@@ -237,6 +237,13 @@
       "publishedDate": "2026-12-12",
       "baselineSha": "d94a26ad9286dbfa65d6ec96802846d62696a058",
       "sha256": "0d9ffdc383c6b5a313c962912396a67898ad149e82697f65a89b5450533c0d11"
+    },
+    {
+      "versionNumber": 35,
+      "title": "Connect scaled pictures and quarter-inch measurements in The Scaled Map Key",
+      "publishedDate": "2026-12-13",
+      "baselineSha": "8a9c7511a88617304a9e91c8424fdd47a1d41cbd",
+      "sha256": "e2fb836f6742114c78071ffa3a631f13d3f6dcbc088741b06f4ee7266ff6911b"
     }
   ],
   "2": [
