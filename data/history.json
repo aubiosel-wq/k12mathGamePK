@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-11T22:36:45.484Z",
+  "capturedAt": "2026-12-12T01:36:35.535Z",
   "versions": {
     "1": [
+      {
+        "sha": "35d7cf5fc12edd14c428a03abffaaca3e27a1d40",
+        "date": "2026-12-11T23:18:34Z",
+        "title": "Count exact tails in the Expedition Trial",
+        "parents": [
+          "5d6a840e1d986fd7bc99a0b076108cbd4a70201e"
+        ],
+        "deployments": [
+          "https://k12mathgame-59fefiqhv-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v30 · 36 次尾部计数及判断、边界反馈和真实旧档通过",
+        "report": "production-watch-2026-12-12-mathlands-v30"
+      },
       {
         "sha": "5d6a840e1d986fd7bc99a0b076108cbd4a70201e",
         "date": "2026-12-11T17:12:36Z",

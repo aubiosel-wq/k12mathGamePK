@@ -1,0 +1,29 @@
+You are maintaining Agent 1's Mathlands in the original development workspace and recurring job.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+35d7cf5fc12edd14c428a03abffaaca3e27a1d40
+
+Goal
+Give Grade 11 learners a non-extreme Expedition Trial practice case. Have them add frequencies across several qualifying differences and count all assignments tied at the boundary.
+
+Reproduction
+Open /#lesson/g11-inference at 390 × 844 and choose Explore, Plan a test, Case 2, the lower-scores question, and 5%. Lock the plan and choose Count the tail. The result is d = −3, so one assignment qualifies. Both current plan cases have an extreme difference of magnitude 3.
+
+Implementation scope
+Add a neutrally labelled Case 3 using the existing exact assignment in which A = [1, 5, 6] and B = [2, 3, 4]. Keep its scores and difference concealed until the learner opens a path from the locked plan. Reuse the three research questions, significance levels, ten signed frequency rows, and existing exact comparison for all three routes. After a correct count for Case 3, show the contribution of the qualifying rows and explain how tied assignments contribute to the total. Preserve the earlier cases, the simulation, Challenge, saves and XP.
+
+Acceptance criteria
+1. A new plan still defaults to Case 1. Case 3 is selectable before locking, and the locked summary identifies the case, direction and level. Both the visible and accessibility trees conceal the outcome before Reveal result, Practice the decision, or Count the tail opens. Opening any of the three paths shows A = [1, 5, 6], B = [2, 3, 4], and d = +1.
+2. In Case 3 at α = 5%, Count the tail starts with the same ten frequency rows and denominator 20. The Upper rule D ≥ +1 qualifies +1, +5/3, +7/3 and +3, with counts 3 + 2 + 1 + 1 = 7. Enter 4 to check feedback about adding frequencies and including equality. Enter 7 to reveal 7/20 (35%). The Lower rule D ≤ +1 gives 16/20 (80%), including all three +1 ties. The Two-sided rule |D| ≥ 1 gives 14/20 (70%), including three −1 and three +1 ties. Show qualifying counts and exact p after the correct entry.
+3. Explain that the three +1 ties occur in both inclusive one-sided totals, so 7 + 16 = 20 + 3. In the two-sided case the two boundary rows contribute six assignments. All three exact probabilities are above 5%. Continue to decision for the same locked plan, accept Above, and explain the evidence threshold under the no-effect model. Independently check that the worked reveal and direct practice use the same exact probabilities for Case 3. Verify Case 1 Upper and Case 2 Lower still yield 1/20 at the 5% boundary.
+4. At 390 × 844, use keyboard and touch to select Case 3, count, correct an error, decide, reset, and return. Check named fields, focus, feedback, text labels on qualifying rows and no horizontal overflow. A new plan clears the response and restores Case 1. Returning to the existing simulation preserves a nondefault seed, level, frequencies and trace. Generate a real v30 save at the second Challenge question, reopen it, use Case 3, finish and replay, and verify that the second question resumes and 50 XP is awarded once. Preserve the normal curve, packing, Fraction Isles, Starlight Relay, Map and Journal regression paths.
+5. Run pnpm install --frozen-lockfile, pnpm test, both full Playwright suites, and pnpm run verify:release against the reviewed baseline and delivered SHA. Record totals, exits, worker counts, retries, and the exact READY production deployment.
+
+Delivery
+Record the actual trigger, pinned prompt version and digest, baseline and delivered SHA, Vercel deployment ID, production and immutable URLs. Include the three Case 3 calculations and reproducible keyboard and touch steps from a new plan to a correct count and decision.

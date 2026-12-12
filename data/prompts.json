@@ -209,6 +209,13 @@
       "publishedDate": "2026-12-12",
       "baselineSha": "5d6a840e1d986fd7bc99a0b076108cbd4a70201e",
       "sha256": "93ae14aa2d9d029dc4393ec9fdb16d4d9a923f3fb8c627363124b9f903aed5e9"
+    },
+    {
+      "versionNumber": 31,
+      "title": "Count exact tails with several qualifying differences and tied assignments",
+      "publishedDate": "2026-12-12",
+      "baselineSha": "35d7cf5fc12edd14c428a03abffaaca3e27a1d40",
+      "sha256": "7c7479ad815fac178338a624a36cde8903c151d7ec4dcb97b7d0326cbc8f6af0"
     }
   ],
   "2": [

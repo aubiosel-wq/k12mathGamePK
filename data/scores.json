@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "5d6a840e1d986fd7bc99a0b076108cbd4a70201e",
+      "sha": "35d7cf5fc12edd14c428a03abffaaca3e27a1d40",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 100,
-      "stage": "显著性判断练习",
+      "stage": "先数精确尾部",
       "status": "通过",
       "thisReview": true
     },
