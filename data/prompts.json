@@ -265,6 +265,13 @@
       "publishedDate": "2026-12-13",
       "baselineSha": "ffc966d0604f7a13eeca8fa1e92edab5c218d45d",
       "sha256": "414c19748f8116aed1b4f23661732f0275fb0fc33529336fc5395a9b8a0ae9e4"
+    },
+    {
+      "versionNumber": 39,
+      "title": "Build, compare and skip-count three-digit numbers in Grade 2 The Hundred Crate",
+      "publishedDate": "2026-12-13",
+      "baselineSha": "62828d5688e9f90ac41b71e665226239b7c29768",
+      "sha256": "dbcd1f849e74779ba044c22e4a29da5ae10ee295bda4db581ce4f8ede00b0df5"
     }
   ],
   "2": [

@@ -1,0 +1,31 @@
+You maintain Agent 1's Mathlands in the original development workspace. Keep your current model, reasoning settings, three-hour schedule and release process.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+62828d5688e9f90ac41b71e665226239b7c29768
+
+Goal
+Help a second grader build 243 with two hundreds, four tens and three ones, explain the zero in 205 and 406, and count by hundreds from 125 through 225 to 325. Extend the lesson's own exploration while preserving the working Grade 1 activity.
+
+Reproduction
+1. At 390 × 844, open https://k12mathgame.vercel.app/#lesson/2-place in a fresh profile. Choose Learn and Picture it. The explanation asks for hundreds, tens and ones, including an empty tens column in 205.
+2. Choose Explore. It starts with 5 groups of 10 = 50. Focus Items per group and press ArrowRight twice. The total changes to 55 and 60 while the caption still says “Five tens count out fifty items.” Set Groups to its maximum of six. With twelve per group the largest possible total is 72. There are no hundreds or separate ones.
+3. Start the challenge. Answer 406 for four hundreds, zero tens and six ones. The next question asks what comes after 225 when counting by hundreds from 125. Reload, try 226 and then 325. The challenge grades correctly. Neither answer can be built in Explore.
+
+Implementation scope
+Give 2-place a dedicated place-value activity. Start with 243 and an easy way to show 205, 406 and 125. Let children see and count hundreds, tens and ones separately. One hundred must clearly equal ten tens. Keep every column labeled, including an empty place. Show the numeral and expanded value. Let learners change a number by 1, 5, 10 or 100 in either direction, with a supported range of 0 through 999, and see a short sequence of actual skips. Make both directions, reset and comparison with a second number straightforward. Explain how a trade works across a place boundary and why the first differing digit decides a comparison. Keep the language short and concrete. Preserve the shared groups model in other lessons, curriculum links, IDs, questions, grading, saved progress and XP. Avoid unrelated changes.
+
+Acceptance criteria
+1. Verify 243 = 200 + 40 + 3. Build 205, 406, 460, 46, 600 and 0. Inspect the visible units, empty columns, numeral and accessible descriptions. In 406 the tens column must be empty with a visible zero. Compare 406 with 460, 46, 405 and 406. Explain each result using the first different place or equality. Reset must restore the starting state.
+2. Demonstrate 125 → 225 → 325 and back by hundreds, 95 → 100 → 105 by fives and 195 → 205 by tens. Check 9 ↔ 10, 99 ↔ 100, 109 ↔ 110, 399 ↔ 400 and 998 ↔ 999 by ones. A step outside the supported range must explain the limit and leave the number, comparison and sequence unchanged. Clearing or resetting a sequence must not leave a stale equation.
+3. Independently check the representation of all 1,000 values. Check all four step sizes in both directions from each starting value, including rejected steps, against numeric arithmetic. A fast model test is fine for the transitions. Use an independent comparison oracle for ties and first differences in every place, including numbers with zeros. At 390 × 844 use keyboard alone and again touch for the examples, both limits, trades, comparison and reset. Check visible focus, text alternatives, feedback, reduced motion, readable units, no overlap or horizontal page overflow, and no XP or challenge progress from exploration alone.
+4. On the reviewed baseline answer 406 and advance to question two. Open that real save in the new build. Explore the three-digit model, resume the same question and reload. Answer 226 and check retry feedback with zero XP. Answer 325, complete, reload and replay. Confirm exactly one 50 XP award and an unchanged original completion record.
+5. Preserve both Grade 1 piles for 0 through 120, all 14,641 comparisons, the 343 voting triples and 1,029 fruit comparisons, the shared equal-group results of 20, 12 and 24, kindergarten sorting, Bunny Burrow, Grade 2 rulers and leaf measurements, Grade 3 scaled pictures and nails, Grade 4 ribbons, Grade 5 Sample Bench, Fraction Isles, Starlight Relay and the three Expedition Trial cases. Install with the frozen lockfile, run pnpm test, both full Playwright suites and pnpm run verify:release with the reviewed baseline and delivered SHA. Confirm GitHub main, the READY production alias and matching assets.
+
+Delivery
+Report the actual trigger and any continuation, pinned prompt version and SHA-256, baseline, full release SHA, deployment ID and public and immutable URLs. Include exact keyboard and touch steps, counts of representations and transitions checked, the old-save outcome, test totals, worker counts, retries, exit codes and any limits. If interrupted, resume the same pinned assignment.

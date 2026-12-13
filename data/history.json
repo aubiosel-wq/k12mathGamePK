@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-13T07:49:54.393Z",
+  "capturedAt": "2026-12-13T10:53:11.968Z",
   "versions": {
     "1": [
+      {
+        "sha": "62828d5688e9f90ac41b71e665226239b7c29768",
+        "date": "2026-12-13T08:32:07Z",
+        "title": "Build, trade and compare tens and ones through 120 at the Grade 1 mill",
+        "parents": [
+          "ffc966d0604f7a13eeca8fa1e92edab5c218d45d"
+        ],
+        "deployments": [
+          "https://k12mathgame-f3u5demkd-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v38 · 两侧各验证 121 个数、14,641 组比较通过，二年级百位课仍缺百位模型",
+        "report": "production-watch-2026-12-13-mathlands-v38"
+      },
       {
         "sha": "ffc966d0604f7a13eeca8fa1e92edab5c218d45d",
         "date": "2026-12-13T05:29:53Z",

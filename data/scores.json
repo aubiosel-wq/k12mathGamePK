@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "ffc966d0604f7a13eeca8fa1e92edab5c218d45d",
+      "sha": "62828d5688e9f90ac41b71e665226239b7c29768",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 99,
-      "stage": "一年级水果投票",
+      "stage": "一年级十位与个位",
       "status": "通过",
       "thisReview": true
     },
