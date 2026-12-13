@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-12T19:39:37.403Z",
+  "capturedAt": "2026-12-13T01:45:40.620Z",
   "versions": {
     "1": [
+      {
+        "sha": "4f43bf999062e178daad23d0ac4e2c552194891c",
+        "date": "2026-12-12T23:28:40Z",
+        "title": "Sort the same six buttons by color and shape in kindergarten",
+        "parents": [
+          "5f5c5148a55fdb6136a2c6d860d8a96c63d3ed9d"
+        ],
+        "deployments": [
+          "https://k12mathgame-odzm7n24n-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v36 · 两种输入各验证 12 组分类及 118 个状态，一年级投票课仍缺三行计数",
+        "report": "production-watch-2026-12-13-mathlands-v36"
+      },
       {
         "sha": "5f5c5148a55fdb6136a2c6d860d8a96c63d3ed9d",
         "date": "2026-12-12T17:26:14Z",

@@ -1,0 +1,31 @@
+You are maintaining Agent 1's Mathlands in the original development workspace. Keep your current model, reasoning settings, three-hour scheduled job and release process.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+4f43bf999062e178daad23d0ac4e2c552194891c
+
+Goal
+Help a Grade 1 learner count and compare votes in Vote for a Snack. Show why five apple votes are two more than three pear votes and how to find the total when a third fruit receives votes.
+
+Reproduction
+1. At 390 × 844 open https://k12mathgame.vercel.app/#lesson/1-data with a fresh profile. Choose Learn and Picture it. The lesson asks the learner to line up stickers from a common starting point for apples, pears and plums.
+2. Choose Explore. The current model shows two marks at 3 and 5. Focus First mark and press ArrowRight three times. The displayed distances are 1, 0 and 1, yet the caption keeps saying “Five votes is two more than three votes.” Even when the marks coincide, the explanation describes a difference of two.
+3. Choose Start challenge. Answer 2 for the apple and pear question. The next question asks how many children voted when two chose plums, three chose pears and four chose apples. The answer is 9. Explore cannot represent all three counts together.
+
+Implementation scope
+Give 1-data its own three named rows of individually countable, aligned stickers. One sticker represents one vote. Start with five apples, three pears and zero plums. Give a child an easy way to add or remove one vote from any row, clear all votes and reset the original example. Support values from zero through at least six per fruit. Show each count, the overall total, the leading fruit or tie, and a comparison of two named fruits. Allow any two different fruits to be compared. Help children see the matching pairs and extra stickers without depending on color. Use short Grade 1 language. Keep unrelated lessons, the shared distance model, lesson IDs, prerequisites, challenge order, grading, saves, XP and scheduling unchanged.
+
+Acceptance criteria
+1. Verify five apple stickers, three pear stickers, an empty plum row and eight votes in all. Compare apples with pears. Show three matches and two extra apple votes. Increase pears to four, five and six. The totals should be 9, 10 and 11. The comparisons should progress from one more apple, to a tie, to one more pear. Ensure that the picture, key, captions, counts, comparison and text equivalent all update together. No stale number-line caption or distance controls remain in this lesson.
+2. Build four apples, three pears and two plums. Verify nine votes overall and compare each pair, including the two-vote difference between apples and plums. Test an empty chart, one vote, a tie between two leaders, a three-way tie with votes, zero for one fruit and the supported maximum. Do not name a winner when there are no votes. An attempt beyond either limit must preserve the other rows and all counts. Clear and reset must be distinguishable.
+3. Independently enumerate all 343 ordered triples from zero through six votes per fruit. For every triple compare the rendered stickers and all row counts, total, leading fruit or tie, and the reported comparison with an independent tally. Check each of the three possible fruit pairs across the exercise. Use a browser check for the two challenge examples and boundary cases with keyboard alone and again with touch at 390 × 844. Check accessible names, focus, edit feedback, legible rows with the same origin and spacing, reduced motion and no horizontal page overflow. Exploration alone changes no challenge progress or XP.
+4. On the reviewed baseline actually answer 2 on the first question and advance to question two. Open that save in the new build, explore the chart and return to the same question. Submit 8, check the retry feedback and zero XP, then choose 9. Complete, reload and replay with one 50 XP award and an unchanged completion record.
+5. Keep The Carpenter’s Ruler at 2 and 9 with distance 7, the kindergarten sorting activity and all 12 button and rule combinations, Bunny Burrow, Grade 2 leaf counts, Grade 3 scaled pictures and nail measurements, all 64 Grade 4 ribbon pairs, the Grade 5 Sample Bench, Fraction Isles, Starlight Relay and the three Expedition Trial cases passing. Install from the frozen lockfile. Run pnpm test, both complete Playwright suites and pnpm run verify:release with the reviewed baseline and the exact delivered SHA. Report test counts, worker counts, retries, exit codes, GitHub main and the READY production alias.
+
+Delivery
+Report the actual trigger and any continuation, pinned prompt version and digest, reviewed baseline, full delivered SHA, deployment ID and both public and immutable URLs. Include the keyboard and touch steps, the counts and comparisons for both examples, the exhaustive check results, the real save outcome and any remaining limitations. If interrupted, resume from the recorded checkpoint with the same pinned assignment.

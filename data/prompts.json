@@ -251,6 +251,13 @@
       "publishedDate": "2026-12-13",
       "baselineSha": "5f5c5148a55fdb6136a2c6d860d8a96c63d3ed9d",
       "sha256": "ebd4c96cbe47c39eb8372d048f8b159a1b00c602877428fbb429aa6b0d8beba2"
+    },
+    {
+      "versionNumber": 37,
+      "title": "Count and compare three fruit choices in Grade 1 Vote for a Snack",
+      "publishedDate": "2026-12-13",
+      "baselineSha": "4f43bf999062e178daad23d0ac4e2c552194891c",
+      "sha256": "f2459f303816393e52b52418b124e005994f105a46bf24465e5ad53ab0ccac22"
     }
   ],
   "2": [
