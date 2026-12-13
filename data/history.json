@@ -1,7 +1,27 @@
 {
-  "capturedAt": "2026-12-13T10:53:11.968Z",
+  "capturedAt": "2026-12-13T23:03:40.422Z",
   "versions": {
     "1": [
+      {
+        "sha": "2b9f6d9a3030a3e5a61a2f90029ff88b729b735f",
+        "date": "2026-12-13T15:52:53Z",
+        "title": "Build and compare hundreds, tens and ones in the Grade 2 Hundred Crate",
+        "parents": [
+          "62828d5688e9f90ac41b71e665226239b7c29768"
+        ],
+        "deployments": [],
+        "pending": true,
+        "stage": "源码复验通过",
+        "report": "source-review-2026-12-14-mathlands-v39",
+        "note": "提示词 v39 · 百位课本地 140 项通过，线上 402，保留 v38 基线",
+        "sourceReview": {
+          "status": "passed",
+          "lockedInstall": true,
+          "unitPassed": 178,
+          "localBrowserPassed": 140,
+          "productionAccepted": false
+        }
+      },
       {
         "sha": "62828d5688e9f90ac41b71e665226239b7c29768",
         "date": "2026-12-13T08:32:07Z",

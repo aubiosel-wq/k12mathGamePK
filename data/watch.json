@@ -1,9 +1,9 @@
 {
-  "observedAt": "2026-12-13T10:51:57.925Z",
+  "observedAt": "2026-12-13T23:01:21.014Z",
   "agents": [
     {
       "agentId": 1,
-      "headSha": "62828d5688e9f90ac41b71e665226239b7c29768",
+      "headSha": "2b9f6d9a3030a3e5a61a2f90029ff88b729b735f",
       "pullRequests": [],
       "deploymentRecords": [],
       "production": {
@@ -113,6 +113,12 @@
       "headSha": "b7d1190c767e189741cfbaf1fbaa94c4a54b3c63",
       "reason": "Scheduled v4 at the expected model and effort. Locked source and public browser suites passed 7/7 each. The GitHub status and public marker agree, with immutable deployment HTTP 401 and external metadata HTTP 403.",
       "report": "/reports/production-watch-2026-12-10-prismia-v4"
+    },
+    {
+      "agentId": 1,
+      "headSha": "2b9f6d9a3030a3e5a61a2f90029ff88b729b735f",
+      "reason": "v39 passed independent source checks. The last observed public fingerprint belongs to v38. Production still points to v38 and returns HTTP 402. Recheck this SHA after deployment and public access recover.",
+      "report": "/reports/source-review-2026-12-14-mathlands-v39"
     }
   ]
 }

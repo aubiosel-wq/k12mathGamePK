@@ -10,7 +10,7 @@ import { readJson, runtimeDir, writeJson } from '../lib/local-state.mjs';
 import { digest } from '../lib/production.mjs';
 import { reconcileRelease } from '../lib/release.mjs';
 import { journal } from '../lib/run-journal.mjs';
-import { deploymentId, readVercelAlias, vercel, vercelApi } from '../lib/vercel.mjs';
+import { checkPublishQuota, deploymentId, readVercelAlias, vercel, vercelApi } from '../lib/vercel.mjs';
 
 const execute = promisify(execFile);
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -82,7 +82,13 @@ async function findDeployment(pending) {
   return result && { id: result.uid, state: result.readyState };
 }
 
-async function deploy(sha) {
+async function deploy(sha, { retryQuota }) {
+  if (retryQuota) {
+    const linked = await readJson(join(root, '.vercel', 'project.json'));
+    if (/^team_[a-z0-9]+$/i.test(linked?.orgId)) {
+      await checkPublishQuota(() => vercelApi(`/v2/teams/${linked.orgId}`, scope));
+    }
+  }
   const staging = await mkdtemp(join(tmpdir(), 'pk-release-'));
   const checkout = join(staging, 'source');
   try {

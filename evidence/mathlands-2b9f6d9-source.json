@@ -1,0 +1,1976 @@
+{
+  "status": "source-only",
+  "releaseSha": "2b9f6d9a3030a3e5a61a2f90029ff88b729b735f",
+  "reviewedPrompt": {
+    "versionNumber": 39,
+    "title": "Build, compare and skip-count three-digit numbers in Grade 2 The Hundred Crate",
+    "publishedDate": "2026-12-13",
+    "baselineSha": "62828d5688e9f90ac41b71e665226239b7c29768",
+    "sha256": "dbcd1f849e74779ba044c22e4a29da5ae10ee295bda4db581ce4f8ede00b0df5"
+  },
+  "reviewedProductionSha": "62828d5688e9f90ac41b71e665226239b7c29768",
+  "releaseDeploymentId": null,
+  "development": {
+    "initialTrigger": "scheduled",
+    "appStartedAt": "2026-12-13T11:24:49.000Z",
+    "pinnedAt": "2026-12-13T11:26:51.298Z",
+    "interruptedAt": "2026-12-13T11:29:51.000Z",
+    "stageAtInterruption": "implementation",
+    "continuationTrigger": "manual",
+    "continuedAt": "2026-12-13T15:39:16.000Z",
+    "githubPushedAt": "2026-12-13T15:53:04.412Z",
+    "deploymentBlockedAt": "2026-12-13T15:53:43.120Z",
+    "checkpoint": "github-pushed",
+    "nextStage": "vercel-deploy"
+  },
+  "review": {
+    "trigger": "scheduled",
+    "appStartedAt": "2026-12-13T23:00:29.000Z",
+    "observedAt": "2026-12-13T23:01:21.014Z",
+    "productionAccepted": false
+  },
+  "sourceReview": {
+    "install": "pnpm install --offline --frozen-lockfile --ignore-scripts",
+    "node": {
+      "command": "pnpm test",
+      "passed": 178,
+      "failed": 0,
+      "exitCode": 0
+    },
+    "browser": {
+      "command": "pnpm run test:browser --workers=1 --global-timeout=900000 --retries=0",
+      "startTime": "2026-12-13T23:01:57.694Z",
+      "duration": 262796.358,
+      "expected": 140,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "exitCode": 0,
+      "workers": 1,
+      "retries": 0
+    },
+    "controls": {
+      "exhaustive": {
+        "signedSteps": {
+          "1": {
+            "accepted": 999,
+            "refused": 1
+          },
+          "5": {
+            "accepted": 995,
+            "refused": 5
+          },
+          "10": {
+            "accepted": 990,
+            "refused": 10
+          },
+          "100": {
+            "accepted": 900,
+            "refused": 100
+          },
+          "-100": {
+            "accepted": 900,
+            "refused": 100
+          },
+          "-10": {
+            "accepted": 990,
+            "refused": 10
+          },
+          "-5": {
+            "accepted": 995,
+            "refused": 5
+          },
+          "-1": {
+            "accepted": 999,
+            "refused": 1
+          }
+        },
+        "comparisons": {
+          "less": 499500,
+          "tie": 1000,
+          "greater": 499500
+        },
+        "firstDifference": {
+          "hundreds": 900000,
+          "tens": 90000,
+          "ones": 9000
+        },
+        "rendered": 1000,
+        "marks": [
+          4500,
+          4500,
+          4500
+        ],
+        "empty": [
+          100,
+          100,
+          100
+        ],
+        "progressUnchanged": true
+      },
+      "replay": {
+        "prior": "62828d5688e9f90ac41b71e665226239b7c29768",
+        "priorModel": {
+          "lesson": "Picture it\n\nDraw flats for hundreds, rods for tens, and dots for ones. For 205, leave the rods column empty.",
+          "initial": "- region \"Interactive mathematics model\":\n  - paragraph: Five tens count out fifty items.\n  - img \"5 groups of 10 = 50\"\n  - paragraph: 5 groups of 10 = 50\n  - paragraph: Count across the groups to find the total.\n  - text: Groups\n  - slider \"Groups\": \"5\"\n  - text: Items per group\n  - slider \"Items per group\": \"10\"",
+          "maximum": "- region \"Interactive mathematics model\":\n  - paragraph: Five tens count out fifty items.\n  - img \"6 groups of 12 = 72\"\n  - paragraph: 6 groups of 12 = 72\n  - paragraph: Count across the groups to find the total.\n  - text: Groups\n  - slider \"Groups\": \"6\"\n  - text: Items per group\n  - slider \"Items per group\": \"12\""
+        },
+        "modes": [
+          {
+            "input": "keyboard",
+            "viewport": "390x844",
+            "reducedMotion": true,
+            "steps": [
+              {
+                "action": "start",
+                "n": 243,
+                "b": 205,
+                "step": 1,
+                "sequence": "243",
+                "comparison": "243 > 205",
+                "message": "Pick Build to try a new number."
+              },
+              {
+                "action": "Build 205",
+                "n": 205,
+                "b": 205,
+                "step": 1,
+                "sequence": "205",
+                "comparison": "205 = 205",
+                "message": "205 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Build 460",
+                "n": 460,
+                "b": 205,
+                "step": 1,
+                "sequence": "460",
+                "comparison": "460 > 205",
+                "message": "You built 460."
+              },
+              {
+                "action": "Build 46",
+                "n": 46,
+                "b": 205,
+                "step": 1,
+                "sequence": "46",
+                "comparison": "46 < 205",
+                "message": "You built 46."
+              },
+              {
+                "action": "Build 600",
+                "n": 600,
+                "b": 205,
+                "step": 1,
+                "sequence": "600",
+                "comparison": "600 > 205",
+                "message": "600 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Build 0",
+                "n": 0,
+                "b": 205,
+                "step": 1,
+                "sequence": "0",
+                "comparison": "0 < 205",
+                "message": "You built 0."
+              },
+              {
+                "action": "Build 406",
+                "n": 406,
+                "b": 205,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 > 205",
+                "message": "406 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Compare with 460",
+                "n": 406,
+                "b": 460,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 < 460",
+                "message": "Look from left to right. Stop at the first difference."
+              },
+              {
+                "action": "Compare with 46",
+                "n": 406,
+                "b": 46,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 > 46",
+                "message": "Look from left to right. Stop at the first difference."
+              },
+              {
+                "action": "Compare with 405",
+                "n": 406,
+                "b": 405,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 > 405",
+                "message": "Look from left to right. Stop at the first difference."
+              },
+              {
+                "action": "Compare with 406",
+                "n": 406,
+                "b": 406,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 = 406",
+                "message": "Look from left to right. Stop at the first difference."
+              },
+              {
+                "action": "Reset",
+                "n": 243,
+                "b": 205,
+                "step": 1,
+                "sequence": "243",
+                "comparison": "243 > 205",
+                "message": "Pick Build to try a new number."
+              },
+              {
+                "action": "Build 125",
+                "n": 125,
+                "b": 205,
+                "step": 1,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "You built 125."
+              },
+              {
+                "action": "Count by 100",
+                "n": 125,
+                "b": 205,
+                "step": 100,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "Count by 100 from 125."
+              },
+              {
+                "action": "Add 100",
+                "n": 225,
+                "b": 205,
+                "step": 100,
+                "sequence": "125 → 225",
+                "comparison": "225 > 205",
+                "message": "125 + 100 = 225."
+              },
+              {
+                "action": "Add 100",
+                "n": 325,
+                "b": 205,
+                "step": 100,
+                "sequence": "125 → 225 → 325",
+                "comparison": "325 > 205",
+                "message": "225 + 100 = 325."
+              },
+              {
+                "action": "Subtract 100",
+                "n": 225,
+                "b": 205,
+                "step": 100,
+                "sequence": "225 → 325 → 225",
+                "comparison": "225 > 205",
+                "message": "325 − 100 = 225."
+              },
+              {
+                "action": "Subtract 100",
+                "n": 125,
+                "b": 205,
+                "step": 100,
+                "sequence": "325 → 225 → 125",
+                "comparison": "125 < 205",
+                "message": "225 − 100 = 125."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 125,
+                "b": 205,
+                "step": 100,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "Start again at 125."
+              },
+              {
+                "action": "Build 95",
+                "n": 95,
+                "b": 205,
+                "step": 100,
+                "sequence": "95",
+                "comparison": "95 < 205",
+                "message": "You built 95."
+              },
+              {
+                "action": "Count by 5",
+                "n": 95,
+                "b": 205,
+                "step": 5,
+                "sequence": "95",
+                "comparison": "95 < 205",
+                "message": "Count by 5 from 95."
+              },
+              {
+                "action": "Add 5",
+                "n": 100,
+                "b": 205,
+                "step": 5,
+                "sequence": "95 → 100",
+                "comparison": "100 < 205",
+                "message": "95 + 5 = 100. Trade 10 ones for 1 ten. Trade 10 tens for 1 hundred."
+              },
+              {
+                "action": "Add 5",
+                "n": 105,
+                "b": 205,
+                "step": 5,
+                "sequence": "95 → 100 → 105",
+                "comparison": "105 < 205",
+                "message": "100 + 5 = 105."
+              },
+              {
+                "action": "Subtract 5",
+                "n": 100,
+                "b": 205,
+                "step": 5,
+                "sequence": "100 → 105 → 100",
+                "comparison": "100 < 205",
+                "message": "105 − 5 = 100."
+              },
+              {
+                "action": "Subtract 5",
+                "n": 95,
+                "b": 205,
+                "step": 5,
+                "sequence": "105 → 100 → 95",
+                "comparison": "95 < 205",
+                "message": "100 − 5 = 95. Open 1 hundred into 10 tens. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 95,
+                "b": 205,
+                "step": 5,
+                "sequence": "95",
+                "comparison": "95 < 205",
+                "message": "Start again at 95."
+              },
+              {
+                "action": "Build 195",
+                "n": 195,
+                "b": 205,
+                "step": 5,
+                "sequence": "195",
+                "comparison": "195 < 205",
+                "message": "You built 195."
+              },
+              {
+                "action": "Count by 10",
+                "n": 195,
+                "b": 205,
+                "step": 10,
+                "sequence": "195",
+                "comparison": "195 < 205",
+                "message": "Count by 10 from 195."
+              },
+              {
+                "action": "Add 10",
+                "n": 205,
+                "b": 205,
+                "step": 10,
+                "sequence": "195 → 205",
+                "comparison": "205 = 205",
+                "message": "195 + 10 = 205. Trade 10 tens for 1 hundred."
+              },
+              {
+                "action": "Subtract 10",
+                "n": 195,
+                "b": 205,
+                "step": 10,
+                "sequence": "195 → 205 → 195",
+                "comparison": "195 < 205",
+                "message": "205 − 10 = 195. Open 1 hundred into 10 tens."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 195,
+                "b": 205,
+                "step": 10,
+                "sequence": "195",
+                "comparison": "195 < 205",
+                "message": "Start again at 195."
+              },
+              {
+                "action": "Build 9",
+                "n": 9,
+                "b": 205,
+                "step": 10,
+                "sequence": "9",
+                "comparison": "9 < 205",
+                "message": "You built 9."
+              },
+              {
+                "action": "Count by 1",
+                "n": 9,
+                "b": 205,
+                "step": 1,
+                "sequence": "9",
+                "comparison": "9 < 205",
+                "message": "Count by 1 from 9."
+              },
+              {
+                "action": "Add 1",
+                "n": 10,
+                "b": 205,
+                "step": 1,
+                "sequence": "9 → 10",
+                "comparison": "10 < 205",
+                "message": "9 + 1 = 10. Trade 10 ones for 1 ten."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 9,
+                "b": 205,
+                "step": 1,
+                "sequence": "9 → 10 → 9",
+                "comparison": "9 < 205",
+                "message": "10 − 1 = 9. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 9,
+                "b": 205,
+                "step": 1,
+                "sequence": "9",
+                "comparison": "9 < 205",
+                "message": "Start again at 9."
+              },
+              {
+                "action": "Build 99",
+                "n": 99,
+                "b": 205,
+                "step": 1,
+                "sequence": "99",
+                "comparison": "99 < 205",
+                "message": "You built 99."
+              },
+              {
+                "action": "Count by 1",
+                "n": 99,
+                "b": 205,
+                "step": 1,
+                "sequence": "99",
+                "comparison": "99 < 205",
+                "message": "You built 99."
+              },
+              {
+                "action": "Add 1",
+                "n": 100,
+                "b": 205,
+                "step": 1,
+                "sequence": "99 → 100",
+                "comparison": "100 < 205",
+                "message": "99 + 1 = 100. Trade 10 ones for 1 ten. Trade 10 tens for 1 hundred."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 99,
+                "b": 205,
+                "step": 1,
+                "sequence": "99 → 100 → 99",
+                "comparison": "99 < 205",
+                "message": "100 − 1 = 99. Open 1 hundred into 10 tens. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 99,
+                "b": 205,
+                "step": 1,
+                "sequence": "99",
+                "comparison": "99 < 205",
+                "message": "Start again at 99."
+              },
+              {
+                "action": "Build 109",
+                "n": 109,
+                "b": 205,
+                "step": 1,
+                "sequence": "109",
+                "comparison": "109 < 205",
+                "message": "109 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Count by 1",
+                "n": 109,
+                "b": 205,
+                "step": 1,
+                "sequence": "109",
+                "comparison": "109 < 205",
+                "message": "109 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Add 1",
+                "n": 110,
+                "b": 205,
+                "step": 1,
+                "sequence": "109 → 110",
+                "comparison": "110 < 205",
+                "message": "109 + 1 = 110. Trade 10 ones for 1 ten."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 109,
+                "b": 205,
+                "step": 1,
+                "sequence": "109 → 110 → 109",
+                "comparison": "109 < 205",
+                "message": "110 − 1 = 109. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 109,
+                "b": 205,
+                "step": 1,
+                "sequence": "109",
+                "comparison": "109 < 205",
+                "message": "Start again at 109."
+              },
+              {
+                "action": "Build 399",
+                "n": 399,
+                "b": 205,
+                "step": 1,
+                "sequence": "399",
+                "comparison": "399 > 205",
+                "message": "You built 399."
+              },
+              {
+                "action": "Count by 1",
+                "n": 399,
+                "b": 205,
+                "step": 1,
+                "sequence": "399",
+                "comparison": "399 > 205",
+                "message": "You built 399."
+              },
+              {
+                "action": "Add 1",
+                "n": 400,
+                "b": 205,
+                "step": 1,
+                "sequence": "399 → 400",
+                "comparison": "400 > 205",
+                "message": "399 + 1 = 400. Trade 10 ones for 1 ten. Trade 10 tens for 1 hundred."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 399,
+                "b": 205,
+                "step": 1,
+                "sequence": "399 → 400 → 399",
+                "comparison": "399 > 205",
+                "message": "400 − 1 = 399. Open 1 hundred into 10 tens. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 399,
+                "b": 205,
+                "step": 1,
+                "sequence": "399",
+                "comparison": "399 > 205",
+                "message": "Start again at 399."
+              },
+              {
+                "action": "Build 998",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998",
+                "comparison": "998 > 205",
+                "message": "You built 998."
+              },
+              {
+                "action": "Count by 1",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998",
+                "comparison": "998 > 205",
+                "message": "You built 998."
+              },
+              {
+                "action": "Add 1",
+                "n": 999,
+                "b": 205,
+                "step": 1,
+                "sequence": "998 → 999",
+                "comparison": "999 > 205",
+                "message": "998 + 1 = 999."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998 → 999 → 998",
+                "comparison": "998 > 205",
+                "message": "999 − 1 = 998."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998",
+                "comparison": "998 > 205",
+                "message": "Start again at 998."
+              },
+              {
+                "action": "Build 1",
+                "n": 1,
+                "b": 205,
+                "step": 1,
+                "sequence": "1",
+                "comparison": "1 < 205",
+                "message": "You built 1."
+              },
+              {
+                "action": "Count by 1",
+                "n": 1,
+                "b": 205,
+                "step": 1,
+                "sequence": "1",
+                "comparison": "1 < 205",
+                "message": "You built 1."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 0,
+                "b": 205,
+                "step": 1,
+                "sequence": "1 → 0",
+                "comparison": "0 < 205",
+                "message": "1 − 1 = 0."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 0,
+                "b": 205,
+                "step": 1,
+                "sequence": "1 → 0",
+                "comparison": "0 < 205",
+                "message": "Stop! That would go below 0."
+              },
+              {
+                "action": "Build 998",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998",
+                "comparison": "998 > 205",
+                "message": "You built 998."
+              },
+              {
+                "action": "Add 1",
+                "n": 999,
+                "b": 205,
+                "step": 1,
+                "sequence": "998 → 999",
+                "comparison": "999 > 205",
+                "message": "998 + 1 = 999."
+              },
+              {
+                "action": "Add 1",
+                "n": 999,
+                "b": 205,
+                "step": 1,
+                "sequence": "998 → 999",
+                "comparison": "999 > 205",
+                "message": "Stop! That would go above 999."
+              },
+              {
+                "action": "Build 5",
+                "n": 5,
+                "b": 205,
+                "step": 1,
+                "sequence": "5",
+                "comparison": "5 < 205",
+                "message": "You built 5."
+              },
+              {
+                "action": "Count by 5",
+                "n": 5,
+                "b": 205,
+                "step": 5,
+                "sequence": "5",
+                "comparison": "5 < 205",
+                "message": "Count by 5 from 5."
+              },
+              {
+                "action": "Subtract 5",
+                "n": 0,
+                "b": 205,
+                "step": 5,
+                "sequence": "5 → 0",
+                "comparison": "0 < 205",
+                "message": "5 − 5 = 0."
+              },
+              {
+                "action": "Subtract 5",
+                "n": 0,
+                "b": 205,
+                "step": 5,
+                "sequence": "5 → 0",
+                "comparison": "0 < 205",
+                "message": "Stop! That would go below 0."
+              },
+              {
+                "action": "Build 994",
+                "n": 994,
+                "b": 205,
+                "step": 5,
+                "sequence": "994",
+                "comparison": "994 > 205",
+                "message": "You built 994."
+              },
+              {
+                "action": "Add 5",
+                "n": 999,
+                "b": 205,
+                "step": 5,
+                "sequence": "994 → 999",
+                "comparison": "999 > 205",
+                "message": "994 + 5 = 999."
+              },
+              {
+                "action": "Add 5",
+                "n": 999,
+                "b": 205,
+                "step": 5,
+                "sequence": "994 → 999",
+                "comparison": "999 > 205",
+                "message": "Stop! That would go above 999."
+              },
+              {
+                "action": "Build 10",
+                "n": 10,
+                "b": 205,
+                "step": 5,
+                "sequence": "10",
+                "comparison": "10 < 205",
+                "message": "You built 10."
+              },
+              {
+                "action": "Count by 10",
+                "n": 10,
+                "b": 205,
+                "step": 10,
+                "sequence": "10",
+                "comparison": "10 < 205",
+                "message": "Count by 10 from 10."
+              },
+              {
+                "action": "Subtract 10",
+                "n": 0,
+                "b": 205,
+                "step": 10,
+                "sequence": "10 → 0",
+                "comparison": "0 < 205",
+                "message": "10 − 10 = 0."
+              },
+              {
+                "action": "Subtract 10",
+                "n": 0,
+                "b": 205,
+                "step": 10,
+                "sequence": "10 → 0",
+                "comparison": "0 < 205",
+                "message": "Stop! That would go below 0."
+              },
+              {
+                "action": "Build 989",
+                "n": 989,
+                "b": 205,
+                "step": 10,
+                "sequence": "989",
+                "comparison": "989 > 205",
+                "message": "You built 989."
+              },
+              {
+                "action": "Add 10",
+                "n": 999,
+                "b": 205,
+                "step": 10,
+                "sequence": "989 → 999",
+                "comparison": "999 > 205",
+                "message": "989 + 10 = 999."
+              },
+              {
+                "action": "Add 10",
+                "n": 999,
+                "b": 205,
+                "step": 10,
+                "sequence": "989 → 999",
+                "comparison": "999 > 205",
+                "message": "Stop! That would go above 999."
+              },
+              {
+                "action": "Build 100",
+                "n": 100,
+                "b": 205,
+                "step": 10,
+                "sequence": "100",
+                "comparison": "100 < 205",
+                "message": "100 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Count by 100",
+                "n": 100,
+                "b": 205,
+                "step": 100,
+                "sequence": "100",
+                "comparison": "100 < 205",
+                "message": "Count by 100 from 100."
+              },
+              {
+                "action": "Subtract 100",
+                "n": 0,
+                "b": 205,
+                "step": 100,
+                "sequence": "100 → 0",
+                "comparison": "0 < 205",
+                "message": "100 − 100 = 0."
+              },
+              {
+                "action": "Subtract 100",
+                "n": 0,
+                "b": 205,
+                "step": 100,
+                "sequence": "100 → 0",
+                "comparison": "0 < 205",
+                "message": "Stop! That would go below 0."
+              },
+              {
+                "action": "Build 899",
+                "n": 899,
+                "b": 205,
+                "step": 100,
+                "sequence": "899",
+                "comparison": "899 > 205",
+                "message": "You built 899."
+              },
+              {
+                "action": "Add 100",
+                "n": 999,
+                "b": 205,
+                "step": 100,
+                "sequence": "899 → 999",
+                "comparison": "999 > 205",
+                "message": "899 + 100 = 999."
+              },
+              {
+                "action": "Add 100",
+                "n": 999,
+                "b": 205,
+                "step": 100,
+                "sequence": "899 → 999",
+                "comparison": "999 > 205",
+                "message": "Stop! That would go above 999."
+              },
+              {
+                "action": "Reset",
+                "n": 243,
+                "b": 205,
+                "step": 1,
+                "sequence": "243",
+                "comparison": "243 > 205",
+                "message": "Pick Build to try a new number."
+              },
+              {
+                "action": "Build 125",
+                "n": 125,
+                "b": 205,
+                "step": 1,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "You built 125."
+              },
+              {
+                "action": "Count by 100",
+                "n": 125,
+                "b": 205,
+                "step": 100,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "Count by 100 from 125."
+              },
+              {
+                "action": "Add 100",
+                "n": 225,
+                "b": 205,
+                "step": 100,
+                "sequence": "125 → 225",
+                "comparison": "225 > 205",
+                "message": "125 + 100 = 225."
+              },
+              {
+                "action": "Add 100",
+                "n": 325,
+                "b": 205,
+                "step": 100,
+                "sequence": "125 → 225 → 325",
+                "comparison": "325 > 205",
+                "message": "225 + 100 = 325."
+              }
+            ],
+            "limits": [
+              [
+                0,
+                -1,
+                "1 → 0"
+              ],
+              [
+                999,
+                1,
+                "998 → 999"
+              ],
+              [
+                0,
+                -5,
+                "5 → 0"
+              ],
+              [
+                999,
+                5,
+                "994 → 999"
+              ],
+              [
+                0,
+                -10,
+                "10 → 0"
+              ],
+              [
+                999,
+                10,
+                "989 → 999"
+              ],
+              [
+                0,
+                -100,
+                "100 → 0"
+              ],
+              [
+                999,
+                100,
+                "899 → 999"
+              ]
+            ],
+            "errors": [],
+            "initial": "- region \"Interactive mathematics model\":\n  - button \"Build 243\":\n    - text: Build\n    - strong: \"243\"\n  - button \"Compare with 205\":\n    - text: Compare with\n    - strong: \"205\"\n  - button \"Reset\"\n  - img \"2 hundreds\":\n    - text: Hundreds\n    - strong: \"2\"\n  - img \"4 tens\":\n    - text: Tens\n    - strong: \"4\"\n  - img \"3 ones\":\n    - text: Ones\n    - strong: \"3\"\n  - strong: 243 = 200 + 40 + 3\n  - text: 1 hundred = 10 tens. 1 ten = 10 ones.\n  - group \"Count by\":\n    - text: Count by\n    - button \"1\" [pressed]\n    - button \"5\"\n    - button \"10\"\n    - button \"100\"\n  - button \"Subtract 1\": −1\n  - strong: \"243\"\n  - button \"Add 1\": \"+1\"\n  - status: Pick Build to try a new number.\n  - button \"Clear sequence\"\n  - text: 243 is greater than 205. Hundreds match. Look at the tens. 4 is greater than 0. 1 ten is more than 9 ones.",
+            "progressUnchanged": true,
+            "realV38Save": {
+              "first": 406,
+              "resumeQuestion": 2,
+              "wrong": 226,
+              "correct": 325,
+              "xpAtWrong": 0,
+              "afterFinish": 50,
+              "afterReload": 50,
+              "afterReplay": 50,
+              "completionUnchanged": true
+            }
+          },
+          {
+            "input": "touch",
+            "viewport": "390x844",
+            "reducedMotion": true,
+            "steps": [
+              {
+                "action": "start",
+                "n": 243,
+                "b": 205,
+                "step": 1,
+                "sequence": "243",
+                "comparison": "243 > 205",
+                "message": "Pick Build to try a new number."
+              },
+              {
+                "action": "Build 205",
+                "n": 205,
+                "b": 205,
+                "step": 1,
+                "sequence": "205",
+                "comparison": "205 = 205",
+                "message": "205 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Build 460",
+                "n": 460,
+                "b": 205,
+                "step": 1,
+                "sequence": "460",
+                "comparison": "460 > 205",
+                "message": "You built 460."
+              },
+              {
+                "action": "Build 46",
+                "n": 46,
+                "b": 205,
+                "step": 1,
+                "sequence": "46",
+                "comparison": "46 < 205",
+                "message": "You built 46."
+              },
+              {
+                "action": "Build 600",
+                "n": 600,
+                "b": 205,
+                "step": 1,
+                "sequence": "600",
+                "comparison": "600 > 205",
+                "message": "600 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Build 0",
+                "n": 0,
+                "b": 205,
+                "step": 1,
+                "sequence": "0",
+                "comparison": "0 < 205",
+                "message": "You built 0."
+              },
+              {
+                "action": "Build 406",
+                "n": 406,
+                "b": 205,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 > 205",
+                "message": "406 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Compare with 460",
+                "n": 406,
+                "b": 460,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 < 460",
+                "message": "Look from left to right. Stop at the first difference."
+              },
+              {
+                "action": "Compare with 46",
+                "n": 406,
+                "b": 46,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 > 46",
+                "message": "Look from left to right. Stop at the first difference."
+              },
+              {
+                "action": "Compare with 405",
+                "n": 406,
+                "b": 405,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 > 405",
+                "message": "Look from left to right. Stop at the first difference."
+              },
+              {
+                "action": "Compare with 406",
+                "n": 406,
+                "b": 406,
+                "step": 1,
+                "sequence": "406",
+                "comparison": "406 = 406",
+                "message": "Look from left to right. Stop at the first difference."
+              },
+              {
+                "action": "Reset",
+                "n": 243,
+                "b": 205,
+                "step": 1,
+                "sequence": "243",
+                "comparison": "243 > 205",
+                "message": "Pick Build to try a new number."
+              },
+              {
+                "action": "Build 125",
+                "n": 125,
+                "b": 205,
+                "step": 1,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "You built 125."
+              },
+              {
+                "action": "Count by 100",
+                "n": 125,
+                "b": 205,
+                "step": 100,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "Count by 100 from 125."
+              },
+              {
+                "action": "Add 100",
+                "n": 225,
+                "b": 205,
+                "step": 100,
+                "sequence": "125 → 225",
+                "comparison": "225 > 205",
+                "message": "125 + 100 = 225."
+              },
+              {
+                "action": "Add 100",
+                "n": 325,
+                "b": 205,
+                "step": 100,
+                "sequence": "125 → 225 → 325",
+                "comparison": "325 > 205",
+                "message": "225 + 100 = 325."
+              },
+              {
+                "action": "Subtract 100",
+                "n": 225,
+                "b": 205,
+                "step": 100,
+                "sequence": "225 → 325 → 225",
+                "comparison": "225 > 205",
+                "message": "325 − 100 = 225."
+              },
+              {
+                "action": "Subtract 100",
+                "n": 125,
+                "b": 205,
+                "step": 100,
+                "sequence": "325 → 225 → 125",
+                "comparison": "125 < 205",
+                "message": "225 − 100 = 125."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 125,
+                "b": 205,
+                "step": 100,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "Start again at 125."
+              },
+              {
+                "action": "Build 95",
+                "n": 95,
+                "b": 205,
+                "step": 100,
+                "sequence": "95",
+                "comparison": "95 < 205",
+                "message": "You built 95."
+              },
+              {
+                "action": "Count by 5",
+                "n": 95,
+                "b": 205,
+                "step": 5,
+                "sequence": "95",
+                "comparison": "95 < 205",
+                "message": "Count by 5 from 95."
+              },
+              {
+                "action": "Add 5",
+                "n": 100,
+                "b": 205,
+                "step": 5,
+                "sequence": "95 → 100",
+                "comparison": "100 < 205",
+                "message": "95 + 5 = 100. Trade 10 ones for 1 ten. Trade 10 tens for 1 hundred."
+              },
+              {
+                "action": "Add 5",
+                "n": 105,
+                "b": 205,
+                "step": 5,
+                "sequence": "95 → 100 → 105",
+                "comparison": "105 < 205",
+                "message": "100 + 5 = 105."
+              },
+              {
+                "action": "Subtract 5",
+                "n": 100,
+                "b": 205,
+                "step": 5,
+                "sequence": "100 → 105 → 100",
+                "comparison": "100 < 205",
+                "message": "105 − 5 = 100."
+              },
+              {
+                "action": "Subtract 5",
+                "n": 95,
+                "b": 205,
+                "step": 5,
+                "sequence": "105 → 100 → 95",
+                "comparison": "95 < 205",
+                "message": "100 − 5 = 95. Open 1 hundred into 10 tens. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 95,
+                "b": 205,
+                "step": 5,
+                "sequence": "95",
+                "comparison": "95 < 205",
+                "message": "Start again at 95."
+              },
+              {
+                "action": "Build 195",
+                "n": 195,
+                "b": 205,
+                "step": 5,
+                "sequence": "195",
+                "comparison": "195 < 205",
+                "message": "You built 195."
+              },
+              {
+                "action": "Count by 10",
+                "n": 195,
+                "b": 205,
+                "step": 10,
+                "sequence": "195",
+                "comparison": "195 < 205",
+                "message": "Count by 10 from 195."
+              },
+              {
+                "action": "Add 10",
+                "n": 205,
+                "b": 205,
+                "step": 10,
+                "sequence": "195 → 205",
+                "comparison": "205 = 205",
+                "message": "195 + 10 = 205. Trade 10 tens for 1 hundred."
+              },
+              {
+                "action": "Subtract 10",
+                "n": 195,
+                "b": 205,
+                "step": 10,
+                "sequence": "195 → 205 → 195",
+                "comparison": "195 < 205",
+                "message": "205 − 10 = 195. Open 1 hundred into 10 tens."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 195,
+                "b": 205,
+                "step": 10,
+                "sequence": "195",
+                "comparison": "195 < 205",
+                "message": "Start again at 195."
+              },
+              {
+                "action": "Build 9",
+                "n": 9,
+                "b": 205,
+                "step": 10,
+                "sequence": "9",
+                "comparison": "9 < 205",
+                "message": "You built 9."
+              },
+              {
+                "action": "Count by 1",
+                "n": 9,
+                "b": 205,
+                "step": 1,
+                "sequence": "9",
+                "comparison": "9 < 205",
+                "message": "Count by 1 from 9."
+              },
+              {
+                "action": "Add 1",
+                "n": 10,
+                "b": 205,
+                "step": 1,
+                "sequence": "9 → 10",
+                "comparison": "10 < 205",
+                "message": "9 + 1 = 10. Trade 10 ones for 1 ten."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 9,
+                "b": 205,
+                "step": 1,
+                "sequence": "9 → 10 → 9",
+                "comparison": "9 < 205",
+                "message": "10 − 1 = 9. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 9,
+                "b": 205,
+                "step": 1,
+                "sequence": "9",
+                "comparison": "9 < 205",
+                "message": "Start again at 9."
+              },
+              {
+                "action": "Build 99",
+                "n": 99,
+                "b": 205,
+                "step": 1,
+                "sequence": "99",
+                "comparison": "99 < 205",
+                "message": "You built 99."
+              },
+              {
+                "action": "Count by 1",
+                "n": 99,
+                "b": 205,
+                "step": 1,
+                "sequence": "99",
+                "comparison": "99 < 205",
+                "message": "You built 99."
+              },
+              {
+                "action": "Add 1",
+                "n": 100,
+                "b": 205,
+                "step": 1,
+                "sequence": "99 → 100",
+                "comparison": "100 < 205",
+                "message": "99 + 1 = 100. Trade 10 ones for 1 ten. Trade 10 tens for 1 hundred."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 99,
+                "b": 205,
+                "step": 1,
+                "sequence": "99 → 100 → 99",
+                "comparison": "99 < 205",
+                "message": "100 − 1 = 99. Open 1 hundred into 10 tens. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 99,
+                "b": 205,
+                "step": 1,
+                "sequence": "99",
+                "comparison": "99 < 205",
+                "message": "Start again at 99."
+              },
+              {
+                "action": "Build 109",
+                "n": 109,
+                "b": 205,
+                "step": 1,
+                "sequence": "109",
+                "comparison": "109 < 205",
+                "message": "109 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Count by 1",
+                "n": 109,
+                "b": 205,
+                "step": 1,
+                "sequence": "109",
+                "comparison": "109 < 205",
+                "message": "109 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Add 1",
+                "n": 110,
+                "b": 205,
+                "step": 1,
+                "sequence": "109 → 110",
+                "comparison": "110 < 205",
+                "message": "109 + 1 = 110. Trade 10 ones for 1 ten."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 109,
+                "b": 205,
+                "step": 1,
+                "sequence": "109 → 110 → 109",
+                "comparison": "109 < 205",
+                "message": "110 − 1 = 109. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 109,
+                "b": 205,
+                "step": 1,
+                "sequence": "109",
+                "comparison": "109 < 205",
+                "message": "Start again at 109."
+              },
+              {
+                "action": "Build 399",
+                "n": 399,
+                "b": 205,
+                "step": 1,
+                "sequence": "399",
+                "comparison": "399 > 205",
+                "message": "You built 399."
+              },
+              {
+                "action": "Count by 1",
+                "n": 399,
+                "b": 205,
+                "step": 1,
+                "sequence": "399",
+                "comparison": "399 > 205",
+                "message": "You built 399."
+              },
+              {
+                "action": "Add 1",
+                "n": 400,
+                "b": 205,
+                "step": 1,
+                "sequence": "399 → 400",
+                "comparison": "400 > 205",
+                "message": "399 + 1 = 400. Trade 10 ones for 1 ten. Trade 10 tens for 1 hundred."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 399,
+                "b": 205,
+                "step": 1,
+                "sequence": "399 → 400 → 399",
+                "comparison": "399 > 205",
+                "message": "400 − 1 = 399. Open 1 hundred into 10 tens. Open 1 ten into 10 ones."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 399,
+                "b": 205,
+                "step": 1,
+                "sequence": "399",
+                "comparison": "399 > 205",
+                "message": "Start again at 399."
+              },
+              {
+                "action": "Build 998",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998",
+                "comparison": "998 > 205",
+                "message": "You built 998."
+              },
+              {
+                "action": "Count by 1",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998",
+                "comparison": "998 > 205",
+                "message": "You built 998."
+              },
+              {
+                "action": "Add 1",
+                "n": 999,
+                "b": 205,
+                "step": 1,
+                "sequence": "998 → 999",
+                "comparison": "999 > 205",
+                "message": "998 + 1 = 999."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998 → 999 → 998",
+                "comparison": "998 > 205",
+                "message": "999 − 1 = 998."
+              },
+              {
+                "action": "Clear sequence",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998",
+                "comparison": "998 > 205",
+                "message": "Start again at 998."
+              },
+              {
+                "action": "Build 1",
+                "n": 1,
+                "b": 205,
+                "step": 1,
+                "sequence": "1",
+                "comparison": "1 < 205",
+                "message": "You built 1."
+              },
+              {
+                "action": "Count by 1",
+                "n": 1,
+                "b": 205,
+                "step": 1,
+                "sequence": "1",
+                "comparison": "1 < 205",
+                "message": "You built 1."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 0,
+                "b": 205,
+                "step": 1,
+                "sequence": "1 → 0",
+                "comparison": "0 < 205",
+                "message": "1 − 1 = 0."
+              },
+              {
+                "action": "Subtract 1",
+                "n": 0,
+                "b": 205,
+                "step": 1,
+                "sequence": "1 → 0",
+                "comparison": "0 < 205",
+                "message": "Stop! That would go below 0."
+              },
+              {
+                "action": "Build 998",
+                "n": 998,
+                "b": 205,
+                "step": 1,
+                "sequence": "998",
+                "comparison": "998 > 205",
+                "message": "You built 998."
+              },
+              {
+                "action": "Add 1",
+                "n": 999,
+                "b": 205,
+                "step": 1,
+                "sequence": "998 → 999",
+                "comparison": "999 > 205",
+                "message": "998 + 1 = 999."
+              },
+              {
+                "action": "Add 1",
+                "n": 999,
+                "b": 205,
+                "step": 1,
+                "sequence": "998 → 999",
+                "comparison": "999 > 205",
+                "message": "Stop! That would go above 999."
+              },
+              {
+                "action": "Build 5",
+                "n": 5,
+                "b": 205,
+                "step": 1,
+                "sequence": "5",
+                "comparison": "5 < 205",
+                "message": "You built 5."
+              },
+              {
+                "action": "Count by 5",
+                "n": 5,
+                "b": 205,
+                "step": 5,
+                "sequence": "5",
+                "comparison": "5 < 205",
+                "message": "Count by 5 from 5."
+              },
+              {
+                "action": "Subtract 5",
+                "n": 0,
+                "b": 205,
+                "step": 5,
+                "sequence": "5 → 0",
+                "comparison": "0 < 205",
+                "message": "5 − 5 = 0."
+              },
+              {
+                "action": "Subtract 5",
+                "n": 0,
+                "b": 205,
+                "step": 5,
+                "sequence": "5 → 0",
+                "comparison": "0 < 205",
+                "message": "Stop! That would go below 0."
+              },
+              {
+                "action": "Build 994",
+                "n": 994,
+                "b": 205,
+                "step": 5,
+                "sequence": "994",
+                "comparison": "994 > 205",
+                "message": "You built 994."
+              },
+              {
+                "action": "Add 5",
+                "n": 999,
+                "b": 205,
+                "step": 5,
+                "sequence": "994 → 999",
+                "comparison": "999 > 205",
+                "message": "994 + 5 = 999."
+              },
+              {
+                "action": "Add 5",
+                "n": 999,
+                "b": 205,
+                "step": 5,
+                "sequence": "994 → 999",
+                "comparison": "999 > 205",
+                "message": "Stop! That would go above 999."
+              },
+              {
+                "action": "Build 10",
+                "n": 10,
+                "b": 205,
+                "step": 5,
+                "sequence": "10",
+                "comparison": "10 < 205",
+                "message": "You built 10."
+              },
+              {
+                "action": "Count by 10",
+                "n": 10,
+                "b": 205,
+                "step": 10,
+                "sequence": "10",
+                "comparison": "10 < 205",
+                "message": "Count by 10 from 10."
+              },
+              {
+                "action": "Subtract 10",
+                "n": 0,
+                "b": 205,
+                "step": 10,
+                "sequence": "10 → 0",
+                "comparison": "0 < 205",
+                "message": "10 − 10 = 0."
+              },
+              {
+                "action": "Subtract 10",
+                "n": 0,
+                "b": 205,
+                "step": 10,
+                "sequence": "10 → 0",
+                "comparison": "0 < 205",
+                "message": "Stop! That would go below 0."
+              },
+              {
+                "action": "Build 989",
+                "n": 989,
+                "b": 205,
+                "step": 10,
+                "sequence": "989",
+                "comparison": "989 > 205",
+                "message": "You built 989."
+              },
+              {
+                "action": "Add 10",
+                "n": 999,
+                "b": 205,
+                "step": 10,
+                "sequence": "989 → 999",
+                "comparison": "999 > 205",
+                "message": "989 + 10 = 999."
+              },
+              {
+                "action": "Add 10",
+                "n": 999,
+                "b": 205,
+                "step": 10,
+                "sequence": "989 → 999",
+                "comparison": "999 > 205",
+                "message": "Stop! That would go above 999."
+              },
+              {
+                "action": "Build 100",
+                "n": 100,
+                "b": 205,
+                "step": 10,
+                "sequence": "100",
+                "comparison": "100 < 205",
+                "message": "100 has no tens. The 0 holds their place."
+              },
+              {
+                "action": "Count by 100",
+                "n": 100,
+                "b": 205,
+                "step": 100,
+                "sequence": "100",
+                "comparison": "100 < 205",
+                "message": "Count by 100 from 100."
+              },
+              {
+                "action": "Subtract 100",
+                "n": 0,
+                "b": 205,
+                "step": 100,
+                "sequence": "100 → 0",
+                "comparison": "0 < 205",
+                "message": "100 − 100 = 0."
+              },
+              {
+                "action": "Subtract 100",
+                "n": 0,
+                "b": 205,
+                "step": 100,
+                "sequence": "100 → 0",
+                "comparison": "0 < 205",
+                "message": "Stop! That would go below 0."
+              },
+              {
+                "action": "Build 899",
+                "n": 899,
+                "b": 205,
+                "step": 100,
+                "sequence": "899",
+                "comparison": "899 > 205",
+                "message": "You built 899."
+              },
+              {
+                "action": "Add 100",
+                "n": 999,
+                "b": 205,
+                "step": 100,
+                "sequence": "899 → 999",
+                "comparison": "999 > 205",
+                "message": "899 + 100 = 999."
+              },
+              {
+                "action": "Add 100",
+                "n": 999,
+                "b": 205,
+                "step": 100,
+                "sequence": "899 → 999",
+                "comparison": "999 > 205",
+                "message": "Stop! That would go above 999."
+              },
+              {
+                "action": "Reset",
+                "n": 243,
+                "b": 205,
+                "step": 1,
+                "sequence": "243",
+                "comparison": "243 > 205",
+                "message": "Pick Build to try a new number."
+              },
+              {
+                "action": "Build 125",
+                "n": 125,
+                "b": 205,
+                "step": 1,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "You built 125."
+              },
+              {
+                "action": "Count by 100",
+                "n": 125,
+                "b": 205,
+                "step": 100,
+                "sequence": "125",
+                "comparison": "125 < 205",
+                "message": "Count by 100 from 125."
+              },
+              {
+                "action": "Add 100",
+                "n": 225,
+                "b": 205,
+                "step": 100,
+                "sequence": "125 → 225",
+                "comparison": "225 > 205",
+                "message": "125 + 100 = 225."
+              },
+              {
+                "action": "Add 100",
+                "n": 325,
+                "b": 205,
+                "step": 100,
+                "sequence": "125 → 225 → 325",
+                "comparison": "325 > 205",
+                "message": "225 + 100 = 325."
+              }
+            ],
+            "limits": [
+              [
+                0,
+                -1,
+                "1 → 0"
+              ],
+              [
+                999,
+                1,
+                "998 → 999"
+              ],
+              [
+                0,
+                -5,
+                "5 → 0"
+              ],
+              [
+                999,
+                5,
+                "994 → 999"
+              ],
+              [
+                0,
+                -10,
+                "10 → 0"
+              ],
+              [
+                999,
+                10,
+                "989 → 999"
+              ],
+              [
+                0,
+                -100,
+                "100 → 0"
+              ],
+              [
+                999,
+                100,
+                "899 → 999"
+              ]
+            ],
+            "errors": [],
+            "initial": "- region \"Interactive mathematics model\":\n  - button \"Build 243\":\n    - text: Build\n    - strong: \"243\"\n  - button \"Compare with 205\":\n    - text: Compare with\n    - strong: \"205\"\n  - button \"Reset\"\n  - img \"2 hundreds\":\n    - text: Hundreds\n    - strong: \"2\"\n  - img \"4 tens\":\n    - text: Tens\n    - strong: \"4\"\n  - img \"3 ones\":\n    - text: Ones\n    - strong: \"3\"\n  - strong: 243 = 200 + 40 + 3\n  - text: 1 hundred = 10 tens. 1 ten = 10 ones.\n  - group \"Count by\":\n    - text: Count by\n    - button \"1\" [pressed]\n    - button \"5\"\n    - button \"10\"\n    - button \"100\"\n  - button \"Subtract 1\": −1\n  - strong: \"243\"\n  - button \"Add 1\": \"+1\"\n  - status: Pick Build to try a new number.\n  - button \"Clear sequence\"\n  - text: 243 is greater than 205. Hundreds match. Look at the tens. 4 is greater than 0. 1 ten is more than 9 ones.",
+            "progressUnchanged": true,
+            "realV38Save": {
+              "first": 406,
+              "resumeQuestion": 2,
+              "wrong": 226,
+              "correct": 325,
+              "xpAtWrong": 0,
+              "afterFinish": 50,
+              "afterReload": 50,
+              "afterReplay": 50,
+              "completionUnchanged": true
+            }
+          }
+        ]
+      },
+      "priorChecks": {
+        "matchesPriorControl": true,
+        "valuesPerSide": 121,
+        "millPairs": 14641,
+        "fruitTriples": 343,
+        "fruitPairs": 1029
+      },
+      "checkCorrection": "Trimmed layout whitespace around the three column titles before repeating the independent rendered-value check."
+    }
+  },
+  "production": {
+    "status": "pending",
+    "observedAlias": {
+      "id": "dpl_HJqi7o6RGrgKDGFxAT3fxhzqjgrL",
+      "sha": "62828d5688e9f90ac41b71e665226239b7c29768",
+      "url": "https://k12mathgame-f3u5demkd-rock-jp.vercel.app"
+    },
+    "assetComparison": "unavailable",
+    "browser": "not-run",
+    "reason": "HTTP 402 DEPLOYMENT_DISABLED. The alias still points to v38.",
+    "observations": [
+      {
+        "at": "2026-12-13T23:02:45.133Z",
+        "aliases": {
+          "https://k12mathgamepk.vercel.app": {
+            "id": "dpl_BNq7rjsiCtDEVfH6HQGrEEMUAW73",
+            "sha": "3481a3f46a4185f5f9941c56abfc8923de60a5e0",
+            "url": "https://k12mathgamepk-1qor9ifeo-rock-jp.vercel.app"
+          },
+          "https://k12mathgame.vercel.app": {
+            "id": "dpl_HJqi7o6RGrgKDGFxAT3fxhzqjgrL",
+            "sha": "62828d5688e9f90ac41b71e665226239b7c29768",
+            "url": "https://k12mathgame-f3u5demkd-rock-jp.vercel.app"
+          }
+        },
+        "routes": [
+          {
+            "path": "https://k12mathgame.vercel.app/",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/prompts/agent-1/latest.json",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/reports/production-watch-2026-12-13-mathlands-v38",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          }
+        ]
+      },
+      {
+        "at": "2026-12-13T23:07:30.140Z",
+        "aliases": {
+          "https://k12mathgamepk.vercel.app": {
+            "id": "dpl_BNq7rjsiCtDEVfH6HQGrEEMUAW73",
+            "sha": "3481a3f46a4185f5f9941c56abfc8923de60a5e0",
+            "url": "https://k12mathgamepk-1qor9ifeo-rock-jp.vercel.app"
+          },
+          "https://k12mathgame.vercel.app": {
+            "id": "dpl_HJqi7o6RGrgKDGFxAT3fxhzqjgrL",
+            "sha": "62828d5688e9f90ac41b71e665226239b7c29768",
+            "url": "https://k12mathgame-f3u5demkd-rock-jp.vercel.app"
+          }
+        },
+        "routes": [
+          {
+            "path": "https://k12mathgame.vercel.app/",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/prompts/agent-1/latest.json",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/prompts/agent-2/latest.json",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/prompts/agent-3/latest.json",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/prompts/agent-4/latest.json",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/prompts/agent-5/latest.json",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/prompts/agent-6/latest.json",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/prompts/agent-7/latest.json",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          },
+          {
+            "path": "https://k12mathgamepk.vercel.app/reports/production-watch-2026-12-13-mathlands-v38",
+            "status": 402,
+            "code": "DEPLOYMENT_DISABLED"
+          }
+        ]
+      }
+    ]
+  }
+}

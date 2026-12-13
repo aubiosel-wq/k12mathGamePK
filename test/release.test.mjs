@@ -6,6 +6,7 @@ import { test } from 'node:test';
 import { readJson, writeJson } from '../lib/local-state.mjs';
 import { reconcileRelease } from '../lib/release.mjs';
 import { journal } from '../lib/run-journal.mjs';
+import { checkPublishQuota, isQuotaDiagnostic, VercelError } from '../lib/vercel.mjs';
 
 const previous = 'a'.repeat(40);
 const reviewed = 'b'.repeat(40);
@@ -47,6 +48,37 @@ test('a deploy interruption after GitHub push resumes the same reviewed SHA with
   assert.equal((await services.load()).lastCompleted.deploymentId, newAlias.id);
   assert.equal((await reconcileRelease(services)).status, 'current');
   assert.equal(calls.length, 3);
+});
+
+test('a team quota stops repeat uploads and the same SHA resumes on early recovery', async (t) => {
+  assert.ok(isQuotaDiagnostic('Your Team exceeded our fair use limits and has been blocked.'));
+  assert.ok(isQuotaDiagnostic('FAIR_USE_LIMITS_EXCEEDED'));
+  assert.equal(isQuotaDiagnostic('Forbidden: invalid token'), false);
+  const { services, calls } = await fixture(t);
+  let block = { reason: 'FAIR_USE_LIMITS_EXCEEDED', unpauseAt: 200 };
+  let uploads = 0;
+  const service = { ...services, deploy: async (sha, { retryQuota }) => {
+    if (retryQuota) await checkPublishQuota(async () => ({ softBlock: block }), 100);
+    uploads++;
+    if (block) throw new VercelError('fair use', 'quota');
+    await services.deploy(sha);
+  } };
+  await assert.rejects(reconcileRelease(service, { publishSha: reviewed }), { code: 'quota' });
+  await assert.rejects(reconcileRelease(service), { code: 'quota' });
+  assert.equal(uploads, 1);
+  const { pending } = await services.load();
+  assert.deepEqual(pending.blockedAt, { stage: 'deploy', type: 'quota' });
+  assert.equal(pending.sha, reviewed);
+  block = null;
+  assert.equal((await reconcileRelease(service)).status, 'published');
+  assert.equal(uploads, 2);
+  assert.deepEqual(calls, [['push', reviewed], ['deploy', reviewed], ['verify', reviewed]]);
+});
+
+test('missing, unrelated or expired team status leaves normal release retries available', async () => {
+  await checkPublishQuota(async () => { throw new Error('team lookup unavailable'); });
+  await checkPublishQuota(async () => ({ softBlock: { reason: 'unrelated' } }));
+  await checkPublishQuota(async () => ({ softBlock: { reason: 'FAIR_USE_LIMITS_EXCEEDED', unpauseAt: 99 } }), 100);
 });
 
 test('a public digest failure keeps the release pending and rechecks without redeploying', async (t) => {
