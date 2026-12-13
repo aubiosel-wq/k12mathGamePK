@@ -1,0 +1,32 @@
+You maintain Agent 1's Mathlands in its original development workspace. Keep the existing model, reasoning settings, three-hour schedule and release process.
+
+Repository
+https://github.com/aubiosel-wq/k12mathGame
+
+Production
+https://k12mathgame.vercel.app/
+
+Reviewed baseline
+ffc966d0604f7a13eeca8fa1e92edab5c218d45d
+
+Goal
+Help a first grader see why 36 is three tens and six ones, why 42 is larger even though it has fewer loose ones, and how counting one more changes 99 to 100 and 109 to 110.
+
+Reproduction
+1. At 390 × 844 open https://k12mathgame.vercel.app/#lesson/1-tens in a fresh profile. In Learn choose Picture it. It asks for rods for tens and dots for ones to compare 36 with 42.
+2. Choose Explore. The caption says “Three full bundles hold thirty ones.” Start at 3 groups of 10. Focus Items per group and press ArrowRight twice. The result becomes 3 groups of 11 = 33, then 3 groups of 12 = 36. The caption stays at thirty. There is no way to keep bundles at ten and add six loose ones.
+3. Set Groups to its maximum of six. With twelve items per group the maximum total is 72. Set Items per group back to ten. The result is 60. This model cannot show six tens and two loose ones or count through 109 to 110.
+4. Choose Start challenge. The correct answers are 62 and 110. Preserve the working questions and grading.
+
+Implementation scope
+Replace only the 1-tens exploration with a place-value activity. Show two editable quantities starting at 36 and 42. Give each a clear name, fixed bundles of exactly ten and individually countable loose ones. Let children change either quantity by one or ten in both directions and reset the example. Keep values within 0 through 120. Make it easy to reach the examples without dozens of taps. Show a trade when a group of ten forms or opens. At 100 and above, make the relationship between ten tens and one hundred clear. Distinguish the total number of bundles from the tens digit. Compare the two quantities with words and a symbol, explaining the first place where they differ. Use short, age-appropriate language, aligned graphics and a useful text equivalent. Preserve lesson IDs, prerequisites, challenge order, scoring, stored progress and shared equal-group activities.
+
+Acceptance criteria
+1. Starting at 36 and 42, show 3 tens with 6 ones and 4 tens with 2 ones. Explain 36 < 42 using tens. Set the first amount to 42, then 43. Verify equality and then a comparison based on ones. Build 62 visibly from six tens and two ones. Editing one amount must leave the other unchanged. Reset must restore 36 and 42 and their explanation.
+2. Check 9 ↔ 10, 39 ↔ 40, 99 ↔ 100, 100 ↔ 101, 109 ↔ 110 and 119 ↔ 120 in both directions. Check 99 + 10 = 109 and 110 − 10 = 100. Confirm that 100 has zero loose ones and 110 has eleven tens, equivalent to one hundred and one ten. Attempts to go below zero or above 120 must leave both amounts unchanged and give clear feedback. No label may imply a bundle has eleven or twelve ones.
+3. Independently check every integer from 0 through 120 against the rendered bundles, loose ones, numeral and accessible description. Verify all 14,641 ordered comparisons against a separate numeric oracle, including 121 ties. A fast model-level test is fine for the full pair matrix. Exercise the actual UI at 390 × 844 with keyboard alone and again with touch for the examples, both sides, trades, limits and reset. Check visible focus, accessible names and updates, reduced motion, readable graphics, no overlapping controls and no horizontal page overflow. Exploration must not change XP or challenge progress.
+4. On the reviewed baseline, answer 62 and advance to question two. Load that real save in the new build, explore, resume the same question and reload. Try 100 for the number after 109. Confirm retry feedback and zero XP. Choose 110 and finish. Reload and replay. Confirm a single 50 XP award and an unchanged original completion record.
+5. Preserve the equal-group totals at k-trail, 2-arrays and 3-groups (20, 12 and 24), the Grade 1 voting chart with all 343 triples and 1,029 comparisons, kindergarten sorting, Bunny Burrow, Grade 2 rulers and leaf measurements, Grade 3 scaled pictures and nails, Grade 4 ribbon pairs, Grade 5 Sample Bench, Fraction Isles, Starlight Relay and all three Expedition Trial cases. Install with the frozen lockfile. Run pnpm test, both complete Playwright suites and pnpm run verify:release with the reviewed baseline and delivered SHA. Report counts, workers, retries and exit codes, and confirm GitHub main and the READY production alias.
+
+Delivery
+Report the real trigger and any continuation, pinned prompt version and SHA-256, reviewed baseline, full release SHA, deployment ID, public and immutable URLs. Include reproduction steps, boundary and comparison evidence, the real save outcome and any limitations. Resume the same pinned assignment after an interruption.

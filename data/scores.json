@@ -738,7 +738,7 @@
   "current": [
     {
       "id": 1,
-      "sha": "4f43bf999062e178daad23d0ac4e2c552194891c",
+      "sha": "ffc966d0604f7a13eeca8fa1e92edab5c218d45d",
       "items": [
         10,
         8,
@@ -769,7 +769,7 @@
         10
       ],
       "total": 99,
-      "stage": "幼儿园纽扣分类",
+      "stage": "一年级水果投票",
       "status": "通过",
       "thisReview": true
     },

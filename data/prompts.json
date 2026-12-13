@@ -258,6 +258,13 @@
       "publishedDate": "2026-12-13",
       "baselineSha": "4f43bf999062e178daad23d0ac4e2c552194891c",
       "sha256": "f2459f303816393e52b52418b124e005994f105a46bf24465e5ad53ab0ccac22"
+    },
+    {
+      "versionNumber": 38,
+      "title": "Build and compare tens and ones through 120 in Grade 1 Bundles at the Mill",
+      "publishedDate": "2026-12-13",
+      "baselineSha": "ffc966d0604f7a13eeca8fa1e92edab5c218d45d",
+      "sha256": "414c19748f8116aed1b4f23661732f0275fb0fc33529336fc5395a9b8a0ae9e4"
     }
   ],
   "2": [

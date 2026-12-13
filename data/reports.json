@@ -1,5 +1,6 @@
 [
   { "id": "next-iteration-briefs", "title": "七个 Agent 的最新英文迭代提示词", "category": "最新提示词", "type": "iteration-prompts", "date": "2026-12-02", "summary": "七份可直接复制的独立任务，含固定基线、复现步骤、修复范围和验收标准。" },
+  { "id": "production-watch-2026-12-13-mathlands-v37", "title": "Mathlands v37 水果投票复验与一年级数位课抽查", "category": "生产复验", "type": "production-review", "date": "2026-12-13", "summary": "键盘与触控各复测 45 个状态，锁定版与生产版分别核对 343 种票数、1,029 组比较。附英文 v38。" },
   { "id": "production-watch-2026-12-13-mathlands-v36", "title": "Mathlands v36 纽扣分类复验与一年级投票课抽查", "category": "生产复验", "type": "production-review", "date": "2026-12-13", "summary": "同一组六枚纽扣按颜色分成 2 和 4，按形状分成 3 和 3。两种输入共核对 236 个状态，附英文 v37。" },
   { "id": "production-watch-2026-12-13-mathlands-v35", "title": "Mathlands v35 比例图与测量点图复验", "category": "生产复验", "type": "production-review", "date": "2026-12-13", "summary": "两种输入各验证 72 组比例和 25 对长度。复验从额度中断处自动恢复，附幼儿园分类活动英文 v36。" },
   { "id": "production-watch-2026-12-13-mathlands-v34", "title": "Mathlands v34 丝带点图复验与三年级图例抽查", "category": "生产复验", "type": "production-review", "date": "2026-12-13", "summary": "键盘与触屏各验证 64 对长度的频数、总长与长度差。三年级说明未随操作更新，另缺测量点图，附英文 v35。" },

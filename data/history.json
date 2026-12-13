@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-13T01:45:40.620Z",
+  "capturedAt": "2026-12-13T07:49:54.393Z",
   "versions": {
     "1": [
+      {
+        "sha": "ffc966d0604f7a13eeca8fa1e92edab5c218d45d",
+        "date": "2026-12-13T05:29:53Z",
+        "title": "Count and compare three fruit choices with aligned stickers in Grade 1",
+        "parents": [
+          "4f43bf999062e178daad23d0ac4e2c552194891c"
+        ],
+        "deployments": [
+          "https://k12mathgame-egmirqugx-rock-jp.vercel.app/"
+        ],
+        "stage": "已复核",
+        "note": "提示词 v37 · 343 种票数和 1,029 组两两比较通过，数位课仍无法搭出六个十和两个一",
+        "report": "production-watch-2026-12-13-mathlands-v37"
+      },
       {
         "sha": "4f43bf999062e178daad23d0ac4e2c552194891c",
         "date": "2026-12-12T23:28:40Z",
